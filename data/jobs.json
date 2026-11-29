@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-11-28T16:05:03Z",
-    "total_count": 76,
+    "last_updated": "2026-11-29T00:21:47Z",
+    "total_count": 83,
     "target_candidate": "Noah Useghan",
     "candidate_highlights": [
       "4+ Years High-Availability Systems & Backend Engineering",
@@ -77,6 +77,25 @@
         "Customer Care"
       ],
       "source": "Curated UK Support Radar"
+    },
+    {
+      "id": "li-b36baf7a0a",
+      "title": "Virtual Assistant",
+      "category": "Admin & Customer Support",
+      "organization": "Sonora BPO",
+      "location": "🎧 🌍 Metro Manila",
+      "salary": "Competitive ($1,800 - $3,000/mo or Market Rate)",
+      "deadline": "Posted: 1 week ago",
+      "summary": "Executive scheduling, official documentation, record keeping, and workspace operations for Sonora BPO. Direct match with Noah's proven background as General Secretary of EFSA managing administrative operations for 1,000+ members.",
+      "apply_url": "https://ph.linkedin.com/jobs/view/virtual-assistant-at-sonora-bpo-4491169404",
+      "match_score": 98,
+      "tags": [
+        "Administrative",
+        "Operations",
+        "Google Workspace",
+        "Scheduling"
+      ],
+      "source": "LinkedIn"
     },
     {
       "id": "uk-backend-lead-05",
@@ -257,268 +276,192 @@
       "source": "Curated Admin Radar"
     },
     {
-      "id": "li-50280b0984",
-      "title": "Customer Service Specialist",
+      "id": "li-e7f395d28e",
+      "title": "Customer Service Advisor",
       "category": "Admin & Customer Support",
-      "organization": "Vested Finance",
-      "location": "🎧 🌍 Bengaluru, Karnataka, India",
-      "salary": "Competitive ($2,000 - $3,500/mo or Market Rate)",
-      "deadline": "Posted: 1 day ago",
-      "summary": "Inbound customer support, user ticket management, and client inquiry resolution for Vested Finance. Direct match with Noah's administrative coordination, technical troubleshooting, and clear written communication.",
-      "apply_url": "https://in.linkedin.com/jobs/view/customer-service-specialist-at-vested-finance-4495091088",
+      "organization": "Calor Gas Ltd",
+      "location": "🎧 🇬🇧 🌍 Plymouth, England, United Kingdom",
+      "salary": "Competitive (£22,000 - £32,000 / yr)",
+      "deadline": "Posted: 1 month ago",
+      "summary": "Customer service representation, user support, and account assistance in the UK for Calor Gas Ltd. Direct alignment with Noah's communication clarity, problem resolution, and support tool proficiency.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/customer-service-advisor-at-calor-gas-ltd-4467755587",
       "match_score": 96,
       "tags": [
-        "Customer Support",
-        "Remote",
-        "Zendesk",
-        "Client Care"
+        "UK CSR",
+        "Customer Service",
+        "United Kingdom",
+        "Client Support"
       ],
       "source": "LinkedIn"
     },
     {
-      "id": "li-95cec763e7",
-      "title": "Bilingual Customer Service Specialist",
+      "id": "li-11f2fa5ccb",
+      "title": "Customer Service Advisor (Spanish Speaking)",
       "category": "Admin & Customer Support",
-      "organization": "Alphanumeric Systems",
-      "location": "🎧 🌍 Toronto, Ontario, Canada",
-      "salary": "Competitive ($2,000 - $3,500/mo or Market Rate)",
-      "deadline": "Posted: 2 months ago",
-      "summary": "Inbound customer support, user ticket management, and client inquiry resolution for Alphanumeric Systems. Direct match with Noah's administrative coordination, technical troubleshooting, and clear written communication.",
-      "apply_url": "https://ca.linkedin.com/jobs/view/bilingual-customer-service-specialist-at-alphanumeric-systems-4472062943",
+      "organization": "Trip.com Group",
+      "location": "🎧 🇬🇧 🌍 Edinburgh, Scotland, United Kingdom",
+      "salary": "Competitive (£22,000 - £32,000 / yr)",
+      "deadline": "Posted: 2 days ago",
+      "summary": "Customer service representation, user support, and account assistance in the UK for Trip.com Group. Direct alignment with Noah's communication clarity, problem resolution, and support tool proficiency.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/customer-service-advisor-spanish-speaking-at-trip-com-group-4495026359",
       "match_score": 96,
       "tags": [
-        "Customer Support",
-        "Remote",
-        "Zendesk",
-        "Client Care"
+        "UK CSR",
+        "Customer Service",
+        "United Kingdom",
+        "Client Support"
       ],
       "source": "LinkedIn"
     },
     {
-      "id": "li-d6f01cbfb4",
-      "title": "Full-Time Customer Service Representative (Urgently Hiring)",
+      "id": "li-aaaefb4ce2",
+      "title": "Membership Support Advisor - Glasgow",
       "category": "Admin & Customer Support",
-      "organization": "MCI",
-      "location": "🎧 🌍 Fulton County, GA",
-      "salary": "Competitive ($2,000 - $3,500/mo or Market Rate)",
+      "organization": "David Lloyd Clubs",
+      "location": "🎧 🇬🇧 🌍 Glasgow, Scotland, United Kingdom",
+      "salary": "Competitive (£22,000 - £32,000 / yr)",
+      "deadline": "Posted: 1 week ago",
+      "summary": "Customer service representation, user support, and account assistance in the UK for David Lloyd Clubs. Direct alignment with Noah's communication clarity, problem resolution, and support tool proficiency.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/membership-support-advisor-glasgow-at-david-lloyd-clubs-4490822537",
+      "match_score": 96,
+      "tags": [
+        "UK CSR",
+        "Customer Service",
+        "United Kingdom",
+        "Client Support"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-4b9bf6d409",
+      "title": "Customer Service Advisor",
+      "category": "Admin & Customer Support",
+      "organization": "Truespeed",
+      "location": "🎧 🇬🇧 🌍 Bath, England, United Kingdom",
+      "salary": "Competitive (£22,000 - £32,000 / yr)",
       "deadline": "Posted: 3 months ago",
-      "summary": "Inbound customer support, user ticket management, and client inquiry resolution for MCI. Direct match with Noah's administrative coordination, technical troubleshooting, and clear written communication.",
-      "apply_url": "https://www.linkedin.com/jobs/view/full-time-customer-service-representative-urgently-hiring-at-mci-4449853797",
+      "summary": "Customer service representation, user support, and account assistance in the UK for Truespeed. Direct alignment with Noah's communication clarity, problem resolution, and support tool proficiency.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/customer-service-advisor-at-truespeed-4460389805",
       "match_score": 96,
       "tags": [
-        "Customer Support",
-        "Remote",
-        "Zendesk",
-        "Client Care"
+        "UK CSR",
+        "Customer Service",
+        "United Kingdom",
+        "Client Support"
       ],
       "source": "LinkedIn"
     },
     {
-      "id": "li-1ff08fd126",
+      "id": "li-28661ff8c5",
       "title": "Customer Service Representative",
       "category": "Admin & Customer Support",
-      "organization": "Propel Holdings",
-      "location": "🎧 🌍 Toronto, Ontario, Canada",
-      "salary": "Competitive ($2,000 - $3,500/mo or Market Rate)",
-      "deadline": "Posted: 1 week ago",
-      "summary": "Inbound customer support, user ticket management, and client inquiry resolution for Propel Holdings. Direct match with Noah's administrative coordination, technical troubleshooting, and clear written communication.",
-      "apply_url": "https://ca.linkedin.com/jobs/view/customer-service-representative-at-propel-holdings-4493260902",
-      "match_score": 96,
-      "tags": [
-        "Customer Support",
-        "Remote",
-        "Zendesk",
-        "Client Care"
-      ],
-      "source": "LinkedIn"
-    },
-    {
-      "id": "li-2faa2d1799",
-      "title": "Business Assistant",
-      "category": "Admin & Customer Support",
-      "organization": "Leicestershire Partnership NHS Trust",
-      "location": "🎧 🇬🇧 🌍 Leicester, England, United Kingdom",
-      "salary": "Competitive (£23,000 - £33,000 / yr)",
-      "deadline": "Posted: 1 day ago",
-      "summary": "Administrative support, scheduling, meeting coordination, and records management in the UK for Leicestershire Partnership NHS Trust. Direct match with Noah's executive administrative track record as General Secretary of EFSA.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/business-assistant-at-leicestershire-partnership-nhs-trust-4495551642",
-      "match_score": 96,
-      "tags": [
-        "UK Admin",
-        "Administrative Assistant",
-        "Office Operations",
-        "United Kingdom"
-      ],
-      "source": "LinkedIn"
-    },
-    {
-      "id": "li-21ac395c2b",
-      "title": "Business Support Administrator",
-      "category": "Admin & Customer Support",
-      "organization": "Berkshire Healthcare NHS Foundation Trust",
-      "location": "🎧 🇬🇧 🌍 Reading, England, United Kingdom",
-      "salary": "Competitive (£23,000 - £33,000 / yr)",
-      "deadline": "Posted: 2 days ago",
-      "summary": "Administrative support, scheduling, meeting coordination, and records management in the UK for Berkshire Healthcare NHS Foundation Trust. Direct match with Noah's executive administrative track record as General Secretary of EFSA.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/business-support-administrator-at-berkshire-healthcare-nhs-foundation-trust-4495293797",
-      "match_score": 96,
-      "tags": [
-        "UK Admin",
-        "Administrative Assistant",
-        "Office Operations",
-        "United Kingdom"
-      ],
-      "source": "LinkedIn"
-    },
-    {
-      "id": "li-a1eaefcd7b",
-      "title": "Administrative Assistant - Global London - PFL",
-      "category": "Admin & Customer Support",
-      "organization": "DAC Beachcroft",
-      "location": "🎧 🇬🇧 🌍 London, England, United Kingdom",
-      "salary": "Competitive (£23,000 - £33,000 / yr)",
-      "deadline": "Posted: 3 days ago",
-      "summary": "Administrative support, scheduling, meeting coordination, and records management in the UK for DAC Beachcroft. Direct match with Noah's executive administrative track record as General Secretary of EFSA.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/administrative-assistant-global-london-pfl-at-dac-beachcroft-4494659117",
-      "match_score": 96,
-      "tags": [
-        "UK Admin",
-        "Administrative Assistant",
-        "Office Operations",
-        "United Kingdom"
-      ],
-      "source": "LinkedIn"
-    },
-    {
-      "id": "li-f14bc2c6ae",
-      "title": "Administration Assistant - SEND",
-      "category": "Admin & Customer Support",
-      "organization": "WMJobs",
-      "location": "🎧 🇬🇧 🌍 Royal Sutton Coldfield, England, United Kingdom",
-      "salary": "Competitive (£23,000 - £33,000 / yr)",
-      "deadline": "Posted: 10 hours ago",
-      "summary": "Administrative support, scheduling, meeting coordination, and records management in the UK for WMJobs. Direct match with Noah's executive administrative track record as General Secretary of EFSA.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/administration-assistant-send-at-wmjobs-4495370053",
-      "match_score": 96,
-      "tags": [
-        "UK Admin",
-        "Administrative Assistant",
-        "Office Operations",
-        "United Kingdom"
-      ],
-      "source": "LinkedIn"
-    },
-    {
-      "id": "li-08bf13e2bf",
-      "title": "Administration Assistant\nEDV/2026/OSPA/04055",
-      "category": "Admin & Customer Support",
-      "organization": "Ormiston Academies Trust",
-      "location": "🎧 🇬🇧 🌍 Little Grimsby, England, United Kingdom",
-      "salary": "Competitive (£23,000 - £33,000 / yr)",
+      "organization": "FNZ",
+      "location": "🎧 🇬🇧 🌍 Bolton, England, United Kingdom",
+      "salary": "Competitive (£22,000 - £32,000 / yr)",
       "deadline": "Posted: 2 weeks ago",
-      "summary": "Administrative support, scheduling, meeting coordination, and records management in the UK for Ormiston Academies Trust. Direct match with Noah's executive administrative track record as General Secretary of EFSA.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/administration-assistant%0Aedv-2026-ospa-04055-at-ormiston-academies-trust-4488380841",
+      "summary": "Customer service representation, user support, and account assistance in the UK for FNZ. Direct alignment with Noah's communication clarity, problem resolution, and support tool proficiency.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/customer-service-representative-at-fnz-4463024223",
       "match_score": 96,
       "tags": [
-        "UK Admin",
-        "Administrative Assistant",
-        "Office Operations",
-        "United Kingdom"
+        "UK CSR",
+        "Customer Service",
+        "United Kingdom",
+        "Client Support"
       ],
       "source": "LinkedIn"
     },
     {
-      "id": "li-791c5a3214",
-      "title": "Administrator",
+      "id": "li-5b8b1b2d2a",
+      "title": "Customer Service Advisor",
       "category": "Admin & Customer Support",
-      "organization": "Orchard Hill College & Academy Trust",
-      "location": "🎧 🇬🇧 🌍 Hambledon, England, United Kingdom",
-      "salary": "Competitive (£23,000 - £33,000 / yr)",
-      "deadline": "Posted: 3 days ago",
-      "summary": "Administrative support, scheduling, meeting coordination, and records management in the UK for Orchard Hill College & Academy Trust. Direct match with Noah's executive administrative track record as General Secretary of EFSA.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/administrator-at-orchard-hill-college-academy-trust-4488886021",
+      "organization": "Aon",
+      "location": "🎧 🇬🇧 🌍 Sheffield, England, United Kingdom",
+      "salary": "Competitive (£22,000 - £32,000 / yr)",
+      "deadline": "Posted: 23 hours ago",
+      "summary": "Customer service representation, user support, and account assistance in the UK for Aon. Direct alignment with Noah's communication clarity, problem resolution, and support tool proficiency.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/customer-service-advisor-at-aon-4495892672",
       "match_score": 96,
       "tags": [
-        "UK Admin",
-        "Administrative Assistant",
-        "Office Operations",
-        "United Kingdom"
+        "UK CSR",
+        "Customer Service",
+        "United Kingdom",
+        "Client Support"
       ],
       "source": "LinkedIn"
     },
     {
-      "id": "li-1295ceac76",
-      "title": "Business Support Administrator #RO #UK",
+      "id": "li-45d6feac61",
+      "title": "Italian speaking Customer Service Agent",
       "category": "Admin & Customer Support",
-      "organization": "CAF (Construcciones y Auxiliar de Ferrocarriles)",
-      "location": "🎧 🇬🇧 🌍 Newport, England, United Kingdom",
-      "salary": "Competitive (£23,000 - £33,000 / yr)",
-      "deadline": "Posted: 3 weeks ago",
-      "summary": "Administrative support, scheduling, meeting coordination, and records management in the UK for CAF (Construcciones y Auxiliar de Ferrocarriles). Direct match with Noah's executive administrative track record as General Secretary of EFSA.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/business-support-administrator-%23ro-%23uk-at-caf-construcciones-y-auxiliar-de-ferrocarriles-4486159509",
+      "organization": "Trip.com Group",
+      "location": "🎧 🇬🇧 🌍 Edinburgh, Scotland, United Kingdom",
+      "salary": "Competitive (£22,000 - £32,000 / yr)",
+      "deadline": "Posted: 4 days ago",
+      "summary": "Customer service representation, user support, and account assistance in the UK for Trip.com Group. Direct alignment with Noah's communication clarity, problem resolution, and support tool proficiency.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/italian-speaking-customer-service-agent-at-trip-com-group-4494324820",
       "match_score": 96,
       "tags": [
-        "UK Admin",
-        "Administrative Assistant",
-        "Office Operations",
-        "United Kingdom"
+        "UK CSR",
+        "Customer Service",
+        "United Kingdom",
+        "Client Support"
       ],
       "source": "LinkedIn"
     },
     {
-      "id": "li-e785731e15",
-      "title": "Administrator",
+      "id": "li-1a9229f27b",
+      "title": "Customer Care Advisor",
       "category": "Admin & Customer Support",
-      "organization": "Morgan Sindall Infrastructure",
-      "location": "🎧 🇬🇧 🌍 Motherwell, Scotland, United Kingdom",
-      "salary": "Competitive (£23,000 - £33,000 / yr)",
-      "deadline": "Posted: 1 week ago",
-      "summary": "Administrative support, scheduling, meeting coordination, and records management in the UK for Morgan Sindall Infrastructure. Direct match with Noah's executive administrative track record as General Secretary of EFSA.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/administrator-at-morgan-sindall-infrastructure-4480794874",
+      "organization": "Lyreco UK and Ireland",
+      "location": "🎧 🇬🇧 🌍 Telford, England, United Kingdom",
+      "salary": "Competitive (£22,000 - £32,000 / yr)",
+      "deadline": "Posted: 2 weeks ago",
+      "summary": "Customer service representation, user support, and account assistance in the UK for Lyreco UK and Ireland. Direct alignment with Noah's communication clarity, problem resolution, and support tool proficiency.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/customer-care-advisor-at-lyreco-uk-and-ireland-4490711414",
       "match_score": 96,
       "tags": [
-        "UK Admin",
-        "Administrative Assistant",
-        "Office Operations",
-        "United Kingdom"
+        "UK CSR",
+        "Customer Service",
+        "United Kingdom",
+        "Client Support"
       ],
       "source": "LinkedIn"
     },
     {
-      "id": "li-8050b523de",
-      "title": "Business Support Administrator #RO #UK",
+      "id": "li-63f5cedb4b",
+      "title": "Customer Service Representative",
       "category": "Admin & Customer Support",
-      "organization": "Caf Rolling Stock Uk Limited",
-      "location": "🎧 🇬🇧 🌍 Newport, England, United Kingdom",
-      "salary": "Competitive (£23,000 - £33,000 / yr)",
-      "deadline": "Posted: 3 weeks ago",
-      "summary": "Administrative support, scheduling, meeting coordination, and records management in the UK for Caf Rolling Stock Uk Limited. Direct match with Noah's executive administrative track record as General Secretary of EFSA.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/business-support-administrator-%23ro-%23uk-at-caf-rolling-stock-uk-limited-4484657598",
+      "organization": "Acorn Group",
+      "location": "🎧 🇬🇧 🌍 Liverpool, England, United Kingdom",
+      "salary": "Competitive (£22,000 - £32,000 / yr)",
+      "deadline": "Posted: 1 day ago",
+      "summary": "Customer service representation, user support, and account assistance in the UK for Acorn Group. Direct alignment with Noah's communication clarity, problem resolution, and support tool proficiency.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/customer-service-representative-at-acorn-group-4488019414",
       "match_score": 96,
       "tags": [
-        "UK Admin",
-        "Administrative Assistant",
-        "Office Operations",
-        "United Kingdom"
+        "UK CSR",
+        "Customer Service",
+        "United Kingdom",
+        "Client Support"
       ],
       "source": "LinkedIn"
     },
     {
-      "id": "li-f64465a7fb",
-      "title": "Administration Assistant",
+      "id": "li-ee9a9273b1",
+      "title": "Customer Care Advisor",
       "category": "Admin & Customer Support",
-      "organization": "Sir Robert McAlpine",
-      "location": "🎧 🇬🇧 🌍 Oxford, England, United Kingdom",
-      "salary": "Competitive (£23,000 - £33,000 / yr)",
-      "deadline": "Posted: 1 week ago",
-      "summary": "Administrative support, scheduling, meeting coordination, and records management in the UK for Sir Robert McAlpine. Direct match with Noah's executive administrative track record as General Secretary of EFSA.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/administration-assistant-at-sir-robert-mcalpine-4490820582",
+      "organization": "Lyreco Group",
+      "location": "🎧 🇬🇧 🌍 Telford, England, United Kingdom",
+      "salary": "Competitive (£22,000 - £32,000 / yr)",
+      "deadline": "Posted: 2 weeks ago",
+      "summary": "Customer service representation, user support, and account assistance in the UK for Lyreco Group. Direct alignment with Noah's communication clarity, problem resolution, and support tool proficiency.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/customer-care-advisor-at-lyreco-group-4490724006",
       "match_score": 96,
       "tags": [
-        "UK Admin",
-        "Administrative Assistant",
-        "Office Operations",
-        "United Kingdom"
+        "UK CSR",
+        "Customer Service",
+        "United Kingdom",
+        "Client Support"
       ],
       "source": "LinkedIn"
     },
@@ -682,116 +625,172 @@
       "source": "Innovate UK KTP Portal"
     },
     {
-      "id": "li-99c8475bf2",
-      "title": "Client Support Specialist",
-      "category": "Admin & Customer Support",
-      "organization": "RealPR Ltd",
-      "location": "🎧 🌍 London, England, United Kingdom",
-      "salary": "Competitive ($2,000 - $3,500/mo or Market Rate)",
-      "deadline": "Posted: 1 day ago",
-      "summary": "Inbound customer support, user ticket management, and client inquiry resolution for RealPR Ltd. Direct match with Noah's administrative coordination, technical troubleshooting, and clear written communication.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/client-support-specialist-at-realpr-ltd-4495592762",
-      "match_score": 95,
-      "tags": [
-        "Customer Support",
-        "Remote",
-        "Zendesk",
-        "Client Care"
-      ],
-      "source": "LinkedIn"
-    },
-    {
-      "id": "li-8d7ce30bb2",
-      "title": "Chat/Phone Support Specialist - Remote",
-      "category": "Admin & Customer Support",
-      "organization": "Inktel Contact Center Solutions",
-      "location": "🎧 🌍 Orlando, FL",
-      "salary": "Competitive ($2,000 - $3,500/mo or Market Rate)",
-      "deadline": "Posted: 6 months ago",
-      "summary": "Inbound customer support, user ticket management, and client inquiry resolution for Inktel Contact Center Solutions. Direct match with Noah's administrative coordination, technical troubleshooting, and clear written communication.",
-      "apply_url": "https://www.linkedin.com/jobs/view/chat-phone-support-specialist-remote-at-inktel-contact-center-solutions-4419883793",
-      "match_score": 95,
-      "tags": [
-        "Customer Support",
-        "Remote",
-        "Zendesk",
-        "Client Care"
-      ],
-      "source": "LinkedIn"
-    },
-    {
-      "id": "li-8082c6c545",
-      "title": "Customer Support Advisor – German Speaking (C1)",
-      "category": "Admin & Customer Support",
-      "organization": "Hiring International Academy",
-      "location": "🎧 🌍 Athens, Attiki, Greece",
-      "salary": "Competitive ($2,000 - $3,500/mo or Market Rate)",
-      "deadline": "Posted: 2 weeks ago",
-      "summary": "Inbound customer support, user ticket management, and client inquiry resolution for Hiring International Academy. Direct match with Noah's administrative coordination, technical troubleshooting, and clear written communication.",
-      "apply_url": "https://gr.linkedin.com/jobs/view/customer-support-advisor-%E2%80%93-german-speaking-c1-at-hiring-international-academy-4488315267",
-      "match_score": 95,
-      "tags": [
-        "Customer Support",
-        "Remote",
-        "Zendesk",
-        "Client Care"
-      ],
-      "source": "LinkedIn"
-    },
-    {
-      "id": "li-4ef35d7f64",
-      "title": "Remote Call Center Representative",
-      "category": "Admin & Customer Support",
-      "organization": "MCI",
-      "location": "🎧 🌍 Fulton County, GA",
-      "salary": "Competitive ($2,000 - $3,500/mo or Market Rate)",
-      "deadline": "Posted: 1 year ago",
-      "summary": "Inbound customer support, user ticket management, and client inquiry resolution for MCI. Direct match with Noah's administrative coordination, technical troubleshooting, and clear written communication.",
-      "apply_url": "https://www.linkedin.com/jobs/view/remote-call-center-representative-at-mci-4241206910",
-      "match_score": 95,
-      "tags": [
-        "Customer Support",
-        "Remote",
-        "Zendesk",
-        "Client Care"
-      ],
-      "source": "LinkedIn"
-    },
-    {
-      "id": "li-a9addd3c60",
-      "title": "Customer Care Specialist",
-      "category": "Admin & Customer Support",
-      "organization": "Alphanumeric Systems",
-      "location": "🎧 🌍 Québec, Quebec, Canada",
-      "salary": "Competitive ($2,000 - $3,500/mo or Market Rate)",
-      "deadline": "Posted: 3 months ago",
-      "summary": "Inbound customer support, user ticket management, and client inquiry resolution for Alphanumeric Systems. Direct match with Noah's administrative coordination, technical troubleshooting, and clear written communication.",
-      "apply_url": "https://ca.linkedin.com/jobs/view/customer-care-specialist-at-alphanumeric-systems-4450767060",
-      "match_score": 95,
-      "tags": [
-        "Customer Support",
-        "Remote",
-        "Zendesk",
-        "Client Care"
-      ],
-      "source": "LinkedIn"
-    },
-    {
-      "id": "li-58d9a70349",
-      "title": "Customer Care Representative",
-      "category": "Admin & Customer Support",
-      "organization": "ZayZoon",
-      "location": "🎧 🌍 Vancouver, British Columbia, Canada",
-      "salary": "Competitive ($2,000 - $3,500/mo or Market Rate)",
+      "id": "li-188a5a2106",
+      "title": "Senior Lead Software Engineer - Python MySQL Developer",
+      "category": "UK Tech & Remote",
+      "organization": "JPMorganChase",
+      "location": "🇬🇧 Greater London, England, United Kingdom",
+      "salary": "Competitive (Market Rate)",
       "deadline": "Posted: 1 week ago",
-      "summary": "Inbound customer support, user ticket management, and client inquiry resolution for ZayZoon. Direct match with Noah's administrative coordination, technical troubleshooting, and clear written communication.",
-      "apply_url": "https://ca.linkedin.com/jobs/view/customer-care-representative-at-zayzoon-4491722195",
+      "summary": "Active opening on LinkedIn in Greater London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/senior-lead-software-engineer-python-mysql-developer-at-jpmorganchase-4484200466",
       "match_score": 95,
       "tags": [
-        "Customer Support",
-        "Remote",
-        "Zendesk",
-        "Client Care"
+        "LinkedIn",
+        "Backend",
+        "Greater London, Engl"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-ee53ded352",
+      "title": "Administrative Assistant - Travel Team",
+      "category": "Admin & Customer Support",
+      "organization": "IES Communications",
+      "location": "🎧 🌍 Tempe, AZ",
+      "salary": "Competitive ($1,800 - $3,000/mo or Market Rate)",
+      "deadline": "Posted: 2 weeks ago",
+      "summary": "Executive scheduling, official documentation, record keeping, and workspace operations for IES Communications. Direct match with Noah's proven background as General Secretary of EFSA managing administrative operations for 1,000+ members.",
+      "apply_url": "https://www.linkedin.com/jobs/view/administrative-assistant-travel-team-at-ies-communications-4488882868",
+      "match_score": 95,
+      "tags": [
+        "Administrative",
+        "Operations",
+        "Google Workspace",
+        "Scheduling"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-1fcf1e6aa7",
+      "title": "Assistant Officer - Administration",
+      "category": "Admin & Customer Support",
+      "organization": "Al Ghurair",
+      "location": "🎧 🌍 Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "salary": "Competitive ($1,800 - $3,000/mo or Market Rate)",
+      "deadline": "Posted: 2 days ago",
+      "summary": "Executive scheduling, official documentation, record keeping, and workspace operations for Al Ghurair. Direct match with Noah's proven background as General Secretary of EFSA managing administrative operations for 1,000+ members.",
+      "apply_url": "https://ae.linkedin.com/jobs/view/assistant-officer-administration-at-al-ghurair-4494331591",
+      "match_score": 95,
+      "tags": [
+        "Administrative",
+        "Operations",
+        "Google Workspace",
+        "Scheduling"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-b387c518fd",
+      "title": "ASSISTENTE ADMINISTRATIVO | AFIRMATIVA PcD",
+      "category": "Admin & Customer Support",
+      "organization": "SGS",
+      "location": "🎧 🌍 Barueri, São Paulo, Brazil",
+      "salary": "Competitive ($1,800 - $3,000/mo or Market Rate)",
+      "deadline": "Posted: 1 week ago",
+      "summary": "Executive scheduling, official documentation, record keeping, and workspace operations for SGS. Direct match with Noah's proven background as General Secretary of EFSA managing administrative operations for 1,000+ members.",
+      "apply_url": "https://br.linkedin.com/jobs/view/assistente-administrativo-afirmativa-pcd-at-sgs-4491651166",
+      "match_score": 95,
+      "tags": [
+        "Administrative",
+        "Operations",
+        "Google Workspace",
+        "Scheduling"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-19b11a7c63",
+      "title": "Secretary",
+      "category": "Admin & Customer Support",
+      "organization": "Aura vacation homes",
+      "location": "🎧 🌍 New Delhi, Delhi, India",
+      "salary": "Competitive ($1,800 - $3,000/mo or Market Rate)",
+      "deadline": "Posted: 4 days ago",
+      "summary": "Executive scheduling, official documentation, record keeping, and workspace operations for Aura vacation homes. Direct match with Noah's proven background as General Secretary of EFSA managing administrative operations for 1,000+ members.",
+      "apply_url": "https://in.linkedin.com/jobs/view/secretary-at-aura-vacation-homes-4493055275",
+      "match_score": 95,
+      "tags": [
+        "Administrative",
+        "Operations",
+        "Google Workspace",
+        "Scheduling"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-a4b47c37fd",
+      "title": "Bilingual Administrative Assistant (English/Spanish)",
+      "category": "Admin & Customer Support",
+      "organization": "UtiliSave LLC",
+      "location": "🎧 🌍 New York, NY",
+      "salary": "Competitive ($1,800 - $3,000/mo or Market Rate)",
+      "deadline": "Posted: 3 weeks ago",
+      "summary": "Executive scheduling, official documentation, record keeping, and workspace operations for UtiliSave LLC. Direct match with Noah's proven background as General Secretary of EFSA managing administrative operations for 1,000+ members.",
+      "apply_url": "https://www.linkedin.com/jobs/view/bilingual-administrative-assistant-english-spanish-at-utilisave-llc-4487533700",
+      "match_score": 95,
+      "tags": [
+        "Administrative",
+        "Operations",
+        "Google Workspace",
+        "Scheduling"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-a51137bebf",
+      "title": "Administrative & Operations Assistant",
+      "category": "Admin & Customer Support",
+      "organization": "KB & Partner (Pvt) Ltd",
+      "location": "🎧 🌍 Go, Tillabéri Region, Niger",
+      "salary": "Competitive ($1,800 - $3,000/mo or Market Rate)",
+      "deadline": "Posted: 1 month ago",
+      "summary": "Executive scheduling, official documentation, record keeping, and workspace operations for KB & Partner (Pvt) Ltd. Direct match with Noah's proven background as General Secretary of EFSA managing administrative operations for 1,000+ members.",
+      "apply_url": "https://ne.linkedin.com/jobs/view/administrative-operations-assistant-at-kb-partner-pvt-ltd-4484175259",
+      "match_score": 95,
+      "tags": [
+        "Administrative",
+        "Operations",
+        "Google Workspace",
+        "Scheduling"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-84a12e07fd",
+      "title": "Administrative & Operations Assistant (UAE National)",
+      "category": "Admin & Customer Support",
+      "organization": "Talents of Endearment",
+      "location": "🎧 🌍 Dubai, Dubai, United Arab Emirates",
+      "salary": "Competitive ($1,800 - $3,000/mo or Market Rate)",
+      "deadline": "Posted: 5 days ago",
+      "summary": "Executive scheduling, official documentation, record keeping, and workspace operations for Talents of Endearment. Direct match with Noah's proven background as General Secretary of EFSA managing administrative operations for 1,000+ members.",
+      "apply_url": "https://ae.linkedin.com/jobs/view/administrative-operations-assistant-uae-national-at-talents-of-endearment-4494195097",
+      "match_score": 95,
+      "tags": [
+        "Administrative",
+        "Operations",
+        "Google Workspace",
+        "Scheduling"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-0d4850c8e2",
+      "title": "Office Support Coordinator",
+      "category": "Admin & Customer Support",
+      "organization": "Sideletter Law",
+      "location": "🎧 🌍 Stuttgart, Baden-Württemberg, Germany",
+      "salary": "Competitive ($1,800 - $3,000/mo or Market Rate)",
+      "deadline": "Posted: 6 hours ago",
+      "summary": "Executive scheduling, official documentation, record keeping, and workspace operations for Sideletter Law. Direct match with Noah's proven background as General Secretary of EFSA managing administrative operations for 1,000+ members.",
+      "apply_url": "https://de.linkedin.com/jobs/view/office-support-coordinator-at-sideletter-law-4495391276",
+      "match_score": 95,
+      "tags": [
+        "Administrative",
+        "Operations",
+        "Google Workspace",
+        "Scheduling"
       ],
       "source": "LinkedIn"
     },
@@ -854,15 +853,69 @@
       "source": "Curated Global Remote"
     },
     {
-      "id": "li-87dc5da58c",
-      "title": "Senior Python Developer",
+      "id": "li-b0efe6ad97",
+      "title": "Senior Backend Engineer",
       "category": "UK Tech & Remote",
-      "organization": "iFindTech Ltd",
+      "organization": "Plentific",
+      "location": "🇬🇧 London, England, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 2 months ago",
+      "summary": "Active opening on LinkedIn in London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/senior-backend-engineer-at-plentific-4472795857",
+      "match_score": 93,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London, England, Uni"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-726639fb4c",
+      "title": "Backend Developer- Python",
+      "category": "UK Tech & Remote",
+      "organization": "HP",
+      "location": "🇬🇧 Cambridge, England, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 4 days ago",
+      "summary": "Active opening on LinkedIn in Cambridge, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/backend-developer-python-at-hp-4494445605",
+      "match_score": 93,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "Cambridge, England, "
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-2e7270cd7c",
+      "title": "Senior Backend Engineer",
+      "category": "UK Tech & Remote",
+      "organization": "Aurora",
+      "location": "🇬🇧 London, England, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 6 months ago",
+      "summary": "Active opening on LinkedIn in London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/senior-backend-engineer-at-aurora-4432551482",
+      "match_score": 93,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London, England, Uni"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-2214ea9a5d",
+      "title": "Senior Backend Engineer",
+      "category": "UK Tech & Remote",
+      "organization": "9fin",
       "location": "🇬🇧 London Area, United Kingdom",
       "salary": "Competitive (Market Rate)",
       "deadline": "Posted: 2 weeks ago",
       "summary": "Active opening on LinkedIn in London Area, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/senior-python-developer-at-ifindtech-ltd-4473665318",
+      "apply_url": "https://uk.linkedin.com/jobs/view/senior-backend-engineer-at-9fin-4471526352",
       "match_score": 93,
       "tags": [
         "LinkedIn",
@@ -872,69 +925,15 @@
       "source": "LinkedIn"
     },
     {
-      "id": "li-7cfdc6710d",
-      "title": "Member of Technical Staff - Backend",
+      "id": "li-e7fdffb702",
+      "title": "Software Engineer - Backend",
       "category": "UK Tech & Remote",
-      "organization": "Model ML",
-      "location": "🇬🇧 London, England, United Kingdom",
-      "salary": "Competitive (Market Rate)",
-      "deadline": "Posted: 2 months ago",
-      "summary": "Active opening on LinkedIn in London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/member-of-technical-staff-backend-at-model-ml-4467840424",
-      "match_score": 93,
-      "tags": [
-        "LinkedIn",
-        "Backend",
-        "London, England, Uni"
-      ],
-      "source": "LinkedIn"
-    },
-    {
-      "id": "li-721fdb47c0",
-      "title": "Senior Backend Engineer - Introducer Tech",
-      "category": "UK Tech & Remote",
-      "organization": "iwoca",
-      "location": "🇬🇧 London, England, United Kingdom",
-      "salary": "Competitive (Market Rate)",
-      "deadline": "Posted: 4 weeks ago",
-      "summary": "Active opening on LinkedIn in London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/senior-backend-engineer-introducer-tech-at-iwoca-4484993215",
-      "match_score": 93,
-      "tags": [
-        "LinkedIn",
-        "Backend",
-        "London, England, Uni"
-      ],
-      "source": "LinkedIn"
-    },
-    {
-      "id": "li-98a8f93e5c",
-      "title": "Mid Level Python Django Developer",
-      "category": "UK Tech & Remote",
-      "organization": "RWS",
-      "location": "🇬🇧 London, England, United Kingdom",
-      "salary": "Competitive (Market Rate)",
-      "deadline": "Posted: 3 days ago",
-      "summary": "Active opening on LinkedIn in London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/mid-level-python-django-developer-at-rws-4493035596",
-      "match_score": 93,
-      "tags": [
-        "LinkedIn",
-        "Backend",
-        "London, England, Uni"
-      ],
-      "source": "LinkedIn"
-    },
-    {
-      "id": "li-dac809148c",
-      "title": "Python Software Engineer",
-      "category": "UK Tech & Remote",
-      "organization": "Opus Resourcing Ltd",
+      "organization": "Pexip",
       "location": "🇬🇧 Reading, England, United Kingdom",
       "salary": "Competitive (Market Rate)",
-      "deadline": "Posted: 4 days ago",
+      "deadline": "Posted: 2 days ago",
       "summary": "Active opening on LinkedIn in Reading, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/python-software-engineer-at-opus-resourcing-ltd-4494342360",
+      "apply_url": "https://uk.linkedin.com/jobs/view/software-engineer-backend-at-pexip-4495002722",
       "match_score": 93,
       "tags": [
         "LinkedIn",
@@ -944,38 +943,110 @@
       "source": "LinkedIn"
     },
     {
-      "id": "li-185721e61a",
-      "title": "Python Developer",
+      "id": "li-a7a3b8beb6",
+      "title": "Senior Python Django Developer",
       "category": "UK Tech & Remote",
-      "organization": "VE3",
-      "location": "🇬🇧 Maidenhead, England, United Kingdom",
+      "organization": "RWS",
+      "location": "🇬🇧 London, England, United Kingdom",
       "salary": "Competitive (Market Rate)",
       "deadline": "Posted: 2 weeks ago",
-      "summary": "Active opening on LinkedIn in Maidenhead, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/python-developer-at-ve3-4490356227",
+      "summary": "Active opening on LinkedIn in London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/senior-python-django-developer-at-rws-4479416213",
       "match_score": 93,
       "tags": [
         "LinkedIn",
         "Backend",
-        "Maidenhead, England,"
+        "London, England, Uni"
       ],
       "source": "LinkedIn"
     },
     {
-      "id": "li-f17c2c9f2f",
-      "title": "Senior Python Developer- Django",
+      "id": "li-a0dadbcf21",
+      "title": "Senior Software Engineer (Python, Backend)",
       "category": "UK Tech & Remote",
-      "organization": "Johnson Controls",
-      "location": "🇬🇧 Belfast, Northern Ireland, United Kingdom",
+      "organization": "Octopus Energy",
+      "location": "🇬🇧 London, England, United Kingdom",
       "salary": "Competitive (Market Rate)",
-      "deadline": "Posted: 1 week ago",
-      "summary": "Active opening on LinkedIn in Belfast, Northern Ireland, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/senior-python-developer-django-at-johnson-controls-4490838805",
+      "deadline": "Posted: 1 day ago",
+      "summary": "Active opening on LinkedIn in London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/senior-software-engineer-python-backend-at-octopus-energy-4495591987",
       "match_score": 93,
       "tags": [
         "LinkedIn",
         "Backend",
-        "Belfast, Northern Ir"
+        "London, England, Uni"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-a6585d6c74",
+      "title": "Python Developer - New AI Team - London - Up to £110k",
+      "category": "UK Tech & Remote",
+      "organization": "Oliver Bernard",
+      "location": "🇬🇧 London Area, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 4 weeks ago",
+      "summary": "Active opening on LinkedIn in London Area, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/python-developer-new-ai-team-london-up-to-%C2%A3110k-at-oliver-bernard-4483441365",
+      "match_score": 93,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London Area, United "
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-b0affc2cec",
+      "title": "Senior & Lead Backend Engineers (Python) | AI FinTech SaaS | US expansion | Build & Own Products, and New Features, End-to-End | £100-160k + Equity | London, Hybrid",
+      "category": "UK Tech & Remote",
+      "organization": "Owen Thomas | B Corp™",
+      "location": "🇬🇧 London Area, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 11 hours ago",
+      "summary": "Active opening on LinkedIn in London Area, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/senior-lead-backend-engineers-python-ai-fintech-saas-us-expansion-build-own-products-and-new-features-end-to-end-%C2%A3100-160k-%2B-equity-london-hybrid-at-owen-thomas-b-corp%E2%84%A2-4496022836",
+      "match_score": 93,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London Area, United "
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-d26a34a93b",
+      "title": "Founding Backend Engineer",
+      "category": "Visa Sponsored (UK / Global)",
+      "organization": "Albert Bow",
+      "location": "🇬🇧 London Area, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 1 week ago",
+      "summary": "Active opening on LinkedIn in London Area, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/founding-backend-engineer-at-albert-bow-4490875231",
+      "match_score": 93,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London Area, United "
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-a320748955",
+      "title": "Senior Product Engineer (Python / Go / TS ) | Production Agentic AI | B2C Start-up, Series A | £100k-£250k + Equity | London (5 Days) | Visa Sponsorship + Relocation",
+      "category": "Visa Sponsored (UK / Global)",
+      "organization": "Owen Thomas | B Corp™",
+      "location": "🇬🇧 London Area, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 11 hours ago",
+      "summary": "Active opening on LinkedIn in London Area, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/senior-product-engineer-python-go-ts-production-agentic-ai-b2c-start-up-series-a-%C2%A3100k-%C2%A3250k-%2B-equity-london-5-days-visa-sponsorship-%2B-relocation-at-owen-thomas-b-corp%E2%84%A2-4496039076",
+      "match_score": 93,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London Area, United "
       ],
       "source": "LinkedIn"
     },
@@ -1069,24 +1140,6 @@
         "video"
       ],
       "source": "Remotive Remote API"
-    },
-    {
-      "id": "li-db91e9eeef",
-      "title": "Senior Software Engineer",
-      "category": "UK Tech & Remote",
-      "organization": "Burns Sheehan",
-      "location": "🇬🇧 London Area, United Kingdom",
-      "salary": "Competitive (Market Rate)",
-      "deadline": "Posted: 1 week ago",
-      "summary": "Active opening on LinkedIn in London Area, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/senior-software-engineer-at-burns-sheehan-4492471346",
-      "match_score": 87,
-      "tags": [
-        "LinkedIn",
-        "Backend",
-        "London Area, United "
-      ],
-      "source": "LinkedIn"
     },
     {
       "id": "ktp-437a37951c",
@@ -1288,24 +1341,6 @@
       "source": "Remotive Remote API"
     },
     {
-      "id": "li-c20fc68943",
-      "title": "Senior Django Developer",
-      "category": "UK Tech & Remote",
-      "organization": "Foxley Talent",
-      "location": "🇬🇧 Greater London, England, United Kingdom",
-      "salary": "Competitive (Market Rate)",
-      "deadline": "Posted: 2 weeks ago",
-      "summary": "Active opening on LinkedIn in Greater London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/senior-django-developer-at-foxley-talent-4488780100",
-      "match_score": 83,
-      "tags": [
-        "LinkedIn",
-        "Backend",
-        "Greater London, Engl"
-      ],
-      "source": "LinkedIn"
-    },
-    {
       "id": "wf-3aa2aa4cbc",
       "title": "Customer Service Representative",
       "category": "Remote Worldwide",
@@ -1322,24 +1357,6 @@
         "Backend"
       ],
       "source": "Wellfound"
-    },
-    {
-      "id": "li-279711c674",
-      "title": "Back End Developer",
-      "category": "UK Tech & Remote",
-      "organization": "Anson McCade",
-      "location": "🇬🇧 London Area, United Kingdom",
-      "salary": "Competitive (Market Rate)",
-      "deadline": "Posted: 2 weeks ago",
-      "summary": "Active opening on LinkedIn in London Area, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/back-end-developer-at-anson-mccade-4486698585",
-      "match_score": 75,
-      "tags": [
-        "LinkedIn",
-        "Backend",
-        "London Area, United "
-      ],
-      "source": "LinkedIn"
     },
     {
       "id": "ktp-1d9e7801af",
@@ -1360,6 +1377,114 @@
         "Tech Bridge"
       ],
       "source": "Innovate UK KTP Portal"
+    },
+    {
+      "id": "li-0d76068335",
+      "title": "Senior Member of Research Staff (London)",
+      "category": "Visa Sponsored (UK / Global)",
+      "organization": "The Voleon Group",
+      "location": "🇬🇧 London, England, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 13 hours ago",
+      "summary": "Active opening on LinkedIn in London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/senior-member-of-research-staff-london-at-the-voleon-group-4407418327",
+      "match_score": 70,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London, England, Uni"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-524885b7a8",
+      "title": "Member of Technical Staff - Pre-Training",
+      "category": "Visa Sponsored (UK / Global)",
+      "organization": "Reflection",
+      "location": "🇬🇧 London, England, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 2 days ago",
+      "summary": "Active opening on LinkedIn in London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/member-of-technical-staff-pre-training-at-reflection-4324668808",
+      "match_score": 65,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London, England, Uni"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-ab94178181",
+      "title": "Senior Data Engineer",
+      "category": "Visa Sponsored (UK / Global)",
+      "organization": "Oliver Bernard",
+      "location": "🇬🇧 London Area, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 3 days ago",
+      "summary": "Active opening on LinkedIn in London Area, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/senior-data-engineer-at-oliver-bernard-4493419874",
+      "match_score": 65,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London Area, United "
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-fc1c31afeb",
+      "title": "Data Scientist",
+      "category": "Visa Sponsored (UK / Global)",
+      "organization": "Viridien",
+      "location": "🇬🇧 Llandudno, Wales, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 6 months ago",
+      "summary": "Active opening on LinkedIn in Llandudno, Wales, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/data-scientist-at-viridien-4349587418",
+      "match_score": 65,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "Llandudno, Wales, Un"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-5fa4493a33",
+      "title": "Member of Technical Staff - Multilingual Data",
+      "category": "Visa Sponsored (UK / Global)",
+      "organization": "Reflection",
+      "location": "🇬🇧 London, England, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 1 week ago",
+      "summary": "Active opening on LinkedIn in London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/member-of-technical-staff-multilingual-data-at-reflection-4464881469",
+      "match_score": 65,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London, England, Uni"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-a635f26219",
+      "title": "Full Stack (Back-End Leaning)",
+      "category": "Visa Sponsored (UK / Global)",
+      "organization": "Solve Intelligence",
+      "location": "🇬🇧 London, England, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 5 months ago",
+      "summary": "Active opening on LinkedIn in London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/full-stack-back-end-leaning-at-solve-intelligence-4427943846",
+      "match_score": 65,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London, England, Uni"
+      ],
+      "source": "LinkedIn"
     },
     {
       "id": "wf-0f8f4b55f3",
