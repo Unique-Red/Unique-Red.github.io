@@ -27,6 +27,7 @@
   let currentCategory = 'all';
   let currentStatusFilter = 'all';
   let searchQuery = '';
+  let only24h = false;
 
   // DOM Elements
   const jobsGrid = document.getElementById('radar-jobs-grid');
@@ -167,6 +168,16 @@
       });
     }
 
+    // 24 Hours quick toggle
+    const toggle24hBtn = document.getElementById('btn-toggle-24h');
+    if (toggle24hBtn) {
+      toggle24hBtn.addEventListener('click', () => {
+        only24h = !only24h;
+        toggle24hBtn.classList.toggle('active', only24h);
+        renderJobs();
+      });
+    }
+
     // Modal close
     if (modalCloseBtn) {
       modalCloseBtn.addEventListener('click', closeModal);
@@ -200,6 +211,7 @@
       const tags = (job.tags || []).map(t => t.toLowerCase());
 
       const matchesCategory = (currentCategory === 'all') ||
+        (currentCategory === 'yc-startups' && (cat.includes('yc') || cat.includes('y combinator') || cat.includes('funded') || tags.some(t => t.includes('yc') || t.includes('y combinator') || t.includes('funded')))) ||
         (currentCategory === 'admin-support' && (cat.includes('support') || cat.includes('admin') || cat.includes('customer') || title.includes('support') || title.includes('admin') || title.includes('customer') || title.includes('assistant') || tags.some(t => t.includes('support') || t.includes('admin') || t.includes('customer')))) ||
         (currentCategory === 'ktp' && (cat.includes('ktp') || title.includes('ktp'))) ||
         (currentCategory === 'uk-remote' && (cat.includes('uk') || loc.includes('uk') || loc.includes('united kingdom') || loc.includes('london'))) ||
@@ -220,7 +232,14 @@
       const savedStatus = getJobStatus(job.id);
       const matchesStatus = (currentStatusFilter === 'all') || (savedStatus === currentStatusFilter);
 
-      return matchesCategory && matchesSearch && matchesStatus;
+      // 24 Hours filter match
+      const deadline = (job.deadline || '').toLowerCase();
+      const summary = (job.summary || '').toLowerCase();
+      const tagsStr = (job.tags || []).join(' ').toLowerCase();
+      const is24h = deadline.includes('24h') || deadline.includes('recent') || deadline.includes('hour') || deadline.includes('today') || deadline.includes('1 day') || summary.includes('24h') || tagsStr.includes('24h') || tagsStr.includes('recent') || tagsStr.includes('new');
+      const matches24h = !only24h || is24h;
+
+      return matchesCategory && matchesSearch && matchesStatus && matches24h;
     });
   }
 
@@ -244,16 +263,20 @@
 
     jobsGrid.innerHTML = filtered.map(job => {
       const status = getJobStatus(job.id);
-      const isSupport = (job.category || '').includes('Support') || (job.category || '').includes('Admin') || (job.title || '').toLowerCase().includes('support') || (job.title || '').toLowerCase().includes('admin') || (job.title || '').toLowerCase().includes('customer') || (job.title || '').toLowerCase().includes('assistant');
-      const isKtp = !isSupport && (job.category.includes('KTP') || job.title.includes('KTP'));
-      const isNg = !isSupport && (job.category.includes('Nigeria') || job.location.includes('Nigeria') || job.location.includes('🇳🇬'));
-      const isVisa = !isSupport && (job.category.includes('Visa') || job.title.toLowerCase().includes('visa') || (job.tags && job.tags.some(t => t.toLowerCase().includes('visa'))));
-      const isUk = !isSupport && !isKtp && !isNg && !isVisa && (job.category.includes('UK') || job.location.includes('🇬🇧') || job.location.includes('United Kingdom'));
+      const isYc = (job.category || '').includes('YC') || (job.category || '').includes('Y Combinator') || (job.tags || []).some(t => t.toLowerCase().includes('yc') || t.toLowerCase().includes('y combinator') || t.toLowerCase().includes('funded'));
+      const isSupport = !isYc && ((job.category || '').includes('Support') || (job.category || '').includes('Admin') || (job.title || '').toLowerCase().includes('support') || (job.title || '').toLowerCase().includes('admin') || (job.title || '').toLowerCase().includes('customer') || (job.title || '').toLowerCase().includes('assistant'));
+      const isKtp = !isYc && !isSupport && (job.category.includes('KTP') || job.title.includes('KTP'));
+      const isNg = !isYc && !isSupport && (job.category.includes('Nigeria') || job.location.includes('Nigeria') || job.location.includes('🇳🇬'));
+      const isVisa = !isYc && !isSupport && (job.category.includes('Visa') || job.title.toLowerCase().includes('visa') || (job.tags && job.tags.some(t => t.toLowerCase().includes('visa'))));
+      const isUk = !isYc && !isSupport && !isKtp && !isNg && !isVisa && (job.category.includes('UK') || job.location.includes('🇬🇧') || job.location.includes('United Kingdom'));
 
-      const catClass = isSupport ? 'cat-support' : (isKtp ? 'cat-ktp' : (isNg ? 'cat-ng' : (isVisa ? 'cat-visa' : (isUk ? 'cat-uk' : 'cat-remote'))));
-      const catIcon = isSupport ? 'fa-headset' : (isKtp ? 'fa-graduation-cap' : (isNg ? 'fa-globe-africa' : (isVisa ? 'fa-plane-departure' : (isUk ? 'fa-flag' : 'fa-network-wired'))));
+      const catClass = isYc ? 'cat-yc' : (isSupport ? 'cat-support' : (isKtp ? 'cat-ktp' : (isNg ? 'cat-ng' : (isVisa ? 'cat-visa' : (isUk ? 'cat-uk' : 'cat-remote')))));
+      const catIcon = isYc ? 'fa-rocket' : (isSupport ? 'fa-headset' : (isKtp ? 'fa-graduation-cap' : (isNg ? 'fa-globe-africa' : (isVisa ? 'fa-plane-departure' : (isUk ? 'fa-flag' : 'fa-network-wired')))));
       const matchScore = job.match_score || 95;
       const matchClass = matchScore >= 95 ? 'match-high' : 'match-med';
+
+      const is24h = (job.deadline || '').toLowerCase().includes('24h') || (job.deadline || '').toLowerCase().includes('recent') || (job.deadline || '').toLowerCase().includes('hour') || (job.tags || []).some(t => t.toLowerCase().includes('24h'));
+      const badge24hHtml = is24h ? `<span class="badge-24h"><i class="fas fa-bolt"></i> Past 24h</span>` : '';
 
       const tagsHtml = (job.tags || []).slice(0, 4).map(tag =>
         `<span class="radar-tag">${escapeHtml(tag)}</span>`
@@ -265,9 +288,12 @@
             <span class="radar-category-pill ${catClass}">
               <i class="fas ${catIcon}"></i> ${escapeHtml(job.category)}
             </span>
-            <span class="radar-match-badge ${matchClass}" title="Match based on Noah's backend systems & AI research background">
-              <span class="match-pulse"></span> ${matchScore}% Match
-            </span>
+            <div style="display: flex; align-items: center; gap: 8px;">
+              ${badge24hHtml}
+              <span class="radar-match-badge ${matchClass}" title="Match based on Noah's backend systems & AI research background">
+                <span class="match-pulse"></span> ${matchScore}% Match
+              </span>
+            </div>
           </div>
 
           <h3 class="radar-card-title">${escapeHtml(job.title)}</h3>
@@ -350,6 +376,11 @@
   // Update counts in tabs
   function updateCategoryCounts() {
     const total = jobsData.length;
+    const ycCount = jobsData.filter(j => {
+      const c = (j.category || '').toLowerCase();
+      const tags = (j.tags || []).map(x => x.toLowerCase());
+      return c.includes('yc') || c.includes('y combinator') || c.includes('funded') || tags.some(x => x.includes('yc') || x.includes('y combinator') || x.includes('funded'));
+    }).length;
     const adminSupportCount = jobsData.filter(j => {
       const c = (j.category || '').toLowerCase();
       const t = (j.title || '').toLowerCase();
@@ -384,6 +415,7 @@
     }).length;
 
     const countAllEl = document.getElementById('count-all');
+    const countYcEl = document.getElementById('count-yc-startups');
     const countAdminSupportEl = document.getElementById('count-admin-support');
     const countKtpEl = document.getElementById('count-ktp');
     const countUkEl = document.getElementById('count-uk-remote');
@@ -392,6 +424,7 @@
     const countGlobalEl = document.getElementById('count-global-remote');
 
     if (countAllEl) countAllEl.textContent = total;
+    if (countYcEl) countYcEl.textContent = ycCount;
     if (countAdminSupportEl) countAdminSupportEl.textContent = adminSupportCount;
     if (countKtpEl) countKtpEl.textContent = ktpCount;
     if (countUkEl) countUkEl.textContent = ukCount;
@@ -450,9 +483,39 @@
 
   // Context-Aware Storytelling Cover Letter Generator (Why Company, Why Me, Proof Points, Challenge Offer)
   function generateTailoredStatement(job) {
-    const isSupport = (job.category || '').includes('Support') || (job.category || '').includes('Admin') || (job.title || '').toLowerCase().includes('support') || (job.title || '').toLowerCase().includes('admin') || (job.title || '').toLowerCase().includes('customer') || (job.title || '').toLowerCase().includes('assistant');
-    const isKtp = !isSupport && ((job.category || '').includes('KTP') || (job.title || '').includes('KTP'));
-    const isNg = !isSupport && ((job.category || '').includes('Nigeria') || (job.location || '').includes('Nigeria') || (job.location || '').includes('🇳🇬'));
+    const isYc = (job.category || '').includes('YC') || (job.category || '').includes('Y Combinator') || (job.tags || []).some(t => t.toLowerCase().includes('yc') || t.toLowerCase().includes('y combinator') || t.toLowerCase().includes('funded'));
+    const isSupport = !isYc && ((job.category || '').includes('Support') || (job.category || '').includes('Admin') || (job.title || '').toLowerCase().includes('support') || (job.title || '').toLowerCase().includes('admin') || (job.title || '').toLowerCase().includes('customer') || (job.title || '').toLowerCase().includes('assistant'));
+    const isKtp = !isYc && !isSupport && ((job.category || '').includes('KTP') || (job.title || '').includes('KTP'));
+    const isNg = !isYc && !isSupport && ((job.category || '').includes('Nigeria') || (job.location || '').includes('Nigeria') || (job.location || '').includes('🇳🇬'));
+
+    if (isYc) {
+      return `Dear Founders and Hiring Team at ${job.organization},
+
+I'd love to join ${job.organization} as a ${job.title}.
+
+Why ${job.organization}? I am energized by early-stage, fast-moving venture-backed teams that move with high agency and relentless customer focus. Looking at what ${job.organization} is building, you are solving a meaningful problem with huge market leverage. Fresh off your fundraising milestone, scaling your core product and infrastructure requires engineers who take extreme ownership, communicate proactively, and ship resilient code without endless meetings. I want to build that alongside you.
+
+Why me? I am a Backend Systems & Software Engineer with 4+ years of production experience and published AI research credentials. I thrive in high-velocity startup environments where wearing multiple hats and moving from 0 to 1 is standard:
+• Production Microservices & High-Availability: Architected distributed microservices and low-latency geospatial notification pipelines at Alerte Universal; engineered AWS ECS reconciliation systems cutting API latency by 30% at Agoldresourcing.
+• Core Stack Mastery: Deep hands-on proficiency in Python (FastAPI, Flask, Django), Golang, Rust, PostgreSQL, Redis, Docker, and distributed event-driven systems.
+• AI Research & Production Pragmatism (Jan 2026): Co-authored peer-reviewed research on applied AI assistive tech (indexed on CERN/Zenodo and ResearchGate), bridging frontier research with production delivery.
+• Extreme Ownership & Reliability: From scoping backend architecture to debugging user-facing edge cases and handling customer support operations, I take total responsibility for uptime and execution.
+• Remote Productivity: Equipped with high-speed redundant fiber connections, a dedicated setup, and strong overlap across US, UK, and European time zones.
+
+Am I fit for this? Absolutely. I bring the speed of a startup builder with the discipline of a distributed systems engineer. I don't wait for tickets to be assigned—I identify friction, write tests, ship fixes, and support users.
+
+Do you think I am fit? In true startup spirit, let's skip the small talk: test my velocity with a real engineering take-home task, API challenge, or rapid prototype build this week.
+
+Excited about what you're creating at ${job.organization}.
+
+Best,
+${CANDIDATE.name}
+Software & Systems Engineer | AI Research Co-Author
+Email: ${CANDIDATE.email}
+Portfolio: ${CANDIDATE.portfolio}
+LinkedIn: ${CANDIDATE.linkedin}
+GitHub: ${CANDIDATE.github}`;
+    }
 
     if (isSupport) {
       return `Dear Hiring Manager at ${job.organization},

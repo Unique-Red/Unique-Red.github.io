@@ -152,7 +152,7 @@
 
     .radar-search-bar-row {
       display: grid;
-      grid-template-columns: 1fr 220px;
+      grid-template-columns: 1fr auto 190px;
       gap: 14px;
     }
 
@@ -285,6 +285,10 @@
               <i class="fas fa-layer-group"></i> All Openings
               <span class="badge-count" id="count-all">...</span>
             </button>
+            <button class="radar-tab-btn" data-category="yc-startups">
+              <i class="fas fa-rocket"></i> 🚀 YC &amp; Funded Startups
+              <span class="badge-count" id="count-yc-startups">...</span>
+            </button>
             <button class="radar-tab-btn" data-category="admin-support">
               <i class="fas fa-headset"></i> Admin &amp; Customer Support
               <span class="badge-count" id="count-admin-support">...</span>
@@ -318,10 +322,14 @@
                 type="text" 
                 id="radar-search-input" 
                 class="radar-search-input" 
-                placeholder="Filter by title, company, keyword (e.g. Customer Support, Admin, Python, Innovate UK)..."
+                placeholder="Filter by title, company, keyword (e.g. Y Combinator, Python, Customer Support)..."
                 autocomplete="off"
               >
             </div>
+
+            <button type="button" id="btn-toggle-24h" class="filter-24h-btn" title="Filter to show only jobs posted within the last 24 hours">
+              <i class="fas fa-bolt"></i> 🔥 Past 24h Only
+            </button>
 
             <select id="radar-status-filter" class="radar-filter-select" aria-label="Filter by Application Status">
               <option value="all">All Application Statuses</option>
@@ -332,14 +340,17 @@
             </select>
           </div>
 
-          <!-- Indeed 1-Click Deep Search Launchers -->
+          <!-- Indeed & YC 1-Click Deep Search Launchers -->
           <div class="indeed-launchers-bar">
-            <span class="indeed-launchers-label"><i class="fas fa-bolt"></i> Indeed 1-Click Launchers:</span>
-            <a href="https://uk.indeed.com/jobs?q=python+backend&l=United+Kingdom&fromage=1" target="_blank" rel="noopener noreferrer" class="indeed-launcher-btn" title="Search Indeed UK for Python Backend jobs posted in the last 24h">
-              <i class="fas fa-search"></i> Indeed UK (Backend, 24h) <i class="fas fa-external-link-alt"></i>
+            <span class="indeed-launchers-label"><i class="fas fa-bolt"></i> 1-Click Launchers (Past 24h):</span>
+            <a href="https://www.workatastartup.com/companies?sortBy=created_desc" target="_blank" rel="noopener noreferrer" class="indeed-launcher-btn" title="Browse Y Combinator Work at a Startup companies sorted by newest postings">
+              <i class="fas fa-rocket"></i> YC Work at a Startup (Newest) <i class="fas fa-external-link-alt"></i>
             </a>
-            <a href="https://ng.indeed.com/jobs?q=backend+engineer+python&l=Nigeria&fromage=1" target="_blank" rel="noopener noreferrer" class="indeed-launcher-btn" title="Search Indeed Nigeria for Backend Engineer Python jobs posted in the last 24h">
-              <i class="fas fa-search"></i> Indeed NG (Backend, 24h) <i class="fas fa-external-link-alt"></i>
+            <a href="https://www.indeed.com/jobs?q=%22Y+Combinator%22+OR+%22backed+by+Y+Combinator%22&fromage=1" target="_blank" rel="noopener noreferrer" class="indeed-launcher-btn" title="Search Indeed for Y Combinator backed startups posted in the last 24h">
+              <i class="fas fa-bolt"></i> Indeed YC Startups (24h) <i class="fas fa-external-link-alt"></i>
+            </a>
+            <a href="https://www.indeed.com/jobs?q=%22just+raised%22+OR+%22Series+A%22+python&fromage=1" target="_blank" rel="noopener noreferrer" class="indeed-launcher-btn" title="Search Indeed for recently funded startups posted in the last 24h">
+              <i class="fas fa-seedling"></i> Indeed Funded Startups (24h) <i class="fas fa-external-link-alt"></i>
             </a>
             <a href="https://uk.indeed.com/jobs?q=customer+service+representative&l=United+Kingdom&fromage=1" target="_blank" rel="noopener noreferrer" class="indeed-launcher-btn" title="Search Indeed UK for Customer Service Representative (CSR) jobs posted in the last 24h">
               <i class="fas fa-headset"></i> Indeed UK CSR (24h) <i class="fas fa-external-link-alt"></i>
@@ -347,11 +358,8 @@
             <a href="https://uk.indeed.com/jobs?q=administrative+assistant&l=United+Kingdom&fromage=1" target="_blank" rel="noopener noreferrer" class="indeed-launcher-btn" title="Search Indeed UK for Administrative Assistant jobs posted in the last 24h">
               <i class="fas fa-file-alt"></i> Indeed UK Admin (24h) <i class="fas fa-external-link-alt"></i>
             </a>
-            <a href="https://www.indeed.com/jobs?q=customer+support+representative+remote&fromage=1" target="_blank" rel="noopener noreferrer" class="indeed-launcher-btn" title="Search Indeed Global for Remote Customer Support Representative jobs posted in the last 24h">
-              <i class="fas fa-headset"></i> Indeed Remote CSR (24h) <i class="fas fa-external-link-alt"></i>
-            </a>
-            <a href="https://www.indeed.com/jobs?q=administrative+assistant+remote&fromage=1" target="_blank" rel="noopener noreferrer" class="indeed-launcher-btn" title="Search Indeed Global for Remote Administrative Assistant jobs posted in the last 24h">
-              <i class="fas fa-file-alt"></i> Indeed Remote Admin (24h) <i class="fas fa-external-link-alt"></i>
+            <a href="https://uk.indeed.com/jobs?q=python+backend&l=United+Kingdom&fromage=1" target="_blank" rel="noopener noreferrer" class="indeed-launcher-btn" title="Search Indeed UK for Python Backend jobs posted in the last 24h">
+              <i class="fas fa-search"></i> Indeed UK Backend (24h) <i class="fas fa-external-link-alt"></i>
             </a>
           </div>
         </div>

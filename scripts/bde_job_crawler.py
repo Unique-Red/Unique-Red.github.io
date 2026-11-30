@@ -469,6 +469,10 @@ def send_telegram_alert(new_jobs, bot_token, chat_id):
         print("BDE Telegram notification skipped (TELEGRAM_BOT_TOKEN_BDE or TELEGRAM_CHAT_ID_BDE not configured).")
         return
         
+    chat_ids = [cid.strip() for cid in str(chat_id).split(",") if cid.strip()]
+    if not chat_ids:
+        return
+
     telegram_url = f"https://api.telegram.org/bot{bot_token}/sendMessage"
     
     for job in new_jobs[:6]:
@@ -494,23 +498,24 @@ def send_telegram_alert(new_jobs, bot_token, chat_id):
             f"🚀 [Direct Apply Here]({job['apply_url']})"
         )
         
-        payload = {
-            "chat_id": chat_id,
-            "text": msg_text,
-            "parse_mode": "Markdown",
-            "disable_web_page_preview": False
-        }
-        
-        try:
-            req = urllib.request.Request(
-                telegram_url,
-                data=json.dumps(payload).encode('utf-8'),
-                headers={"Content-Type": "application/json"}
-            )
-            with urllib.request.urlopen(req, timeout=10) as resp:
-                print(f"Telegram alert sent successfully for: {job['title']} [{flag}]")
-        except Exception as e:
-            print(f"Error sending BDE Telegram alert: {e}")
+        for cid in chat_ids:
+            payload = {
+                "chat_id": cid,
+                "text": msg_text,
+                "parse_mode": "Markdown",
+                "disable_web_page_preview": False
+            }
+            
+            try:
+                req = urllib.request.Request(
+                    telegram_url,
+                    data=json.dumps(payload).encode('utf-8'),
+                    headers={"Content-Type": "application/json"}
+                )
+                with urllib.request.urlopen(req, timeout=10) as resp:
+                    print(f"Telegram alert sent successfully to {cid} for: {job['title']} [{flag}]")
+            except Exception as e:
+                print(f"Error sending BDE Telegram alert to {cid}: {e}")
 
 def test_telegram_connection(bot_token, chat_id):
     """Send a live test message to verify Tinuijioluwa's Telegram bot credentials."""
@@ -523,6 +528,7 @@ def test_telegram_connection(bot_token, chat_id):
         print("Please ensure TELEGRAM_BOT_TOKEN_BDE and TELEGRAM_CHAT_ID_BDE are set in your .env or environment.")
         return False
         
+    chat_ids = [cid.strip() for cid in str(chat_id).split(",") if cid.strip()]
     telegram_url = f"https://api.telegram.org/bot{bot_token}/sendMessage"
     msg_text = (
         "💼 *Tinuijioluwa Oduniyi — BDE Career Radar Telegram Alert Test*\n\n"
@@ -535,25 +541,30 @@ def test_telegram_connection(bot_token, chat_id):
         "  • 🚀 Startup & Tech Commercial Growth\n\n"
         "🔗 [Open Private BDE Radar Hub](https://unique-red.github.io/bizdev-radar.html)"
     )
-    payload = {
-        "chat_id": chat_id,
-        "text": msg_text,
-        "parse_mode": "Markdown",
-        "disable_web_page_preview": False
-    }
     
-    try:
-        req = urllib.request.Request(
-            telegram_url,
-            data=json.dumps(payload).encode('utf-8'),
-            headers={"Content-Type": "application/json"}
-        )
-        with urllib.request.urlopen(req, timeout=10) as resp:
-            print("[SUCCESS] Test Telegram message delivered successfully!")
-            return True
-    except Exception as e:
-        print(f"[ERROR] Failed to send Telegram test message: {e}")
-        return False
+    success = True
+    for cid in chat_ids:
+        payload = {
+            "chat_id": cid,
+            "text": msg_text,
+            "parse_mode": "Markdown",
+            "disable_web_page_preview": False
+        }
+        
+        try:
+            req = urllib.request.Request(
+                telegram_url,
+                data=json.dumps(payload).encode('utf-8'),
+                headers={"Content-Type": "application/json"}
+            )
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                print(f"[SUCCESS] Test Telegram message delivered to {cid} successfully!")
+        except Exception as e:
+            print(f"[ERROR] Failed to send Telegram test message to {cid}: {e}")
+            success = False
+            
+    print("=" * 60)
+    return success
 
 def main():
     load_dotenv()

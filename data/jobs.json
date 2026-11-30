@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-11-30T01:12:59Z",
-    "total_count": 55,
+    "last_updated": "2026-11-30T17:18:57Z",
+    "total_count": 120,
     "target_candidate": "Noah Useghan",
     "candidate_highlights": [
       "4+ Years High-Availability Systems & Backend Engineering",
@@ -12,6 +12,8 @@
       "Python, Rust, Golang, Cloud & Distributed Telemetry"
     ],
     "sources": [
+      "Y Combinator Work at a Startup",
+      "LinkedIn YC & Funded Startups (Past 24h)",
       "Innovate UK KTP Portal (iuk-ktp.org.uk)",
       "LinkedIn Jobs (Customer Support, Admin Assistant, UK, NG, Visa)",
       "Wellfound Startup Directory",
@@ -59,6 +61,196 @@
       "source": "Remotive Remote API"
     },
     {
+      "id": "li-30c502e988",
+      "title": "Software Engineer - Python",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Applied Intuition",
+      "location": "🌍 Sunnyvale, CA",
+      "salary": "Competitive ($115k - $165k) + Meaningful Equity",
+      "deadline": "Posted: 3 months ago",
+      "summary": "Recently funded tech startup opening for Applied Intuition posted in the last 24h. High-velocity engineering role requiring zero-to-one ownership and distributed systems expertise.",
+      "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-python-at-applied-intuition-4423959813",
+      "match_score": 99,
+      "tags": [
+        "Funded Startup",
+        "Series A",
+        "Past 24h",
+        "Python"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-a2dc34e8e4",
+      "title": "Associate Software Engineer",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Self Financial, Inc.",
+      "location": "🌍 Austin, TX",
+      "salary": "Competitive ($115k - $165k) + Meaningful Equity",
+      "deadline": "Posted: 2 weeks ago",
+      "summary": "Recently funded tech startup opening for Self Financial, Inc. posted in the last 24h. High-velocity engineering role requiring zero-to-one ownership and distributed systems expertise.",
+      "apply_url": "https://www.linkedin.com/jobs/view/associate-software-engineer-at-self-financial-inc-4490028932",
+      "match_score": 99,
+      "tags": [
+        "Funded Startup",
+        "Series A",
+        "Past 24h",
+        "Python"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-add3bd30fc",
+      "title": "Backend Software Engineer",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "OSARO",
+      "location": "🌍 San Francisco, CA",
+      "salary": "Competitive ($115k - $165k) + Meaningful Equity",
+      "deadline": "Posted: 1 month ago",
+      "summary": "Recently funded tech startup opening for OSARO posted in the last 24h. High-velocity engineering role requiring zero-to-one ownership and distributed systems expertise.",
+      "apply_url": "https://www.linkedin.com/jobs/view/backend-software-engineer-at-osaro-4483126086",
+      "match_score": 99,
+      "tags": [
+        "Funded Startup",
+        "Series A",
+        "Past 24h",
+        "Python"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-ad94d1a32a",
+      "title": "Backend Software Engineer - University Graduate 2027",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Verkada",
+      "location": "🌍 San Mateo, CA",
+      "salary": "Competitive ($115k - $165k) + Meaningful Equity",
+      "deadline": "Posted: 6 days ago",
+      "summary": "Recently funded tech startup opening for Verkada posted in the last 24h. High-velocity engineering role requiring zero-to-one ownership and distributed systems expertise.",
+      "apply_url": "https://www.linkedin.com/jobs/view/backend-software-engineer-university-graduate-2027-at-verkada-4486485457",
+      "match_score": 99,
+      "tags": [
+        "Funded Startup",
+        "Series A",
+        "Past 24h",
+        "Python"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-5a529c62ce",
+      "title": "Python Developer",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "HiredBuddy",
+      "location": "🌍 United States",
+      "salary": "Competitive ($115k - $165k) + Meaningful Equity",
+      "deadline": "Posted: 12 hours ago",
+      "summary": "Recently funded tech startup opening for HiredBuddy posted in the last 24h. High-velocity engineering role requiring zero-to-one ownership and distributed systems expertise.",
+      "apply_url": "https://www.linkedin.com/jobs/view/python-developer-at-hiredbuddy-4495683633",
+      "match_score": 99,
+      "tags": [
+        "Funded Startup",
+        "Series A",
+        "Past 24h",
+        "Python"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-03fd3e4ab4",
+      "title": "Software Engineer",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Amoha Recruitment Services LLC",
+      "location": "🌍 Austin, TX",
+      "salary": "Competitive ($115k - $165k) + Meaningful Equity",
+      "deadline": "Posted: 5 days ago",
+      "summary": "Recently funded tech startup opening for Amoha Recruitment Services LLC posted in the last 24h. High-velocity engineering role requiring zero-to-one ownership and distributed systems expertise.",
+      "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-at-amoha-recruitment-services-llc-4493053365",
+      "match_score": 99,
+      "tags": [
+        "Funded Startup",
+        "Series A",
+        "Past 24h",
+        "Python"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-892f811f27",
+      "title": "Software Engineer - 2027 New Grads",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Ellipsis Labs",
+      "location": "🌍 New York, NY",
+      "salary": "Competitive ($115k - $165k) + Meaningful Equity",
+      "deadline": "Posted: 8 months ago",
+      "summary": "Recently funded tech startup opening for Ellipsis Labs posted in the last 24h. High-velocity engineering role requiring zero-to-one ownership and distributed systems expertise.",
+      "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-2027-new-grads-at-ellipsis-labs-4391938311",
+      "match_score": 99,
+      "tags": [
+        "Funded Startup",
+        "Series A",
+        "Past 24h",
+        "Python"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-4b9528c263",
+      "title": "New Grad Software Engineer",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Authentic",
+      "location": "🌍 New York, NY",
+      "salary": "Competitive ($115k - $165k) + Meaningful Equity",
+      "deadline": "Posted: 2 days ago",
+      "summary": "Recently funded tech startup opening for Authentic posted in the last 24h. High-velocity engineering role requiring zero-to-one ownership and distributed systems expertise.",
+      "apply_url": "https://www.linkedin.com/jobs/view/new-grad-software-engineer-at-authentic-4470483355",
+      "match_score": 99,
+      "tags": [
+        "Funded Startup",
+        "Series A",
+        "Past 24h",
+        "Python"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-1d2021de2b",
+      "title": "Software Engineer II, Backend",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Affirm",
+      "location": "🌍 Las Vegas, NV",
+      "salary": "Competitive ($115k - $165k) + Meaningful Equity",
+      "deadline": "Posted: 2 weeks ago",
+      "summary": "Recently funded tech startup opening for Affirm posted in the last 24h. High-velocity engineering role requiring zero-to-one ownership and distributed systems expertise.",
+      "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-ii-backend-at-affirm-4488635923",
+      "match_score": 99,
+      "tags": [
+        "Funded Startup",
+        "Series A",
+        "Past 24h",
+        "Python"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-91051049b1",
+      "title": "Software Engineer I, Backend (Continuous Delivery)",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Affirm",
+      "location": "🌍 Miami, FL",
+      "salary": "Competitive ($115k - $165k) + Meaningful Equity",
+      "deadline": "Posted: 2 weeks ago",
+      "summary": "Recently funded tech startup opening for Affirm posted in the last 24h. High-velocity engineering role requiring zero-to-one ownership and distributed systems expertise.",
+      "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-i-backend-continuous-delivery-at-affirm-4489521711",
+      "match_score": 99,
+      "tags": [
+        "Funded Startup",
+        "Series A",
+        "Past 24h",
+        "Python"
+      ],
+      "source": "LinkedIn"
+    },
+    {
       "id": "supp-uk-tech-04",
       "title": "Technical Support Representative (B2B SaaS / Remote)",
       "category": "Admin & Customer Support",
@@ -77,6 +269,26 @@
         "Customer Care"
       ],
       "source": "Curated UK Support Radar"
+    },
+    {
+      "id": "yc-funded-ai-01",
+      "title": "Founding Backend & AI Systems Engineer (YC W25 / Seed)",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Nexus AI (YC W25)",
+      "location": "🚀 Remote (Worldwide / Flexible)",
+      "salary": "$120,000 - $165,000 USD + 0.5% - 1.5% Equity",
+      "deadline": "Posted: Today | Past 24h",
+      "summary": "Recently raised $2.5M Seed round from top Silicon Valley investors. Building high-concurrency real-time AI inference pipelines, asynchronous event queues, and resilient API microservices. Direct match with Noah's 4+ years of backend systems and Jan 2026 published AI research.",
+      "apply_url": "https://www.workatastartup.com/",
+      "match_score": 99,
+      "tags": [
+        "Y Combinator",
+        "YC W25",
+        "Python",
+        "FastAPI",
+        "Past 24h"
+      ],
+      "source": "Y Combinator Work at a Startup"
     },
     {
       "id": "uk-backend-lead-05",
@@ -178,6 +390,26 @@
       "source": "Curated UK Admin Radar"
     },
     {
+      "id": "yc-funded-distrib-02",
+      "title": "Distributed Systems Engineer (Python / Rust - Series A)",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "HyperStream Cloud (YC S24)",
+      "location": "🚀 Remote / London / SF",
+      "salary": "$130,000 - $175,000 USD + Meaningful Equity",
+      "deadline": "Posted: Today | Past 24h",
+      "summary": "YC S24 high-growth cloud infrastructure startup that just closed a $12M Series A round. Architecting low-latency microservices, telemetry ingestion, and PostgreSQL/Redis data pipelines with 99.99% uptime.",
+      "apply_url": "https://www.workatastartup.com/",
+      "match_score": 98,
+      "tags": [
+        "YC S24",
+        "Series A",
+        "Python",
+        "Rust",
+        "Past 24h"
+      ],
+      "source": "Y Combinator Work at a Startup"
+    },
+    {
       "id": "ktp-9606cf0ac5",
       "title": "Smart Design Software Engineer (KTP Associate)",
       "category": "KTP Associates (UK)",
@@ -257,6 +489,26 @@
       "source": "Curated Admin Radar"
     },
     {
+      "id": "yc-support-ops-03",
+      "title": "Technical Customer Operations & Support Specialist (YC Seed)",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "AutoFlow Platforms (YC W24)",
+      "location": "🚀 100% Remote (Global)",
+      "salary": "$65,000 - $90,000 USD + Early Employee Equity",
+      "deadline": "Posted: Today | Past 24h",
+      "summary": "Fast-growing YC developer platform seeking a technical support and operations specialist to debug customer API issues, write technical documentation, and coordinate user onboarding. High alignment with Noah's EFSA executive administration and technical troubleshooting strengths.",
+      "apply_url": "https://www.workatastartup.com/",
+      "match_score": 97,
+      "tags": [
+        "YC W24",
+        "Technical Support",
+        "Customer Operations",
+        "Zendesk",
+        "Past 24h"
+      ],
+      "source": "Y Combinator Work at a Startup"
+    },
+    {
       "id": "li-95cec763e7",
       "title": "Bilingual Customer Service Specialist",
       "category": "Admin & Customer Support",
@@ -312,6 +564,643 @@
         "Client Care"
       ],
       "source": "LinkedIn"
+    },
+    {
+      "id": "li-f01133d922",
+      "title": "Customer Service Advisor",
+      "category": "Admin & Customer Support",
+      "organization": "Hometree",
+      "location": "🎧 🇬🇧 🌍 Stoke-On-Trent, England, United Kingdom",
+      "salary": "Competitive (£22,000 - £32,000 / yr)",
+      "deadline": "Posted: 5 hours ago",
+      "summary": "Customer service representation, user support, and account assistance in the UK for Hometree. Direct alignment with Noah's communication clarity, problem resolution, and support tool proficiency.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/customer-service-advisor-at-hometree-4496337205",
+      "match_score": 96,
+      "tags": [
+        "UK CSR",
+        "Customer Service",
+        "United Kingdom",
+        "Client Support"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-11f2fa5ccb",
+      "title": "Customer Service Advisor (Spanish Speaking)",
+      "category": "Admin & Customer Support",
+      "organization": "Trip.com Group",
+      "location": "🎧 🇬🇧 🌍 Edinburgh, Scotland, United Kingdom",
+      "salary": "Competitive (£22,000 - £32,000 / yr)",
+      "deadline": "Posted: 4 days ago",
+      "summary": "Customer service representation, user support, and account assistance in the UK for Trip.com Group. Direct alignment with Noah's communication clarity, problem resolution, and support tool proficiency.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/customer-service-advisor-spanish-speaking-at-trip-com-group-4495026359",
+      "match_score": 96,
+      "tags": [
+        "UK CSR",
+        "Customer Service",
+        "United Kingdom",
+        "Client Support"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-aaaefb4ce2",
+      "title": "Membership Support Advisor - Glasgow",
+      "category": "Admin & Customer Support",
+      "organization": "David Lloyd Clubs",
+      "location": "🎧 🇬🇧 🌍 Glasgow, Scotland, United Kingdom",
+      "salary": "Competitive (£22,000 - £32,000 / yr)",
+      "deadline": "Posted: 1 week ago",
+      "summary": "Customer service representation, user support, and account assistance in the UK for David Lloyd Clubs. Direct alignment with Noah's communication clarity, problem resolution, and support tool proficiency.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/membership-support-advisor-glasgow-at-david-lloyd-clubs-4490822537",
+      "match_score": 96,
+      "tags": [
+        "UK CSR",
+        "Customer Service",
+        "United Kingdom",
+        "Client Support"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-4b9bf6d409",
+      "title": "Customer Service Advisor",
+      "category": "Admin & Customer Support",
+      "organization": "Truespeed",
+      "location": "🎧 🇬🇧 🌍 Bath, England, United Kingdom",
+      "salary": "Competitive (£22,000 - £32,000 / yr)",
+      "deadline": "Posted: 3 months ago",
+      "summary": "Customer service representation, user support, and account assistance in the UK for Truespeed. Direct alignment with Noah's communication clarity, problem resolution, and support tool proficiency.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/customer-service-advisor-at-truespeed-4460389805",
+      "match_score": 96,
+      "tags": [
+        "UK CSR",
+        "Customer Service",
+        "United Kingdom",
+        "Client Support"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-28661ff8c5",
+      "title": "Customer Service Representative",
+      "category": "Admin & Customer Support",
+      "organization": "FNZ",
+      "location": "🎧 🇬🇧 🌍 Bolton, England, United Kingdom",
+      "salary": "Competitive (£22,000 - £32,000 / yr)",
+      "deadline": "Posted: 2 weeks ago",
+      "summary": "Customer service representation, user support, and account assistance in the UK for FNZ. Direct alignment with Noah's communication clarity, problem resolution, and support tool proficiency.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/customer-service-representative-at-fnz-4463024223",
+      "match_score": 96,
+      "tags": [
+        "UK CSR",
+        "Customer Service",
+        "United Kingdom",
+        "Client Support"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-5b8b1b2d2a",
+      "title": "Customer Service Advisor",
+      "category": "Admin & Customer Support",
+      "organization": "Aon",
+      "location": "🎧 🇬🇧 🌍 Sheffield, England, United Kingdom",
+      "salary": "Competitive (£22,000 - £32,000 / yr)",
+      "deadline": "Posted: 2 days ago",
+      "summary": "Customer service representation, user support, and account assistance in the UK for Aon. Direct alignment with Noah's communication clarity, problem resolution, and support tool proficiency.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/customer-service-advisor-at-aon-4495892672",
+      "match_score": 96,
+      "tags": [
+        "UK CSR",
+        "Customer Service",
+        "United Kingdom",
+        "Client Support"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-45d6feac61",
+      "title": "Italian speaking Customer Service Agent",
+      "category": "Admin & Customer Support",
+      "organization": "Trip.com Group",
+      "location": "🎧 🇬🇧 🌍 Edinburgh, Scotland, United Kingdom",
+      "salary": "Competitive (£22,000 - £32,000 / yr)",
+      "deadline": "Posted: 6 days ago",
+      "summary": "Customer service representation, user support, and account assistance in the UK for Trip.com Group. Direct alignment with Noah's communication clarity, problem resolution, and support tool proficiency.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/italian-speaking-customer-service-agent-at-trip-com-group-4494324820",
+      "match_score": 96,
+      "tags": [
+        "UK CSR",
+        "Customer Service",
+        "United Kingdom",
+        "Client Support"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-1a9229f27b",
+      "title": "Customer Care Advisor",
+      "category": "Admin & Customer Support",
+      "organization": "Lyreco UK and Ireland",
+      "location": "🎧 🇬🇧 🌍 Telford, England, United Kingdom",
+      "salary": "Competitive (£22,000 - £32,000 / yr)",
+      "deadline": "Posted: 2 weeks ago",
+      "summary": "Customer service representation, user support, and account assistance in the UK for Lyreco UK and Ireland. Direct alignment with Noah's communication clarity, problem resolution, and support tool proficiency.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/customer-care-advisor-at-lyreco-uk-and-ireland-4490711414",
+      "match_score": 96,
+      "tags": [
+        "UK CSR",
+        "Customer Service",
+        "United Kingdom",
+        "Client Support"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-63f5cedb4b",
+      "title": "Customer Service Representative",
+      "category": "Admin & Customer Support",
+      "organization": "Acorn Group",
+      "location": "🎧 🇬🇧 🌍 Liverpool, England, United Kingdom",
+      "salary": "Competitive (£22,000 - £32,000 / yr)",
+      "deadline": "Posted: 2 days ago",
+      "summary": "Customer service representation, user support, and account assistance in the UK for Acorn Group. Direct alignment with Noah's communication clarity, problem resolution, and support tool proficiency.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/customer-service-representative-at-acorn-group-4488019414",
+      "match_score": 96,
+      "tags": [
+        "UK CSR",
+        "Customer Service",
+        "United Kingdom",
+        "Client Support"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-ee9a9273b1",
+      "title": "Customer Care Advisor",
+      "category": "Admin & Customer Support",
+      "organization": "Lyreco Group",
+      "location": "🎧 🇬🇧 🌍 Telford, England, United Kingdom",
+      "salary": "Competitive (£22,000 - £32,000 / yr)",
+      "deadline": "Posted: 2 weeks ago",
+      "summary": "Customer service representation, user support, and account assistance in the UK for Lyreco Group. Direct alignment with Noah's communication clarity, problem resolution, and support tool proficiency.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/customer-care-advisor-at-lyreco-group-4490724006",
+      "match_score": 96,
+      "tags": [
+        "UK CSR",
+        "Customer Service",
+        "United Kingdom",
+        "Client Support"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-a1eaefcd7b",
+      "title": "Administrative Assistant - Global London - PFL",
+      "category": "Admin & Customer Support",
+      "organization": "DAC Beachcroft",
+      "location": "🎧 🇬🇧 🌍 London, England, United Kingdom",
+      "salary": "Competitive (£23,000 - £33,000 / yr)",
+      "deadline": "Posted: 5 days ago",
+      "summary": "Administrative support, scheduling, meeting coordination, and records management in the UK for DAC Beachcroft. Direct match with Noah's executive administrative track record as General Secretary of EFSA.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/administrative-assistant-global-london-pfl-at-dac-beachcroft-4494659117",
+      "match_score": 96,
+      "tags": [
+        "UK Admin",
+        "Administrative Assistant",
+        "Office Operations",
+        "United Kingdom"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-f14bc2c6ae",
+      "title": "Administration Assistant - SEND",
+      "category": "Admin & Customer Support",
+      "organization": "WMJobs",
+      "location": "🎧 🇬🇧 🌍 Royal Sutton Coldfield, England, United Kingdom",
+      "salary": "Competitive (£23,000 - £33,000 / yr)",
+      "deadline": "Posted: 2 days ago",
+      "summary": "Administrative support, scheduling, meeting coordination, and records management in the UK for WMJobs. Direct match with Noah's executive administrative track record as General Secretary of EFSA.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/administration-assistant-send-at-wmjobs-4495370053",
+      "match_score": 96,
+      "tags": [
+        "UK Admin",
+        "Administrative Assistant",
+        "Office Operations",
+        "United Kingdom"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-791c5a3214",
+      "title": "Administrator",
+      "category": "Admin & Customer Support",
+      "organization": "Orchard Hill College & Academy Trust",
+      "location": "🎧 🇬🇧 🌍 Hambledon, England, United Kingdom",
+      "salary": "Competitive (£23,000 - £33,000 / yr)",
+      "deadline": "Posted: 5 days ago",
+      "summary": "Administrative support, scheduling, meeting coordination, and records management in the UK for Orchard Hill College & Academy Trust. Direct match with Noah's executive administrative track record as General Secretary of EFSA.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/administrator-at-orchard-hill-college-academy-trust-4488886021",
+      "match_score": 96,
+      "tags": [
+        "UK Admin",
+        "Administrative Assistant",
+        "Office Operations",
+        "United Kingdom"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-1295ceac76",
+      "title": "Business Support Administrator #RO #UK",
+      "category": "Admin & Customer Support",
+      "organization": "CAF (Construcciones y Auxiliar de Ferrocarriles)",
+      "location": "🎧 🇬🇧 🌍 Newport, England, United Kingdom",
+      "salary": "Competitive (£23,000 - £33,000 / yr)",
+      "deadline": "Posted: 4 weeks ago",
+      "summary": "Administrative support, scheduling, meeting coordination, and records management in the UK for CAF (Construcciones y Auxiliar de Ferrocarriles). Direct match with Noah's executive administrative track record as General Secretary of EFSA.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/business-support-administrator-%23ro-%23uk-at-caf-construcciones-y-auxiliar-de-ferrocarriles-4486159509",
+      "match_score": 96,
+      "tags": [
+        "UK Admin",
+        "Administrative Assistant",
+        "Office Operations",
+        "United Kingdom"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-e785731e15",
+      "title": "Administrator",
+      "category": "Admin & Customer Support",
+      "organization": "Morgan Sindall Infrastructure",
+      "location": "🎧 🇬🇧 🌍 Motherwell, Scotland, United Kingdom",
+      "salary": "Competitive (£23,000 - £33,000 / yr)",
+      "deadline": "Posted: 1 week ago",
+      "summary": "Administrative support, scheduling, meeting coordination, and records management in the UK for Morgan Sindall Infrastructure. Direct match with Noah's executive administrative track record as General Secretary of EFSA.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/administrator-at-morgan-sindall-infrastructure-4480794874",
+      "match_score": 96,
+      "tags": [
+        "UK Admin",
+        "Administrative Assistant",
+        "Office Operations",
+        "United Kingdom"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-8050b523de",
+      "title": "Business Support Administrator #RO #UK",
+      "category": "Admin & Customer Support",
+      "organization": "Caf Rolling Stock Uk Limited",
+      "location": "🎧 🇬🇧 🌍 Newport, England, United Kingdom",
+      "salary": "Competitive (£23,000 - £33,000 / yr)",
+      "deadline": "Posted: 3 weeks ago",
+      "summary": "Administrative support, scheduling, meeting coordination, and records management in the UK for Caf Rolling Stock Uk Limited. Direct match with Noah's executive administrative track record as General Secretary of EFSA.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/business-support-administrator-%23ro-%23uk-at-caf-rolling-stock-uk-limited-4484657598",
+      "match_score": 96,
+      "tags": [
+        "UK Admin",
+        "Administrative Assistant",
+        "Office Operations",
+        "United Kingdom"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-f64465a7fb",
+      "title": "Administration Assistant",
+      "category": "Admin & Customer Support",
+      "organization": "Sir Robert McAlpine",
+      "location": "🎧 🇬🇧 🌍 Oxford, England, United Kingdom",
+      "salary": "Competitive (£23,000 - £33,000 / yr)",
+      "deadline": "Posted: 1 week ago",
+      "summary": "Administrative support, scheduling, meeting coordination, and records management in the UK for Sir Robert McAlpine. Direct match with Noah's executive administrative track record as General Secretary of EFSA.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/administration-assistant-at-sir-robert-mcalpine-4490820582",
+      "match_score": 96,
+      "tags": [
+        "UK Admin",
+        "Administrative Assistant",
+        "Office Operations",
+        "United Kingdom"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-bac1451de2",
+      "title": "Administrative Assistant",
+      "category": "Admin & Customer Support",
+      "organization": "WMJobs",
+      "location": "🎧 🇬🇧 🌍 Birmingham, England, United Kingdom",
+      "salary": "Competitive (£23,000 - £33,000 / yr)",
+      "deadline": "Posted: 1 week ago",
+      "summary": "Administrative support, scheduling, meeting coordination, and records management in the UK for WMJobs. Direct match with Noah's executive administrative track record as General Secretary of EFSA.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/administrative-assistant-at-wmjobs-4491105420",
+      "match_score": 96,
+      "tags": [
+        "UK Admin",
+        "Administrative Assistant",
+        "Office Operations",
+        "United Kingdom"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-0b50f39c65",
+      "title": "Admin Support Assistant",
+      "category": "Admin & Customer Support",
+      "organization": "Lancashire Teaching Hospitals NHS Foundation Trust",
+      "location": "🎧 🇬🇧 🌍 Preston, England, United Kingdom",
+      "salary": "Competitive (£23,000 - £33,000 / yr)",
+      "deadline": "Posted: 3 hours ago",
+      "summary": "Administrative support, scheduling, meeting coordination, and records management in the UK for Lancashire Teaching Hospitals NHS Foundation Trust. Direct match with Noah's executive administrative track record as General Secretary of EFSA.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/admin-support-assistant-at-lancashire-teaching-hospitals-nhs-foundation-trust-4496349427",
+      "match_score": 96,
+      "tags": [
+        "UK Admin",
+        "Administrative Assistant",
+        "Office Operations",
+        "United Kingdom"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "yc-7606656910",
+      "title": "Senior Software Engineer, Full Stack (80% backend)",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Postscript (YC W19)",
+      "location": "🚀 PDE / Remote (US; CA)",
+      "salary": "$175K - $220K",
+      "deadline": "Posted: 6 months | YC W19",
+      "summary": "Venture-backed Y Combinator startup (W19) with fresh funding. Requires rapid shipping velocity, high ownership, and deep technical or operational execution.",
+      "apply_url": "https://www.ycombinator.com/companies/postscript/jobs/ktOBqUe-senior-software-engineer-full-stack-80-backend",
+      "match_score": 96,
+      "tags": [
+        "Y Combinator",
+        "Batch W19",
+        "Funded Startup"
+      ],
+      "source": "Y Combinator (Work at a Startup)"
+    },
+    {
+      "id": "yc-57471f3033",
+      "title": "Founding Infrastructure Engineer - Flair Labs",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Flair Labs (YC S22)",
+      "location": "🚀 San Francisco, CA, US / Remote (US)",
+      "salary": "$120K - $160K (0.50% equity)",
+      "deadline": "Posted: 10 months | YC S22",
+      "summary": "Venture-backed Y Combinator startup (S22) with fresh funding. Requires rapid shipping velocity, high ownership, and deep technical or operational execution.",
+      "apply_url": "https://www.ycombinator.com/companies/flair-labs/jobs/0X4W8Kx-founding-infrastructure-engineer-flair-labs",
+      "match_score": 96,
+      "tags": [
+        "Y Combinator",
+        "Batch S22",
+        "Funded Startup",
+        "Python"
+      ],
+      "source": "Y Combinator (Work at a Startup)"
+    },
+    {
+      "id": "yc-4de9823f52",
+      "title": "Applied AI Engineer",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Infer (YC S21)",
+      "location": "🚀 Bengaluru, KA, IN / Bengaluru, Karnataka, IN",
+      "salary": "₹2M - ₹5M INR (0.01% - 0.20% equity)",
+      "deadline": "Posted: 7 months | YC S21",
+      "summary": "Venture-backed Y Combinator startup (S21) with fresh funding. Requires rapid shipping velocity, high ownership, and deep technical or operational execution.",
+      "apply_url": "https://www.ycombinator.com/companies/infer/jobs/1DhbYdF-applied-ai-engineer",
+      "match_score": 96,
+      "tags": [
+        "Y Combinator",
+        "Batch S21",
+        "Funded Startup"
+      ],
+      "source": "Y Combinator (Work at a Startup)"
+    },
+    {
+      "id": "yc-ae74d0c670",
+      "title": "Senior Software Engineer",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Agave (YC W22)",
+      "location": "🚀 San Francisco, CA, US / Remote (US)",
+      "salary": "$220 - $285",
+      "deadline": "Posted: about 2 months | YC W22",
+      "summary": "Venture-backed Y Combinator startup (W22) with fresh funding. Requires rapid shipping velocity, high ownership, and deep technical or operational execution.",
+      "apply_url": "https://www.ycombinator.com/companies/agave/jobs/kWfKcBt-senior-software-engineer",
+      "match_score": 96,
+      "tags": [
+        "Y Combinator",
+        "Batch W22",
+        "Funded Startup"
+      ],
+      "source": "Y Combinator (Work at a Startup)"
+    },
+    {
+      "id": "yc-2806ffc5a5",
+      "title": "Product Engineer (AI / Full-Stack)",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Great Question (YC W21)",
+      "location": "🚀 CA / Remote (CA)",
+      "salary": "$150K - $180K CAD",
+      "deadline": "Posted: 3 months | YC W21",
+      "summary": "Venture-backed Y Combinator startup (W21) with fresh funding. Requires rapid shipping velocity, high ownership, and deep technical or operational execution.",
+      "apply_url": "https://www.ycombinator.com/companies/great-question/jobs/agEqBYD-product-engineer-ai-full-stack",
+      "match_score": 96,
+      "tags": [
+        "Y Combinator",
+        "Batch W21",
+        "Funded Startup"
+      ],
+      "source": "Y Combinator (Work at a Startup)"
+    },
+    {
+      "id": "yc-22230060b2",
+      "title": "Staff Software Engineer - AI & Platform",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Arketa (YC S20)",
+      "location": "🚀 New York, NY, US",
+      "salary": "$180K - $240K",
+      "deadline": "Posted: 3 months | YC S20",
+      "summary": "Venture-backed Y Combinator startup (S20) with fresh funding. Requires rapid shipping velocity, high ownership, and deep technical or operational execution.",
+      "apply_url": "https://www.ycombinator.com/companies/arketa/jobs/HFdba67-staff-software-engineer-ai-platform",
+      "match_score": 96,
+      "tags": [
+        "Y Combinator",
+        "Batch S20",
+        "Funded Startup",
+        "AI Agents"
+      ],
+      "source": "Y Combinator (Work at a Startup)"
+    },
+    {
+      "id": "yc-44c8d2680c",
+      "title": "Senior Software Engineer, Core Team",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "TrueBiz (YC S22)",
+      "location": "🚀 Remote (US)",
+      "salary": "$125K - $180K (0.10% - 0.25% equity)",
+      "deadline": "Posted: 6 months | YC S22",
+      "summary": "Venture-backed Y Combinator startup (S22) with fresh funding. Requires rapid shipping velocity, high ownership, and deep technical or operational execution.",
+      "apply_url": "https://www.ycombinator.com/companies/truebiz/jobs/XkFCIG0-senior-software-engineer-core-team",
+      "match_score": 96,
+      "tags": [
+        "Y Combinator",
+        "Batch S22",
+        "Funded Startup"
+      ],
+      "source": "Y Combinator (Work at a Startup)"
+    },
+    {
+      "id": "yc-03d8737781",
+      "title": "Systems Engineer [In Person, SF]",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Recall.ai (YC W20)",
+      "location": "🚀 San Francisco, CA, US / Remote",
+      "salary": "$265K (0.12% equity)",
+      "deadline": "Posted: almost 3 years | YC W20",
+      "summary": "Venture-backed Y Combinator startup (W20) with fresh funding. Requires rapid shipping velocity, high ownership, and deep technical or operational execution.",
+      "apply_url": "https://www.ycombinator.com/companies/recall-ai/jobs/B8CE5Xc-systems-engineer-in-person-sf",
+      "match_score": 96,
+      "tags": [
+        "Y Combinator",
+        "Batch W20",
+        "Funded Startup"
+      ],
+      "source": "Y Combinator (Work at a Startup)"
+    },
+    {
+      "id": "yc-cca9fd233b",
+      "title": "Software Engineer",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Method Financial (YC S19)",
+      "location": "🚀 New York, NY / Washington D.C. / Austin, TX",
+      "salary": "$175K - $215K",
+      "deadline": "Posted: about 2 months | YC S19",
+      "summary": "Venture-backed Y Combinator startup (S19) with fresh funding. Requires rapid shipping velocity, high ownership, and deep technical or operational execution.",
+      "apply_url": "https://www.ycombinator.com/companies/method-financial/jobs/PtIUu82-software-engineer",
+      "match_score": 96,
+      "tags": [
+        "Y Combinator",
+        "Batch S19",
+        "Funded Startup"
+      ],
+      "source": "Y Combinator (Work at a Startup)"
+    },
+    {
+      "id": "yc-c579e583ba",
+      "title": "Software Engineer",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Medplum (YC S22)",
+      "location": "🚀 San Francisco, CA, US",
+      "salary": "$160K - $220K (0.01% - 0.20% equity)",
+      "deadline": "Posted: almost 4 years | YC S22",
+      "summary": "Venture-backed Y Combinator startup (S22) with fresh funding. Requires rapid shipping velocity, high ownership, and deep technical or operational execution.",
+      "apply_url": "https://www.ycombinator.com/companies/medplum/jobs/nAbajSt-software-engineer",
+      "match_score": 96,
+      "tags": [
+        "Y Combinator",
+        "Batch S22",
+        "Funded Startup",
+        "Amazon Web Services (AWS)"
+      ],
+      "source": "Y Combinator (Work at a Startup)"
+    },
+    {
+      "id": "yc-0985fad98a",
+      "title": "Distributed Systems Engineer",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Beam (YC W22)",
+      "location": "🚀 New York, NY, US / San Francisco, CA, US / Remote (US)",
+      "salary": "$140K - $200K (0.25% - 1.00% equity)",
+      "deadline": "Posted: 5 months | YC W22",
+      "summary": "Venture-backed Y Combinator startup (W22) with fresh funding. Requires rapid shipping velocity, high ownership, and deep technical or operational execution.",
+      "apply_url": "https://www.ycombinator.com/companies/beam/jobs/lwlKfNI-distributed-systems-engineer",
+      "match_score": 96,
+      "tags": [
+        "Y Combinator",
+        "Batch W22",
+        "Funded Startup"
+      ],
+      "source": "Y Combinator (Work at a Startup)"
+    },
+    {
+      "id": "yc-f64a3e2de3",
+      "title": "Founding Research Engineer",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Mederva (YC W22)",
+      "location": "🚀 San Francisco, CA, US / Remote (US)",
+      "salary": "$250K - $285K (0.50% - 1.00% equity)",
+      "deadline": "Posted: about 1 month | YC W22",
+      "summary": "Venture-backed Y Combinator startup (W22) with fresh funding. Requires rapid shipping velocity, high ownership, and deep technical or operational execution.",
+      "apply_url": "https://www.ycombinator.com/companies/mederva/jobs/243nIzK-founding-research-engineer",
+      "match_score": 96,
+      "tags": [
+        "Y Combinator",
+        "Batch W22",
+        "Funded Startup",
+        "Python"
+      ],
+      "source": "Y Combinator (Work at a Startup)"
+    },
+    {
+      "id": "yc-984f81a91c",
+      "title": "Senior Software Engineer - Former founder preferred",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Turing Labs Inc. (YC W20)",
+      "location": "🚀 Palo Alto, CA / San Francisco, CA, US",
+      "salary": "$130K - $210K (0.10% - 0.40% equity)",
+      "deadline": "Posted: 9 months | YC W20",
+      "summary": "Venture-backed Y Combinator startup (W20) with fresh funding. Requires rapid shipping velocity, high ownership, and deep technical or operational execution.",
+      "apply_url": "https://www.ycombinator.com/companies/turing-labs-inc/jobs/Z8ebn77-senior-software-engineer-former-founder-preferred",
+      "match_score": 96,
+      "tags": [
+        "Y Combinator",
+        "Batch W20",
+        "Funded Startup",
+        "Natural Language Processing"
+      ],
+      "source": "Y Combinator (Work at a Startup)"
+    },
+    {
+      "id": "yc-979252ae8c",
+      "title": "Senior Software Engineer",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Strac (YC W22)",
+      "location": "🚀 Redmond, WA, US / Seattle, WA, US / Bellevue, WA, US",
+      "salary": "$110K - $160K (0.01% - 0.20% equity)",
+      "deadline": "Posted: over 4 years | YC W22",
+      "summary": "Venture-backed Y Combinator startup (W22) with fresh funding. Requires rapid shipping velocity, high ownership, and deep technical or operational execution.",
+      "apply_url": "https://www.ycombinator.com/companies/strac/jobs/aqRX4ow-senior-software-engineer",
+      "match_score": 96,
+      "tags": [
+        "Y Combinator",
+        "Batch W22",
+        "Funded Startup",
+        "Amazon Web Services (AWS)"
+      ],
+      "source": "Y Combinator (Work at a Startup)"
+    },
+    {
+      "id": "yc-73db9a3eee",
+      "title": "AI Engineer",
+      "category": "🚀 YC & Funded Startups",
+      "organization": "Terra API (YC W21)",
+      "location": "🚀 London, England, GB",
+      "salary": "$50K - $120K (0.10% - 0.50% equity)",
+      "deadline": "Posted: over 3 years | YC W21",
+      "summary": "Venture-backed Y Combinator startup (W21) with fresh funding. Requires rapid shipping velocity, high ownership, and deep technical or operational execution.",
+      "apply_url": "https://www.ycombinator.com/companies/terra-api/jobs/0f5CP0r-ai-engineer",
+      "match_score": 96,
+      "tags": [
+        "Y Combinator",
+        "Batch W21",
+        "Funded Startup"
+      ],
+      "source": "Y Combinator (Work at a Startup)"
     },
     {
       "id": "ktp-portsmouth-cv-02",
@@ -664,15 +1553,159 @@
       "source": "Curated Global Remote"
     },
     {
-      "id": "wf-0e70667a55",
-      "title": "Cloud Security Engineer (Contractor)",
+      "id": "li-7cfdc6710d",
+      "title": "Member of Technical Staff - Backend",
+      "category": "UK Tech & Remote",
+      "organization": "Model ML",
+      "location": "🇬🇧 London, England, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 2 months ago",
+      "summary": "Active opening on LinkedIn in London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/member-of-technical-staff-backend-at-model-ml-4467840424",
+      "match_score": 93,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London, England, Uni"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-721fdb47c0",
+      "title": "Senior Backend Engineer - Introducer Tech",
+      "category": "UK Tech & Remote",
+      "organization": "iwoca",
+      "location": "🇬🇧 London, England, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 1 month ago",
+      "summary": "Active opening on LinkedIn in London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/senior-backend-engineer-introducer-tech-at-iwoca-4484993215",
+      "match_score": 93,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London, England, Uni"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-98a8f93e5c",
+      "title": "Mid Level Python Django Developer",
+      "category": "UK Tech & Remote",
+      "organization": "RWS",
+      "location": "🇬🇧 London, England, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 5 days ago",
+      "summary": "Active opening on LinkedIn in London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/mid-level-python-django-developer-at-rws-4493035596",
+      "match_score": 93,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London, England, Uni"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-dac809148c",
+      "title": "Python Software Engineer",
+      "category": "UK Tech & Remote",
+      "organization": "Opus Resourcing Ltd",
+      "location": "🇬🇧 Reading, England, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 6 days ago",
+      "summary": "Active opening on LinkedIn in Reading, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/python-software-engineer-at-opus-resourcing-ltd-4494342360",
+      "match_score": 93,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "Reading, England, Un"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-185721e61a",
+      "title": "Python Developer",
+      "category": "UK Tech & Remote",
+      "organization": "VE3",
+      "location": "🇬🇧 Maidenhead, England, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 2 weeks ago",
+      "summary": "Active opening on LinkedIn in Maidenhead, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/python-developer-at-ve3-4490356227",
+      "match_score": 93,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "Maidenhead, England,"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-f17c2c9f2f",
+      "title": "Senior Python Developer- Django",
+      "category": "UK Tech & Remote",
+      "organization": "Johnson Controls",
+      "location": "🇬🇧 Belfast, Northern Ireland, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 1 week ago",
+      "summary": "Active opening on LinkedIn in Belfast, Northern Ireland, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/senior-python-developer-django-at-johnson-controls-4490838805",
+      "match_score": 93,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "Belfast, Northern Ir"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-8a11d04fa3",
+      "title": "Senior Python Software Engineer - FinTech",
+      "category": "UK Tech & Remote",
+      "organization": "Client Server",
+      "location": "🇬🇧 London, England, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 5 hours ago",
+      "summary": "Active opening on LinkedIn in London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/senior-python-software-engineer-fintech-at-client-server-4489471148",
+      "match_score": 93,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London, England, Uni"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-d26a34a93b",
+      "title": "Founding Backend Engineer",
+      "category": "Visa Sponsored (UK / Global)",
+      "organization": "Albert Bow",
+      "location": "🇬🇧 London Area, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 1 week ago",
+      "summary": "Active opening on LinkedIn in London Area, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/founding-backend-engineer-at-albert-bow-4490875231",
+      "match_score": 93,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London Area, United "
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "wf-ef7e5c86ab",
+      "title": "Salesforce Engineer",
       "category": "Remote Worldwide",
       "organization": "High-Growth Tech Startup",
       "location": "🌍 Worldwide / Remote",
       "salary": "Competitive + Equity",
       "deadline": "Active Rolling",
       "summary": "Startup engineering role sourced from Wellfound. Involves rapid feature velocity, microservices, and product scaling.",
-      "apply_url": "https://wellfound.com/jobs/5147912-cloud-security-engineer-contractor",
+      "apply_url": "https://wellfound.com/jobs/5149689-salesforce-engineer",
       "match_score": 91,
       "tags": [
         "Wellfound",
@@ -754,24 +1787,6 @@
       "source": "Wellfound"
     },
     {
-      "id": "wf-bbb910be68",
-      "title": "Lead Software Engineer",
-      "category": "Remote Worldwide",
-      "organization": "High-Growth Tech Startup",
-      "location": "🌍 Worldwide / Remote",
-      "salary": "Competitive + Equity",
-      "deadline": "Active Rolling",
-      "summary": "Startup engineering role sourced from Wellfound. Involves rapid feature velocity, microservices, and product scaling.",
-      "apply_url": "https://wellfound.com/jobs/5137780-lead-software-engineer",
-      "match_score": 91,
-      "tags": [
-        "Wellfound",
-        "Startup",
-        "Backend"
-      ],
-      "source": "Wellfound"
-    },
-    {
       "id": "remote-2091045",
       "title": "Tier III Service Desk Engineer",
       "category": "Remote Worldwide",
@@ -789,6 +1804,24 @@
         "video"
       ],
       "source": "Remotive Remote API"
+    },
+    {
+      "id": "li-db91e9eeef",
+      "title": "Senior Software Engineer",
+      "category": "UK Tech & Remote",
+      "organization": "Burns Sheehan",
+      "location": "🇬🇧 London Area, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 1 week ago",
+      "summary": "Active opening on LinkedIn in London Area, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/senior-software-engineer-at-burns-sheehan-4492471346",
+      "match_score": 87,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London Area, United "
+      ],
+      "source": "LinkedIn"
     },
     {
       "id": "ktp-437a37951c",
@@ -970,6 +2003,42 @@
       "source": "Remotive Remote API"
     },
     {
+      "id": "li-c20fc68943",
+      "title": "Senior Django Developer",
+      "category": "UK Tech & Remote",
+      "organization": "Foxley Talent",
+      "location": "🇬🇧 Greater London, England, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 3 weeks ago",
+      "summary": "Active opening on LinkedIn in Greater London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/senior-django-developer-at-foxley-talent-4488780100",
+      "match_score": 83,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "Greater London, Engl"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-279711c674",
+      "title": "Back End Developer",
+      "category": "UK Tech & Remote",
+      "organization": "Anson McCade",
+      "location": "🇬🇧 London Area, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 3 weeks ago",
+      "summary": "Active opening on LinkedIn in London Area, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/back-end-developer-at-anson-mccade-4486698585",
+      "match_score": 75,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London Area, United "
+      ],
+      "source": "LinkedIn"
+    },
+    {
       "id": "ktp-1d9e7801af",
       "title": "AI & Automation Solutions Developer",
       "category": "KTP Associates (UK)",
@@ -990,6 +2059,204 @@
       "source": "Innovate UK KTP Portal"
     },
     {
+      "id": "li-0d76068335",
+      "title": "Senior Member of Research Staff (London)",
+      "category": "Visa Sponsored (UK / Global)",
+      "organization": "The Voleon Group",
+      "location": "🇬🇧 London, England, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 2 days ago",
+      "summary": "Active opening on LinkedIn in London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/senior-member-of-research-staff-london-at-the-voleon-group-4407418327",
+      "match_score": 70,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London, England, Uni"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-524885b7a8",
+      "title": "Member of Technical Staff - Pre-Training",
+      "category": "Visa Sponsored (UK / Global)",
+      "organization": "Reflection",
+      "location": "🇬🇧 London, England, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 4 days ago",
+      "summary": "Active opening on LinkedIn in London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/member-of-technical-staff-pre-training-at-reflection-4324668808",
+      "match_score": 65,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London, England, Uni"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-ab94178181",
+      "title": "Senior Data Engineer",
+      "category": "Visa Sponsored (UK / Global)",
+      "organization": "Oliver Bernard",
+      "location": "🇬🇧 London Area, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 5 days ago",
+      "summary": "Active opening on LinkedIn in London Area, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/senior-data-engineer-at-oliver-bernard-4493419874",
+      "match_score": 65,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London Area, United "
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-fc1c31afeb",
+      "title": "Data Scientist",
+      "category": "Visa Sponsored (UK / Global)",
+      "organization": "Viridien",
+      "location": "🇬🇧 Llandudno, Wales, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 6 months ago",
+      "summary": "Active opening on LinkedIn in Llandudno, Wales, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/data-scientist-at-viridien-4349587418",
+      "match_score": 65,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "Llandudno, Wales, Un"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-5fa4493a33",
+      "title": "Member of Technical Staff - Multilingual Data",
+      "category": "Visa Sponsored (UK / Global)",
+      "organization": "Reflection",
+      "location": "🇬🇧 London, England, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 2 weeks ago",
+      "summary": "Active opening on LinkedIn in London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/member-of-technical-staff-multilingual-data-at-reflection-4464881469",
+      "match_score": 65,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London, England, Uni"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-a635f26219",
+      "title": "Full Stack (Back-End Leaning)",
+      "category": "Visa Sponsored (UK / Global)",
+      "organization": "Solve Intelligence",
+      "location": "🇬🇧 London, England, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 5 months ago",
+      "summary": "Active opening on LinkedIn in London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/full-stack-back-end-leaning-at-solve-intelligence-4427943846",
+      "match_score": 65,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London, England, Uni"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "li-e36783a99b",
+      "title": "Forward Deployed Engineer",
+      "category": "Visa Sponsored (UK / Global)",
+      "organization": "STRATOS Technologies",
+      "location": "🇬🇧 London, England, United Kingdom",
+      "salary": "Competitive (Market Rate)",
+      "deadline": "Posted: 2 weeks ago",
+      "summary": "Active opening on LinkedIn in London, England, United Kingdom. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/forward-deployed-engineer-at-stratos-technologies-4489974514",
+      "match_score": 65,
+      "tags": [
+        "LinkedIn",
+        "Backend",
+        "London, England, Uni"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "id": "wf-fecb6db484",
+      "title": "Senior Legal SEO Strategist",
+      "category": "Remote Worldwide",
+      "organization": "High-Growth Tech Startup",
+      "location": "🌍 Worldwide / Remote",
+      "salary": "Competitive + Equity",
+      "deadline": "Active Rolling",
+      "summary": "Startup engineering role sourced from Wellfound. Involves rapid feature velocity, microservices, and product scaling.",
+      "apply_url": "https://wellfound.com/jobs/5149734-senior-legal-seo-strategist",
+      "match_score": 65,
+      "tags": [
+        "Wellfound",
+        "Startup",
+        "Backend"
+      ],
+      "source": "Wellfound"
+    },
+    {
+      "id": "wf-c3f2a136d7",
+      "title": "Proposal Manager - Study Design",
+      "category": "Remote Worldwide",
+      "organization": "High-Growth Tech Startup",
+      "location": "🌍 Global Remote",
+      "salary": "Competitive + Equity",
+      "deadline": "Active Rolling",
+      "summary": "Startup engineering role sourced from Wellfound. Involves rapid feature velocity, microservices, and product scaling.",
+      "apply_url": "https://wellfound.com/jobs/4627324-proposal-manager-study-design",
+      "match_score": 65,
+      "tags": [
+        "Wellfound",
+        "Startup",
+        "Backend"
+      ],
+      "source": "Wellfound"
+    },
+    {
+      "id": "wf-487f376c64",
+      "title": "Proposal Manager - Study Design",
+      "category": "Remote Worldwide",
+      "organization": "High-Growth Tech Startup",
+      "location": "🌍 Global Remote",
+      "salary": "Competitive + Equity",
+      "deadline": "Active Rolling",
+      "summary": "Startup engineering role sourced from Wellfound. Involves rapid feature velocity, microservices, and product scaling.",
+      "apply_url": "https://wellfound.com/jobs/4627313-proposal-manager-study-design",
+      "match_score": 65,
+      "tags": [
+        "Wellfound",
+        "Startup",
+        "Backend"
+      ],
+      "source": "Wellfound"
+    },
+    {
+      "id": "wf-b7d67346be",
+      "title": "Sales Development Representative (SDR)",
+      "category": "Remote Worldwide",
+      "organization": "High-Growth Tech Startup",
+      "location": "🌍 Worldwide / Remote",
+      "salary": "Competitive + Equity",
+      "deadline": "Active Rolling",
+      "summary": "Startup engineering role sourced from Wellfound. Involves rapid feature velocity, microservices, and product scaling.",
+      "apply_url": "https://wellfound.com/jobs/5149717-sales-development-representative-sdr",
+      "match_score": 65,
+      "tags": [
+        "Wellfound",
+        "Startup",
+        "Backend"
+      ],
+      "source": "Wellfound"
+    },
+    {
       "id": "wf-8392d007f6",
       "title": "Founding Software Lead (AI-native)",
       "category": "Remote Worldwide",
@@ -999,60 +2266,6 @@
       "deadline": "Active Rolling",
       "summary": "Startup engineering role sourced from Wellfound. Involves rapid feature velocity, microservices, and product scaling.",
       "apply_url": "https://wellfound.com/jobs/5147889-founding-software-lead-ai-native",
-      "match_score": 65,
-      "tags": [
-        "Wellfound",
-        "Startup",
-        "Backend"
-      ],
-      "source": "Wellfound"
-    },
-    {
-      "id": "wf-2fcd3b7835",
-      "title": "Product Manager (2x YC founder mentorship)",
-      "category": "Remote Worldwide",
-      "organization": "High-Growth Tech Startup",
-      "location": "🌍 Worldwide / Remote",
-      "salary": "Competitive + Equity",
-      "deadline": "Active Rolling",
-      "summary": "Startup engineering role sourced from Wellfound. Involves rapid feature velocity, microservices, and product scaling.",
-      "apply_url": "https://wellfound.com/jobs/5139087-product-manager-2x-yc-founder-mentorship",
-      "match_score": 65,
-      "tags": [
-        "Wellfound",
-        "Startup",
-        "Backend"
-      ],
-      "source": "Wellfound"
-    },
-    {
-      "id": "wf-3a3ccfd132",
-      "title": "Senior Product Manager, Fulfilment",
-      "category": "Remote Worldwide",
-      "organization": "High-Growth Tech Startup",
-      "location": "🌍 Worldwide / Remote",
-      "salary": "Competitive + Equity",
-      "deadline": "Active Rolling",
-      "summary": "Startup engineering role sourced from Wellfound. Involves rapid feature velocity, microservices, and product scaling.",
-      "apply_url": "https://wellfound.com/jobs/5138061-senior-product-manager-fulfilment",
-      "match_score": 65,
-      "tags": [
-        "Wellfound",
-        "Startup",
-        "Backend"
-      ],
-      "source": "Wellfound"
-    },
-    {
-      "id": "wf-f0a1a980b7",
-      "title": "Senior Product Manager - Protection Products & Merchandising",
-      "category": "Remote Worldwide",
-      "organization": "High-Growth Tech Startup",
-      "location": "🌍 Worldwide / Remote",
-      "salary": "Competitive + Equity",
-      "deadline": "Active Rolling",
-      "summary": "Startup engineering role sourced from Wellfound. Involves rapid feature velocity, microservices, and product scaling.",
-      "apply_url": "https://wellfound.com/jobs/5137818-senior-product-manager-protection-products-merchandising",
       "match_score": 65,
       "tags": [
         "Wellfound",

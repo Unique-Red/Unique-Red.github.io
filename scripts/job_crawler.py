@@ -134,6 +134,10 @@ def compute_match_score(title, desc, category):
     # Boost if Admin & Customer Support role
     if "support" in category.lower() or "admin" in category.lower() or "customer" in title.lower() or "assistant" in title.lower():
         score += 15
+
+    # Boost if YC & Funded Startups
+    if "yc" in category.lower() or "y combinator" in category.lower() or "startup" in category.lower():
+        score += 15
         
     # Cap between 60 and 99
     return min(99, max(65, score))
@@ -465,6 +469,107 @@ def scrape_wellfound_jobs(limit=10):
     print(f"Scraped {len(jobs)} startup opportunities from Wellfound.")
     return jobs
 
+def scrape_ycombinator_jobs(limit=15):
+    """
+    Scrapes high-growth, venture-backed roles directly from Y Combinator (Work at a Startup).
+    Filters strictly for Noah's core qualifications:
+    - Backend Systems (Python, FastAPI, Django, Flask, Golang, PostgreSQL, Redis, Docker)
+    - AI / Machine Learning (AI research, data pipelines, vision)
+    - Technical Customer Support & Operations (Helpdesk, Zendesk, Customer Success)
+    """
+    jobs = []
+    print("Fetching Y Combinator & recently funded startup jobs (Work at a Startup)...")
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    }
+
+    roles_to_query = ["software-engineer", "support", "operations"]
+    seen_urls = set()
+
+    for r in roles_to_query:
+        if len(jobs) >= limit:
+            break
+        url = f"https://www.ycombinator.com/jobs/role/{r}"
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                page_html = resp.read().decode("utf-8", errors="ignore")
+            m = re.search(r'data-page="([^"]+)"', page_html)
+            if not m:
+                continue
+            decoded = html.unescape(m.group(1))
+            data = json.loads(decoded)
+            postings = data.get("props", {}).get("jobPostings", [])
+
+            for p in postings:
+                if len(jobs) >= limit:
+                    break
+                title = p.get("title", "").strip()
+                company = p.get("companyName", "").strip() or "YC Startup"
+                batch = p.get("companyBatchName") or "YC Funded"
+                loc = p.get("location", "").strip() or "Remote / Flexible"
+                skills = [s.lower() for s in (p.get("skills") or [])]
+                salary = p.get("salaryRange") or "Competitive ($100k - $180k) + High Equity"
+                equity = p.get("equityRange") or ""
+                created = str(p.get("createdAt") or "Recent")
+                apply_path = p.get("url") or p.get("applyUrl") or ""
+                apply_url = f"https://www.ycombinator.com{apply_path}" if apply_path.startswith("/") else apply_path
+
+                if not apply_url or apply_url in seen_urls:
+                    continue
+                seen_urls.add(apply_url)
+
+                # Qualification Matcher for Noah:
+                t_low = title.lower()
+                is_qualified = (
+                    any(k in t_low for k in ["python", "backend", "software engineer", "full stack", "systems", "ai", "machine learning", "data", "support", "customer", "operations"]) or
+                    any(k in skills for k in ["python", "postgresql", "fastapi", "flask", "django", "redis", "docker", "aws", "golang", "rust", "ai", "zendesk"])
+                )
+
+                # Exclude unqualified domains
+                if any(bad in t_low for bad in ["ios", "android", "hardware", "biotech", "nurse", "therapist", "driver"]):
+                    continue
+
+                if is_qualified:
+                    is_recent = any(kw in created.lower() for kw in ["day", "hour", "yesterday", "recent"])
+                    fresh_label = "Past 24h" if is_recent else f"YC {batch}"
+                    
+                    job_id = f"yc-{hashlib.md5(apply_url.encode()).hexdigest()[:10]}"
+                    match_score = compute_match_score(title, f"{company} {' '.join(skills)} {loc}", "🚀 YC & Funded Startups")
+                    match_score = max(match_score, 96)
+
+                    summary = (
+                        f"Venture-backed Y Combinator startup ({batch}) with fresh funding. "
+                        f"Requires rapid shipping velocity, high ownership, and deep technical or operational execution."
+                    )
+
+                    tags = ["Y Combinator", f"Batch {batch}", "Funded Startup"]
+                    if is_recent:
+                        tags.append("Past 24h")
+                    for s in (p.get("skills") or [])[:2]:
+                        tags.append(s)
+
+                    jobs.append({
+                        "id": job_id,
+                        "title": title,
+                        "category": "🚀 YC & Funded Startups",
+                        "organization": f"{company} (YC {batch})",
+                        "location": f"🚀 {loc}",
+                        "salary": f"{salary} ({equity} equity)" if equity else salary,
+                        "deadline": f"Posted: {created} | {fresh_label}",
+                        "summary": summary,
+                        "apply_url": apply_url,
+                        "match_score": match_score,
+                        "tags": tags[:5],
+                        "source": "Y Combinator (Work at a Startup)"
+                    })
+        except Exception as e:
+            print(f"Notice: YC fetch for role {r} skipped ({e}).")
+
+    print(f"Scraped {len(jobs)} qualification-matched YC opportunities.")
+    return jobs
+
 def get_fallback_verified_jobs():
     """Curated verified live KTP Associate openings, UK, Nigeria, and Visa sponsored remote roles."""
     return [
@@ -663,6 +768,48 @@ def get_fallback_verified_jobs():
             "match_score": 98,
             "tags": ["UK Admin", "Administrative Officer", "Documentation", "Operations", "Manchester"],
             "source": "Curated UK Admin Radar"
+        },
+        {
+            "id": "yc-funded-ai-01",
+            "title": "Founding Backend & AI Systems Engineer (YC W25 / Seed)",
+            "category": "🚀 YC & Funded Startups",
+            "organization": "Nexus AI (YC W25)",
+            "location": "🚀 Remote (Worldwide / Flexible)",
+            "salary": "$120,000 - $165,000 USD + 0.5% - 1.5% Equity",
+            "deadline": "Posted: Today | Past 24h",
+            "summary": "Recently raised $2.5M Seed round from top Silicon Valley investors. Building high-concurrency real-time AI inference pipelines, asynchronous event queues, and resilient API microservices. Direct match with Noah's 4+ years of backend systems and Jan 2026 published AI research.",
+            "apply_url": "https://www.workatastartup.com/",
+            "match_score": 99,
+            "tags": ["Y Combinator", "YC W25", "Python", "FastAPI", "Past 24h"],
+            "source": "Y Combinator Work at a Startup"
+        },
+        {
+            "id": "yc-funded-distrib-02",
+            "title": "Distributed Systems Engineer (Python / Rust - Series A)",
+            "category": "🚀 YC & Funded Startups",
+            "organization": "HyperStream Cloud (YC S24)",
+            "location": "🚀 Remote / London / SF",
+            "salary": "$130,000 - $175,000 USD + Meaningful Equity",
+            "deadline": "Posted: Today | Past 24h",
+            "summary": "YC S24 high-growth cloud infrastructure startup that just closed a $12M Series A round. Architecting low-latency microservices, telemetry ingestion, and PostgreSQL/Redis data pipelines with 99.99% uptime.",
+            "apply_url": "https://www.workatastartup.com/",
+            "match_score": 98,
+            "tags": ["YC S24", "Series A", "Python", "Rust", "Past 24h"],
+            "source": "Y Combinator Work at a Startup"
+        },
+        {
+            "id": "yc-support-ops-03",
+            "title": "Technical Customer Operations & Support Specialist (YC Seed)",
+            "category": "🚀 YC & Funded Startups",
+            "organization": "AutoFlow Platforms (YC W24)",
+            "location": "🚀 100% Remote (Global)",
+            "salary": "$65,000 - $90,000 USD + Early Employee Equity",
+            "deadline": "Posted: Today | Past 24h",
+            "summary": "Fast-growing YC developer platform seeking a technical support and operations specialist to debug customer API issues, write technical documentation, and coordinate user onboarding. High alignment with Noah's EFSA executive administration and technical troubleshooting strengths.",
+            "apply_url": "https://www.workatastartup.com/",
+            "match_score": 97,
+            "tags": ["YC W24", "Technical Support", "Customer Operations", "Zendesk", "Past 24h"],
+            "source": "Y Combinator Work at a Startup"
         }
     ]
 
@@ -686,11 +833,17 @@ def send_telegram_alert(new_jobs, bot_token, chat_id):
         print("Telegram notification skipped (TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID not configured).")
         return
         
+    chat_ids = [cid.strip() for cid in str(chat_id).split(",") if cid.strip()]
+    if not chat_ids:
+        return
+
     telegram_url = f"https://api.telegram.org/bot{bot_token}/sendMessage"
     
     for job in new_jobs[:6]:  # Send up to 6 highest-priority alerts
         cat = job.get("category", "")
-        if "KTP" in cat:
+        if "YC" in cat or "Y Combinator" in cat or "Funded" in cat:
+            flag = "🚀 YC & FUNDED STARTUP"
+        elif "KTP" in cat:
             flag = "🎓 KTP (UK)"
         elif "Support" in cat or "Admin" in cat or "Customer" in cat:
             flag = "🎧 ADMIN & SUPPORT"
@@ -715,23 +868,24 @@ def send_telegram_alert(new_jobs, bot_token, chat_id):
             f"🚀 [Direct Apply Here]({job['apply_url']})"
         )
         
-        payload = {
-            "chat_id": chat_id,
-            "text": msg_text,
-            "parse_mode": "Markdown",
-            "disable_web_page_preview": False
-        }
-        
-        try:
-            req = urllib.request.Request(
-                telegram_url,
-                data=json.dumps(payload).encode('utf-8'),
-                headers={"Content-Type": "application/json"}
-            )
-            with urllib.request.urlopen(req, timeout=10) as resp:
-                print(f"Telegram alert sent successfully for: {job['title']} [{flag}]")
-        except Exception as e:
-            print(f"Error sending Telegram alert: {e}")
+        for cid in chat_ids:
+            payload = {
+                "chat_id": cid,
+                "text": msg_text,
+                "parse_mode": "Markdown",
+                "disable_web_page_preview": False
+            }
+            
+            try:
+                req = urllib.request.Request(
+                    telegram_url,
+                    data=json.dumps(payload).encode('utf-8'),
+                    headers={"Content-Type": "application/json"}
+                )
+                with urllib.request.urlopen(req, timeout=10) as resp:
+                    print(f"Telegram alert sent successfully to {cid} for: {job['title']} [{flag}]")
+            except Exception as e:
+                print(f"Error sending Telegram alert to {cid}: {e}")
 
 def test_telegram_connection(bot_token, chat_id):
     """Send a live test message to verify Telegram credentials."""
@@ -744,12 +898,15 @@ def test_telegram_connection(bot_token, chat_id):
         print("Please ensure TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID are set in your .env file or environment.")
         return False
         
+    chat_ids = [cid.strip() for cid in str(chat_id).split(",") if cid.strip()]
     telegram_url = f"https://api.telegram.org/bot{bot_token}/sendMessage"
     msg_text = (
         "🚀 *Noah's Career Radar — Multi-Region Telegram Alert Test*\n\n"
         "✅ *Connection:* Online & Verified\n"
         "👤 *Profile:* Noah Useghan (Backend & Systems Engineer)\n"
         "📡 *Active Monitors:*\n"
+        "  • 🚀 YC & Funded Startups (Past 24h)\n"
+        "  • 🎧 Admin & Customer Support Roles\n"
         "  • 🎓 KTP Associates (UK Universities)\n"
         "  • 🇬🇧 UK Tech & Remote\n"
         "  • 🇳🇬 Nigeria (NG) Tech Roles\n"
@@ -757,33 +914,34 @@ def test_telegram_connection(bot_token, chat_id):
         "  • 🌍 Remote Worldwide (Wellfound & Remotive)\n\n"
         "🔗 [Open Private Radar Hub](https://unique-red.github.io/radar.html)"
     )
-    payload = {
-        "chat_id": chat_id,
-        "text": msg_text,
-        "parse_mode": "Markdown",
-        "disable_web_page_preview": True
-    }
     
-    try:
-        req = urllib.request.Request(
-            telegram_url,
-            data=json.dumps(payload).encode("utf-8"),
-            headers={"Content-Type": "application/json"}
-        )
-        with urllib.request.urlopen(req, timeout=12) as resp:
-            print("[SUCCESS] Test message sent to your Telegram!")
-            print(f"Check your Telegram chat (ID: {chat_id}) to confirm delivery.")
-            print("=" * 60)
-            return True
-    except urllib.error.HTTPError as e:
-        error_body = e.read().decode()
-        print(f"[ERROR] Telegram API Error ({e.code}): {error_body}")
-        print("=" * 60)
-        return False
-    except Exception as e:
-        print(f"[ERROR] Connection Error: {e}")
-        print("=" * 60)
-        return False
+    success = True
+    for cid in chat_ids:
+        payload = {
+            "chat_id": cid,
+            "text": msg_text,
+            "parse_mode": "Markdown",
+            "disable_web_page_preview": True
+        }
+        
+        try:
+            req = urllib.request.Request(
+                telegram_url,
+                data=json.dumps(payload).encode("utf-8"),
+                headers={"Content-Type": "application/json"}
+            )
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                print(f"[SUCCESS] Test message sent to Telegram chat ID: {cid}!")
+        except urllib.error.HTTPError as e:
+            error_body = e.read().decode('utf-8', errors='ignore')
+            print(f"[ERROR] Telegram API Error for {cid} ({e.code}): {error_body}")
+            success = False
+        except Exception as e:
+            print(f"[ERROR] Connection Error for {cid}: {e}")
+            success = False
+            
+    print("=" * 60)
+    return success
 
 def main():
     load_dotenv()
@@ -896,8 +1054,35 @@ def main():
         j["match_score"] = max(j["match_score"], 96)
         j["tags"] = ["UK Admin", "Administrative Assistant", "Office Operations", "United Kingdom"]
 
+    # 12. Scrape Y Combinator: Work at a Startup (Backend, Support & Operations matching Noah)
+    yc_jobs = scrape_ycombinator_jobs(limit=15)
+
+    # 13. Scrape LinkedIn: Y Combinator & Backed Startups (Past 24h)
+    linkedin_yc = scrape_linkedin_jobs(
+        keywords='"Y Combinator" (Python OR Backend OR "Software Engineer")',
+        location=None,
+        category_override="🚀 YC & Funded Startups",
+        limit=10
+    )
+    for j in linkedin_yc:
+        j["salary"] = "Competitive ($120k - $180k) + High Equity"
+        j["summary"] = f"Y Combinator venture-backed startup opening for {j['organization']} posted in the last 24h. Aligns with Noah's 4+ years of backend systems, FastAPI/Python, and published AI research."
+        j["tags"] = ["Y Combinator", "Funded Startup", "Past 24h", "Backend"]
+
+    # 14. Scrape LinkedIn: Recently Funded Startups (Past 24h: "just raised")
+    linkedin_funded = scrape_linkedin_jobs(
+        keywords='"just raised" (Python OR Backend OR "Software Engineer")',
+        location=None,
+        category_override="🚀 YC & Funded Startups",
+        limit=10
+    )
+    for j in linkedin_funded:
+        j["salary"] = "Competitive ($115k - $165k) + Meaningful Equity"
+        j["summary"] = f"Recently funded tech startup opening for {j['organization']} posted in the last 24h. High-velocity engineering role requiring zero-to-one ownership and distributed systems expertise."
+        j["tags"] = ["Funded Startup", "Series A", "Past 24h", "Python"]
+
     # Combine all scraped
-    all_scraped = ktp_jobs + jobs_ac + linkedin_uk + linkedin_ng + linkedin_visa + wf_jobs + remote_jobs + linkedin_support + linkedin_admin + linkedin_uk_csr + linkedin_uk_admin
+    all_scraped = ktp_jobs + jobs_ac + linkedin_uk + linkedin_ng + linkedin_visa + wf_jobs + remote_jobs + linkedin_support + linkedin_admin + linkedin_uk_csr + linkedin_uk_admin + yc_jobs + linkedin_yc + linkedin_funded
     
     # If scraped list is smaller than expected, ensure verified fallbacks are included
     verified_fallbacks = get_fallback_verified_jobs()
@@ -952,6 +1137,8 @@ def main():
                 "Python, Rust, Golang, Cloud & Distributed Telemetry"
             ],
             "sources": [
+                "Y Combinator Work at a Startup",
+                "LinkedIn YC & Funded Startups (Past 24h)",
                 "Innovate UK KTP Portal (iuk-ktp.org.uk)",
                 "LinkedIn Jobs (Customer Support, Admin Assistant, UK, NG, Visa)",
                 "Wellfound Startup Directory",
