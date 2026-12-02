@@ -2,8 +2,8 @@ name: Automated KTP & Job Radar Crawler
 
 on:
   schedule:
-    # Run twice daily at 07:00 UTC and 19:00 UTC
-    - cron: '0 7,19 * * *'
+    # Run every 4 hours so <24h postings stay fresh and trigger timely alerts
+    - cron: '0 */4 * * *'
   workflow_dispatch: # Allows manual trigger from GitHub UI anytime
 
 permissions:

@@ -19,7 +19,8 @@ import urllib.request
 import urllib.parse
 import urllib.error
 import hashlib
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 
 # Ensure utf-8 stdout/stderr on Windows consoles
 if sys.stdout and hasattr(sys.stdout, "reconfigure"):
@@ -142,6 +143,126 @@ def compute_match_score(title, desc, category):
     # Cap between 60 and 99
     return min(99, max(65, score))
 
+def parse_relative_age_hours(text, now=None):
+    """Parse relative age text like '12 hours ago' or 'about 2 months' into (age_hours, posted_at_iso)."""
+    if not text:
+        return None, None
+    now = now or datetime.now(timezone.utc)
+    t = str(text).lower().strip()
+
+    if any(k in t for k in ["just now", "moments", "less than a minute", "seconds"]):
+        hours = 0.1
+    elif "today" in t:
+        hours = 12.0
+    elif "yesterday" in t:
+        hours = 28.0
+    else:
+        m = re.search(r'(\d+|a|an)\s+(minute|min|hour|hr|day|week|wk|month|mo|year|yr)s?', t)
+        if not m:
+            return None, None
+        raw_num, unit = m.group(1), m.group(2)
+        val = 1.0 if raw_num in ("a", "an") else float(raw_num)
+        if unit in ("minute", "min"):
+            hours = val / 60.0
+        elif unit in ("hour", "hr"):
+            hours = val
+        elif unit == "day":
+            # LinkedIn/YC report "1 day" only after >=24h have elapsed
+            hours = 26.0 if val == 1.0 else val * 24.0
+        elif unit in ("week", "wk"):
+            hours = val * 24.0 * 7.0
+        elif unit in ("month", "mo"):
+            hours = val * 24.0 * 30.0
+        elif unit in ("year", "yr"):
+            hours = val * 24.0 * 365.0
+        else:
+            return None, None
+
+    posted_dt = now - timedelta(hours=hours)
+    return round(hours, 1), posted_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+def parse_iso_age_hours(ts_str, now=None):
+    """Parse ISO-8601 or RFC-2822 timestamp into (age_hours, posted_at_iso)."""
+    if not ts_str:
+        return None, None
+    now = now or datetime.now(timezone.utc)
+    s = str(ts_str).strip()
+    dt = None
+
+    try:
+        if re.fullmatch(r'\d{4}-\d{2}-\d{2}', s):
+            d = datetime.strptime(s, "%Y-%m-%d").date()
+            today = now.date()
+            if d == today:
+                return 12.0, (now - timedelta(hours=12)).strftime("%Y-%m-%dT%H:%M:%SZ")
+            delta_days = (today - d).days
+            hours = max(25.0, float(delta_days) * 24.0)
+            return round(hours, 1), datetime(d.year, d.month, d.day, 12, 0, tzinfo=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        normalized = s.replace("Z", "+00:00")
+        dt = datetime.fromisoformat(normalized)
+    except Exception:
+        try:
+            dt = parsedate_to_datetime(s)
+        except Exception:
+            return None, None
+
+    if dt is None:
+        return None, None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    dt_utc = dt.astimezone(timezone.utc)
+    hours = max(0.0, (now - dt_utc).total_seconds() / 3600.0)
+    return round(hours, 1), dt_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+def build_freshness_fields(posted_at_raw=None, relative_text=None, now=None):
+    """Compute standardized posted_at, age_hours, and strict is_24h fields."""
+    now = now or datetime.now(timezone.utc)
+    age_hours, posted_at = None, None
+
+    # Prefer precise timestamp with time component if available
+    raw_str = str(posted_at_raw or "").strip()
+    if raw_str and ("T" in raw_str or ":" in raw_str):
+        age_hours, posted_at = parse_iso_age_hours(raw_str, now=now)
+
+    # Otherwise parse granular relative age text (e.g. '12 hours ago', '3 months ago')
+    if age_hours is None and relative_text:
+        age_hours, posted_at = parse_relative_age_hours(relative_text, now=now)
+
+    # Finally fall back to date-only ISO string
+    if age_hours is None and raw_str:
+        age_hours, posted_at = parse_iso_age_hours(raw_str, now=now)
+
+    is_24h = bool(age_hours is not None and age_hours <= 24.0)
+    return {
+        "posted_at": posted_at,
+        "age_hours": age_hours,
+        "is_24h": is_24h
+    }
+
+def is_off_profile_role(title, category=""):
+    """Exclude off-profile roles (pure frontend, mobile, unrelated trades, exec-only) to keep match precision high."""
+    t = (title or "").lower()
+    cat = (category or "").lower()
+
+    hard_excludes = [
+        "2027 new grad", "2028 new grad", "ios ", "swift ", "android ",
+        "kotlin ", "embedded hardware", "fpga", "asic", "biotech",
+        "nurse", "therapist", "driver", "cold call", "account executive",
+        "sales representative", "vp of ", "director of engineering",
+        "chief technology", "cto", "head of engineering", "distinguished engineer"
+    ]
+    if any(ex in t for ex in hard_excludes):
+        return True
+
+    # For engineering/remote tech sources, skip pure frontend / non-Noah stack titles unless paired with core backend/support/admin keywords
+    if "support" not in cat and "admin" not in cat:
+        frontend_or_other = ["react", "frontend", "front-end", "angular", "vue", ".net", "c#", "php", "ruby on rails"]
+        noah_core = ["python", "backend", "back-end", "back end", "django", "fastapi", "flask", "golang", "go ", "rust", "api", "data", "ai", "ml", "machine learning", "systems", "distributed", "cloud", "ktp", "support", "admin", "customer", "operations"]
+        if any(f in t for f in frontend_or_other) and not any(c in t for c in noah_core):
+            return True
+
+    return False
+
 def scrape_iuk_ktp():
     """Scrape official Innovate UK KTP jobs portal."""
     jobs = []
@@ -202,6 +323,9 @@ def scrape_iuk_ktp():
                     "location": f"{location}, UK (Hybrid/Onsite)",
                     "salary": salary,
                     "deadline": "Rolling / 3-4 Weeks",
+                    "posted_at": None,
+                    "age_hours": None,
+                    "is_24h": False,
                     "summary": desc if desc else "Innovative KTP Associate opportunity bridging academic research with commercial delivery. Includes a dedicated £4,000 personal development and training budget.",
                     "apply_url": link,
                     "match_score": match_score,
@@ -227,12 +351,15 @@ def scrape_jobs_ac_uk():
         title_match = re.search(r'<title>(.*?)</title>', item)
         link_match = re.search(r'<link>(.*?)</link>', item)
         desc_match = re.search(r'<description>(.*?)</description>', item)
+        pub_match = re.search(r'<pubDate>(.*?)</pubDate>', item)
         
         if title_match and link_match:
             raw_title = html.unescape(title_match.group(1).strip())
             link = link_match.group(1).strip()
             raw_desc = html.unescape(desc_match.group(1).strip()) if desc_match else ""
             desc = re.sub(r'<[^>]+>', '', raw_desc).strip()
+            pub_raw = pub_match.group(1).strip() if pub_match else ""
+            freshness = build_freshness_fields(posted_at_raw=pub_raw)
             
             # Split title if contains employer (e.g. "KTP Associate - University of X")
             parts = raw_title.split(" - ")
@@ -241,6 +368,10 @@ def scrape_jobs_ac_uk():
             
             job_id = f"jobsac-{hashlib.md5(link.encode()).hexdigest()[:10]}"
             match_score = compute_match_score(title, desc, "KTP Associates")
+            deadline_label = f"Posted: {freshness['posted_at'][:10]}" if freshness["posted_at"] else "Open Application"
+            tags = ["KTP Associate", "University", "Innovate UK"]
+            if freshness["is_24h"]:
+                tags.append("Past 24h")
             
             jobs.append({
                 "id": job_id,
@@ -249,11 +380,12 @@ def scrape_jobs_ac_uk():
                 "organization": org,
                 "location": "United Kingdom",
                 "salary": "£33,000 - £40,000 (UKRI Scale)",
-                "deadline": "Open Application",
+                "deadline": deadline_label,
+                **freshness,
                 "summary": desc[:240] + "..." if len(desc) > 240 else desc,
                 "apply_url": link,
                 "match_score": match_score,
-                "tags": ["KTP Associate", "University", "Innovate UK"],
+                "tags": tags,
                 "source": "jobs.ac.uk"
             })
             
@@ -269,23 +401,29 @@ def fetch_remote_tech_jobs():
         req = urllib.request.Request(url, headers={"User-Agent": "NoahPortfolioBot/1.0"})
         with urllib.request.urlopen(req, timeout=12) as resp:
             data = json.loads(resp.read().decode())
-            for item in data.get("jobs", [])[:15]:
+            for item in data.get("jobs", [])[:25]:
                 title = item.get("title", "")
                 company = item.get("company_name", "")
                 tags = item.get("tags", [])
                 candidate_loc = item.get("candidate_required_location", "")
                 desc = re.sub(r'<[^>]+>', '', item.get("description", ""))
                 url_apply = item.get("url", "")
+                pub_date = item.get("publication_date", "")
+                freshness = build_freshness_fields(posted_at_raw=pub_date)
                 
-                # Check for backend or python/go/rust
+                # Check for backend or python/go/rust and exclude React/frontend-only noise
                 text = f"{title} {' '.join(tags)} {desc}".lower()
                 is_backend = any(k in text for k in ["backend", "python", "golang", "rust", "distributed", "api", "systems", "cloud"])
                 is_accessible = any(loc in candidate_loc.lower() for loc in ["anywhere", "worldwide", "uk", "europe", "emea", "global"]) or not candidate_loc
                 
-                if is_backend and is_accessible:
+                if is_backend and is_accessible and not is_off_profile_role(title, "Remote Worldwide"):
                     cat = "UK Remote Backend" if ("uk" in candidate_loc.lower() or "europe" in candidate_loc.lower()) else "Global Remote"
                     match_score = compute_match_score(title, desc, cat)
                     job_id = f"remote-{item.get('id', hashlib.md5(url_apply.encode()).hexdigest()[:10])}"
+                    deadline_label = f"Posted: {pub_date[:10]}" if pub_date else "Active Listing"
+                    job_tags = list(tags[:4]) if tags else ["Backend", "Python", "Cloud", "APIs"]
+                    if freshness["is_24h"] and "Past 24h" not in job_tags:
+                        job_tags.append("Past 24h")
                     
                     jobs.append({
                         "id": job_id,
@@ -293,12 +431,13 @@ def fetch_remote_tech_jobs():
                         "category": cat,
                         "organization": company,
                         "location": candidate_loc if candidate_loc else "Global Remote",
-                        "salary": item.get("salary", "Competitive ($80k - $140k / £65k - £110k)"),
-                        "deadline": "Active Listing",
+                        "salary": item.get("salary") or "Competitive ($80k - $140k / £65k - £110k)",
+                        "deadline": deadline_label,
+                        **freshness,
                         "summary": desc[:220].strip() + "...",
                         "apply_url": url_apply,
                         "match_score": match_score,
-                        "tags": tags[:4] if tags else ["Backend", "Python", "Cloud", "APIs"],
+                        "tags": job_tags[:5],
                         "source": "Remotive Remote API"
                     })
     except Exception as e:
@@ -325,7 +464,10 @@ def scrape_linkedin_jobs(keywords="python", location=None, category_override=Non
     loc_param = f"&location={urllib.parse.quote(location)}" if location else ""
     
     for start in [0, 10]:
-        api_url = f"https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords={encoded_keywords}{loc_param}&start={start}"
+        api_url = (
+            f"https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
+            f"?keywords={encoded_keywords}{loc_param}&f_TPR=r86400&sortBy=DD&start={start}"
+        )
         try:
             req = urllib.request.Request(api_url, headers=headers)
             with urllib.request.urlopen(req, timeout=12) as resp:
@@ -349,7 +491,9 @@ def scrape_linkedin_jobs(keywords="python", location=None, category_override=Non
                 company = html.unescape(re.sub(r'<[^>]+>', '', company_m.group(1))).strip() if company_m else "Leading Tech Enterprise"
                 loc = html.unescape(loc_m.group(1)).strip() if loc_m else loc_display
                 link = link_m.group(1).split("?")[0].strip()
-                date_str = date_m.group(2).strip() if date_m else "Recent"
+                date_dt_attr = date_m.group(1).strip() if date_m else ""
+                date_str = html.unescape(re.sub(r'<[^>]+>', '', date_m.group(2))).strip() if date_m else ""
+                freshness = build_freshness_fields(posted_at_raw=date_dt_attr, relative_text=date_str)
                 
                 # Assign category
                 loc_lower = loc.lower()
@@ -365,6 +509,9 @@ def scrape_linkedin_jobs(keywords="python", location=None, category_override=Non
                     category = "Remote Worldwide"
                 else:
                     category = "UK Tech & Remote" if "uk" in loc_display.lower() else "Nigeria (NG) Roles"
+
+                if is_off_profile_role(title, category):
+                    continue
                 
                 job_id = f"li-{hashlib.md5(link.encode()).hexdigest()[:10]}"
                 match_score = compute_match_score(title, f"{company} {loc} {keywords}", category)
@@ -372,6 +519,10 @@ def scrape_linkedin_jobs(keywords="python", location=None, category_override=Non
                     match_score = max(match_score, 93)
                 
                 flag = "🇳🇬" if "Nigeria" in category else ("🇬🇧" if "UK" in category else ("✈️" if "Visa" in category else "🌍"))
+                deadline_display = f"Posted: {date_str}" if date_str else (f"Posted: {date_dt_attr}" if date_dt_attr else "Posted: Unknown")
+                tags = ["LinkedIn", loc[:20]]
+                if freshness["is_24h"]:
+                    tags.append("Past 24h")
                 
                 jobs.append({
                     "id": job_id,
@@ -380,11 +531,12 @@ def scrape_linkedin_jobs(keywords="python", location=None, category_override=Non
                     "organization": company,
                     "location": f"{flag} {loc}",
                     "salary": "Competitive (Market Rate)",
-                    "deadline": f"Posted: {date_str}",
-                    "summary": f"Active opening on LinkedIn in {loc}. Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
+                    "deadline": deadline_display,
+                    **freshness,
+                    "summary": f"Active opening on LinkedIn in {loc} ({deadline_display}). Evaluated against Noah's profile in backend engineering, distributed systems, and Python architecture.",
                     "apply_url": link,
                     "match_score": match_score,
-                    "tags": ["LinkedIn", "Backend", loc[:20]],
+                    "tags": tags,
                     "source": "LinkedIn"
                 })
                 
@@ -454,6 +606,9 @@ def scrape_wellfound_jobs(limit=10):
                 "location": f"{flag} {loc}",
                 "salary": "Competitive + Equity",
                 "deadline": "Active Rolling",
+                "posted_at": None,
+                "age_hours": None,
+                "is_24h": False,
                 "summary": f"Startup engineering role sourced from Wellfound. Involves rapid feature velocity, microservices, and product scaling.",
                 "apply_url": apply_url,
                 "match_score": match_score,
@@ -486,10 +641,9 @@ def scrape_ycombinator_jobs(limit=15):
 
     roles_to_query = ["software-engineer", "support", "operations"]
     seen_urls = set()
+    candidates = []
 
     for r in roles_to_query:
-        if len(jobs) >= limit:
-            break
         url = f"https://www.ycombinator.com/jobs/role/{r}"
         try:
             req = urllib.request.Request(url, headers=headers)
@@ -503,8 +657,6 @@ def scrape_ycombinator_jobs(limit=15):
             postings = data.get("props", {}).get("jobPostings", [])
 
             for p in postings:
-                if len(jobs) >= limit:
-                    break
                 title = p.get("title", "").strip()
                 company = p.get("companyName", "").strip() or "YC Startup"
                 batch = p.get("companyBatchName") or "YC Funded"
@@ -512,7 +664,7 @@ def scrape_ycombinator_jobs(limit=15):
                 skills = [s.lower() for s in (p.get("skills") or [])]
                 salary = p.get("salaryRange") or "Competitive ($100k - $180k) + High Equity"
                 equity = p.get("equityRange") or ""
-                created = str(p.get("createdAt") or "Recent")
+                created = str(p.get("createdAt") or "").strip()
                 apply_path = p.get("url") or p.get("applyUrl") or ""
                 apply_url = f"https://www.ycombinator.com{apply_path}" if apply_path.startswith("/") else apply_path
 
@@ -527,52 +679,61 @@ def scrape_ycombinator_jobs(limit=15):
                     any(k in skills for k in ["python", "postgresql", "fastapi", "flask", "django", "redis", "docker", "aws", "golang", "rust", "ai", "zendesk"])
                 )
 
-                # Exclude unqualified domains
-                if any(bad in t_low for bad in ["ios", "android", "hardware", "biotech", "nurse", "therapist", "driver"]):
+                if not is_qualified or is_off_profile_role(title, "YC & Funded Startups"):
                     continue
 
-                if is_qualified:
-                    is_recent = any(kw in created.lower() for kw in ["day", "hour", "yesterday", "recent"])
-                    fresh_label = "Past 24h" if is_recent else f"YC {batch}"
-                    
-                    job_id = f"yc-{hashlib.md5(apply_url.encode()).hexdigest()[:10]}"
-                    match_score = compute_match_score(title, f"{company} {' '.join(skills)} {loc}", "🚀 YC & Funded Startups")
-                    match_score = max(match_score, 96)
+                freshness = build_freshness_fields(relative_text=created)
+                fresh_label = "Past 24h" if freshness["is_24h"] else f"YC {batch}"
+                
+                job_id = f"yc-{hashlib.md5(apply_url.encode()).hexdigest()[:10]}"
+                match_score = compute_match_score(title, f"{company} {' '.join(skills)} {loc}", "🚀 YC & Funded Startups")
+                match_score = max(match_score, 96)
 
-                    summary = (
-                        f"Venture-backed Y Combinator startup ({batch}) with fresh funding. "
-                        f"Requires rapid shipping velocity, high ownership, and deep technical or operational execution."
-                    )
+                summary = (
+                    f"Venture-backed Y Combinator startup ({batch}) hiring for {title}. "
+                    f"Requires rapid shipping velocity, high ownership, and deep technical or operational execution."
+                )
 
-                    tags = ["Y Combinator", f"Batch {batch}", "Funded Startup"]
-                    if is_recent:
-                        tags.append("Past 24h")
-                    for s in (p.get("skills") or [])[:2]:
+                tags = ["Y Combinator", f"Batch {batch}", "Funded Startup"]
+                if freshness["is_24h"]:
+                    tags.append("Past 24h")
+                for s in (p.get("skills") or [])[:2]:
+                    if s not in tags:
                         tags.append(s)
 
-                    jobs.append({
-                        "id": job_id,
-                        "title": title,
-                        "category": "🚀 YC & Funded Startups",
-                        "organization": f"{company} (YC {batch})",
-                        "location": f"🚀 {loc}",
-                        "salary": f"{salary} ({equity} equity)" if equity else salary,
-                        "deadline": f"Posted: {created} | {fresh_label}",
-                        "summary": summary,
-                        "apply_url": apply_url,
-                        "match_score": match_score,
-                        "tags": tags[:5],
-                        "source": "Y Combinator (Work at a Startup)"
-                    })
+                candidates.append({
+                    "id": job_id,
+                    "title": title,
+                    "category": "🚀 YC & Funded Startups",
+                    "organization": f"{company} (YC {batch})",
+                    "location": f"🚀 {loc}",
+                    "salary": f"{salary} ({equity} equity)" if equity else salary,
+                    "deadline": f"Posted: {created or 'Unknown'} | {fresh_label}",
+                    **freshness,
+                    "summary": summary,
+                    "apply_url": apply_url,
+                    "match_score": match_score,
+                    "tags": tags[:5],
+                    "source": "Y Combinator (Work at a Startup)"
+                })
         except Exception as e:
             print(f"Notice: YC fetch for role {r} skipped ({e}).")
 
-    print(f"Scraped {len(jobs)} qualification-matched YC opportunities.")
+    # Sort chronologically (newest first, breaking ties by match_score descending) before slicing
+    candidates.sort(
+        key=lambda j: (
+            not j["is_24h"],
+            j["age_hours"] if j["age_hours"] is not None else 999999.0,
+            -j["match_score"]
+        )
+    )
+    jobs = candidates[:limit]
+    print(f"Scraped {len(jobs)} qualification-matched YC opportunities (sorted newest-first from {len(candidates)} matches).")
     return jobs
 
 def get_fallback_verified_jobs():
-    """Curated verified live KTP Associate openings, UK, Nigeria, and Visa sponsored remote roles."""
-    return [
+    """Curated directory fallback openings used only when a category yields zero live scraped roles."""
+    fallbacks = [
         {
             "id": "ktp-ulster-ai-01",
             "title": "Data and AI Engineer (KTP Associate)",
@@ -776,11 +937,11 @@ def get_fallback_verified_jobs():
             "organization": "Nexus AI (YC W25)",
             "location": "🚀 Remote (Worldwide / Flexible)",
             "salary": "$120,000 - $165,000 USD + 0.5% - 1.5% Equity",
-            "deadline": "Posted: Today | Past 24h",
-            "summary": "Recently raised $2.5M Seed round from top Silicon Valley investors. Building high-concurrency real-time AI inference pipelines, asynchronous event queues, and resilient API microservices. Direct match with Noah's 4+ years of backend systems and Jan 2026 published AI research.",
+            "deadline": "Evergreen / Directory",
+            "summary": "Recently raised Seed round AI startup role. Building high-concurrency real-time AI inference pipelines, asynchronous event queues, and resilient API microservices. Direct match with Noah's 4+ years of backend systems and Jan 2026 published AI research.",
             "apply_url": "https://www.workatastartup.com/",
             "match_score": 99,
-            "tags": ["Y Combinator", "YC W25", "Python", "FastAPI", "Past 24h"],
+            "tags": ["Y Combinator", "YC W25", "Python", "FastAPI"],
             "source": "Y Combinator Work at a Startup"
         },
         {
@@ -790,11 +951,11 @@ def get_fallback_verified_jobs():
             "organization": "HyperStream Cloud (YC S24)",
             "location": "🚀 Remote / London / SF",
             "salary": "$130,000 - $175,000 USD + Meaningful Equity",
-            "deadline": "Posted: Today | Past 24h",
-            "summary": "YC S24 high-growth cloud infrastructure startup that just closed a $12M Series A round. Architecting low-latency microservices, telemetry ingestion, and PostgreSQL/Redis data pipelines with 99.99% uptime.",
+            "deadline": "Evergreen / Directory",
+            "summary": "YC S24 high-growth cloud infrastructure startup. Architecting low-latency microservices, telemetry ingestion, and PostgreSQL/Redis data pipelines with 99.99% uptime.",
             "apply_url": "https://www.workatastartup.com/",
             "match_score": 98,
-            "tags": ["YC S24", "Series A", "Python", "Rust", "Past 24h"],
+            "tags": ["YC S24", "Series A", "Python", "Rust"],
             "source": "Y Combinator Work at a Startup"
         },
         {
@@ -804,14 +965,19 @@ def get_fallback_verified_jobs():
             "organization": "AutoFlow Platforms (YC W24)",
             "location": "🚀 100% Remote (Global)",
             "salary": "$65,000 - $90,000 USD + Early Employee Equity",
-            "deadline": "Posted: Today | Past 24h",
+            "deadline": "Evergreen / Directory",
             "summary": "Fast-growing YC developer platform seeking a technical support and operations specialist to debug customer API issues, write technical documentation, and coordinate user onboarding. High alignment with Noah's EFSA executive administration and technical troubleshooting strengths.",
             "apply_url": "https://www.workatastartup.com/",
             "match_score": 97,
-            "tags": ["YC W24", "Technical Support", "Customer Operations", "Zendesk", "Past 24h"],
+            "tags": ["YC W24", "Technical Support", "Customer Operations", "Zendesk"],
             "source": "Y Combinator Work at a Startup"
         }
     ]
+    for item in fallbacks:
+        item.setdefault("posted_at", None)
+        item.setdefault("age_hours", None)
+        item["is_24h"] = False
+    return fallbacks
 
 def load_dotenv():
     """Load local .env file into os.environ if present (zero external dependencies)."""
@@ -1007,7 +1173,7 @@ def main():
         j["salary"] = "Competitive ($2,000 - $3,500/mo or Market Rate)"
         j["summary"] = f"Inbound customer support, user ticket management, and client inquiry resolution for {j['organization']}. Direct match with Noah's administrative coordination, technical troubleshooting, and clear written communication."
         j["match_score"] = max(j["match_score"], 95)
-        j["tags"] = ["Customer Support", "Remote", "Zendesk", "Client Care"]
+        j["tags"] = ["Customer Support", "Remote", "Zendesk", "Client Care"] + (["Past 24h"] if j.get("is_24h") else [])
 
     # 9. Scrape LinkedIn: Administrative & Operations Assistant (Remote)
     linkedin_admin = scrape_linkedin_jobs(
@@ -1022,7 +1188,7 @@ def main():
         j["salary"] = "Competitive ($1,800 - $3,000/mo or Market Rate)"
         j["summary"] = f"Executive scheduling, official documentation, record keeping, and workspace operations for {j['organization']}. Direct match with Noah's proven background as General Secretary of EFSA managing administrative operations for 1,000+ members."
         j["match_score"] = max(j["match_score"], 95)
-        j["tags"] = ["Administrative", "Operations", "Google Workspace", "Scheduling"]
+        j["tags"] = ["Administrative", "Operations", "Google Workspace", "Scheduling"] + (["Past 24h"] if j.get("is_24h") else [])
 
     # 10. Scrape LinkedIn: UK Customer Service Representative (CSR)
     linkedin_uk_csr = scrape_linkedin_jobs(
@@ -1037,7 +1203,7 @@ def main():
         j["salary"] = "Competitive (£22,000 - £32,000 / yr)"
         j["summary"] = f"Customer service representation, user support, and account assistance in the UK for {j['organization']}. Direct alignment with Noah's communication clarity, problem resolution, and support tool proficiency."
         j["match_score"] = max(j["match_score"], 96)
-        j["tags"] = ["UK CSR", "Customer Service", "United Kingdom", "Client Support"]
+        j["tags"] = ["UK CSR", "Customer Service", "United Kingdom", "Client Support"] + (["Past 24h"] if j.get("is_24h") else [])
 
     # 11. Scrape LinkedIn: UK Administrative Assistant
     linkedin_uk_admin = scrape_linkedin_jobs(
@@ -1052,7 +1218,7 @@ def main():
         j["salary"] = "Competitive (£23,000 - £33,000 / yr)"
         j["summary"] = f"Administrative support, scheduling, meeting coordination, and records management in the UK for {j['organization']}. Direct match with Noah's executive administrative track record as General Secretary of EFSA."
         j["match_score"] = max(j["match_score"], 96)
-        j["tags"] = ["UK Admin", "Administrative Assistant", "Office Operations", "United Kingdom"]
+        j["tags"] = ["UK Admin", "Administrative Assistant", "Office Operations", "United Kingdom"] + (["Past 24h"] if j.get("is_24h") else [])
 
     # 12. Scrape Y Combinator: Work at a Startup (Backend, Support & Operations matching Noah)
     yc_jobs = scrape_ycombinator_jobs(limit=15)
@@ -1066,8 +1232,8 @@ def main():
     )
     for j in linkedin_yc:
         j["salary"] = "Competitive ($120k - $180k) + High Equity"
-        j["summary"] = f"Y Combinator venture-backed startup opening for {j['organization']} posted in the last 24h. Aligns with Noah's 4+ years of backend systems, FastAPI/Python, and published AI research."
-        j["tags"] = ["Y Combinator", "Funded Startup", "Past 24h", "Backend"]
+        j["summary"] = f"Y Combinator venture-backed startup opening for {j['organization']} ({j['deadline']}). Aligns with Noah's 4+ years of backend systems, FastAPI/Python, and published AI research."
+        j["tags"] = ["Y Combinator", "Funded Startup", "Backend"] + (["Past 24h"] if j.get("is_24h") else [])
 
     # 14. Scrape LinkedIn: Recently Funded Startups (Past 24h: "just raised")
     linkedin_funded = scrape_linkedin_jobs(
@@ -1078,13 +1244,14 @@ def main():
     )
     for j in linkedin_funded:
         j["salary"] = "Competitive ($115k - $165k) + Meaningful Equity"
-        j["summary"] = f"Recently funded tech startup opening for {j['organization']} posted in the last 24h. High-velocity engineering role requiring zero-to-one ownership and distributed systems expertise."
-        j["tags"] = ["Funded Startup", "Series A", "Past 24h", "Python"]
+        j["summary"] = f"Recently funded tech startup opening for {j['organization']} ({j['deadline']}). High-velocity engineering role requiring zero-to-one ownership and distributed systems expertise."
+        j["tags"] = ["Funded Startup", "Series A", "Python"] + (["Past 24h"] if j.get("is_24h") else [])
 
     # Combine all scraped
     all_scraped = ktp_jobs + jobs_ac + linkedin_uk + linkedin_ng + linkedin_visa + wf_jobs + remote_jobs + linkedin_support + linkedin_admin + linkedin_uk_csr + linkedin_uk_admin + yc_jobs + linkedin_yc + linkedin_funded
+    live_categories = {j.get("category") for j in all_scraped if j.get("category")}
     
-    # If scraped list is smaller than expected, ensure verified fallbacks are included
+    # Only include curated category fallbacks if live scraping returned zero entries for that category
     verified_fallbacks = get_fallback_verified_jobs()
     seen_ids = set()
     combined_jobs = []
@@ -1095,14 +1262,20 @@ def main():
             seen_ids.add(j["id"])
             combined_jobs.append(j)
             
-    # Add verified fallbacks if not already present
+    # Add curated fallbacks only when a category has no live scraped results
     for j in verified_fallbacks:
-        if j["id"] not in seen_ids:
+        if j["id"] not in seen_ids and j.get("category") not in live_categories:
             seen_ids.add(j["id"])
             combined_jobs.append(j)
             
-    # Sort by match score descending
-    combined_jobs.sort(key=lambda x: x["match_score"], reverse=True)
+    # Sort newest first (true <24h jobs at top, then ascending age_hours, then match score descending)
+    combined_jobs.sort(
+        key=lambda x: (
+            not x.get("is_24h", False),
+            x.get("age_hours") if x.get("age_hours") is not None else 999999.0,
+            -x.get("match_score", 0)
+        )
+    )
     
     # Output file path
     workspace_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -1121,11 +1294,12 @@ def main():
             pass
             
     new_opportunities = [j for j in combined_jobs if j["id"] not in previous_ids]
+    fresh_opportunities = [j for j in new_opportunities if j.get("is_24h")]
     
     # Save output
     output_payload = {
         "metadata": {
-            "last_updated": datetime.now().strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "last_updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "total_count": len(combined_jobs),
             "target_candidate": "Noah Useghan",
             "candidate_highlights": [
@@ -1158,11 +1332,13 @@ def main():
     bot_token = os.environ.get("TELEGRAM_BOT_TOKEN")
     chat_id = os.environ.get("TELEGRAM_CHAT_ID")
     
-    if new_opportunities:
-        print(f"Identified {len(new_opportunities)} new opportunities!")
-        send_telegram_alert(new_opportunities, bot_token, chat_id)
+    if fresh_opportunities:
+        print(f"Identified {len(fresh_opportunities)} new <24h opportunities for Telegram alerts (out of {len(new_opportunities)} newly indexed)!")
+        send_telegram_alert(fresh_opportunities, bot_token, chat_id)
+    elif new_opportunities:
+        print(f"Found {len(new_opportunities)} newly indexed roles, but 0 posted within 24h; Telegram alerts skipped.")
     else:
-        print("No brand-new opportunities since last crawl.")
+        print("No brand-new <24h opportunities since last crawl.")
         
     print("=" * 60)
     print("Crawler execution finished successfully.")

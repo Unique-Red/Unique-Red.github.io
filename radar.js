@@ -201,7 +201,35 @@
     }
   }
 
-  // Filter jobs based on active filters
+  // Evaluate true <24h freshness using posted_at ISO timestamp or strict backend flag (never prose/summary)
+  function isJobWithin24Hours(job) {
+    if (job.posted_at) {
+      const parsedMs = Date.parse(job.posted_at);
+      if (!Number.isNaN(parsedMs)) {
+        return (Date.now() - parsedMs) <= 24 * 3600 * 1000;
+      }
+    }
+    if (typeof job.is_24h === 'boolean') {
+      return job.is_24h;
+    }
+    const deadline = (job.deadline || '').toLowerCase();
+    return /\b(hour|hours|minute|minutes|just now|moments|today)\b/.test(deadline);
+  }
+
+  function getJobAgeHours(job) {
+    if (job.posted_at) {
+      const parsedMs = Date.parse(job.posted_at);
+      if (!Number.isNaN(parsedMs)) {
+        return Math.max(0, (Date.now() - parsedMs) / 3600000);
+      }
+    }
+    if (typeof job.age_hours === 'number') {
+      return job.age_hours;
+    }
+    return 999999;
+  }
+
+  // Filter jobs based on active filters and sort newest-first
   function getFilteredJobs() {
     return jobsData.filter(job => {
       // Category match
@@ -232,14 +260,17 @@
       const savedStatus = getJobStatus(job.id);
       const matchesStatus = (currentStatusFilter === 'all') || (savedStatus === currentStatusFilter);
 
-      // 24 Hours filter match
-      const deadline = (job.deadline || '').toLowerCase();
-      const summary = (job.summary || '').toLowerCase();
-      const tagsStr = (job.tags || []).join(' ').toLowerCase();
-      const is24h = deadline.includes('24h') || deadline.includes('recent') || deadline.includes('hour') || deadline.includes('today') || deadline.includes('1 day') || summary.includes('24h') || tagsStr.includes('24h') || tagsStr.includes('recent') || tagsStr.includes('new');
-      const matches24h = !only24h || is24h;
+      // True 24 Hours filter match
+      const matches24h = !only24h || isJobWithin24Hours(job);
 
       return matchesCategory && matchesSearch && matchesStatus && matches24h;
+    }).sort((a, b) => {
+      const a24 = isJobWithin24Hours(a);
+      const b24 = isJobWithin24Hours(b);
+      if (a24 !== b24) return a24 ? -1 : 1;
+      const ageDiff = getJobAgeHours(a) - getJobAgeHours(b);
+      if (Math.abs(ageDiff) > 0.1) return ageDiff;
+      return (b.match_score || 0) - (a.match_score || 0);
     });
   }
 
@@ -275,7 +306,7 @@
       const matchScore = job.match_score || 95;
       const matchClass = matchScore >= 95 ? 'match-high' : 'match-med';
 
-      const is24h = (job.deadline || '').toLowerCase().includes('24h') || (job.deadline || '').toLowerCase().includes('recent') || (job.deadline || '').toLowerCase().includes('hour') || (job.tags || []).some(t => t.toLowerCase().includes('24h'));
+      const is24h = isJobWithin24Hours(job);
       const badge24hHtml = is24h ? `<span class="badge-24h"><i class="fas fa-bolt"></i> Past 24h</span>` : '';
 
       const tagsHtml = (job.tags || []).slice(0, 4).map(tag =>
@@ -311,6 +342,7 @@
               <i class="fas fa-money-bill-wave"></i>
               <span>${escapeHtml(job.salary || 'Competitive')}</span>
             </div>
+            ${job.deadline ? `<div class="meta-item"><i class="fas fa-clock"></i><span>${escapeHtml(job.deadline)}</span></div>` : ''}
           </div>
 
           <p class="radar-card-summary">${escapeHtml(job.summary)}</p>
