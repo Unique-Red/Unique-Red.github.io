@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-17T20:21:18Z",
-    "total_count": 43,
+    "last_updated": "2026-12-18T04:17:57Z",
+    "total_count": 33,
     "target_candidate": "Oduniyi A. Tinuijioluwa",
     "candidate_highlights": [
       "Secured NGN 10M Service Contract in 18 Days (Lightbridge Global)",
@@ -18,15 +18,15 @@
   },
   "jobs": [
     {
-      "id": "bde-li-ebbee8be21",
-      "title": "Sales Executive",
+      "id": "bde-li-f9955555af",
+      "title": "Business Development Executive (Remote)",
       "category": "Global Remote B2B",
-      "organization": "Coplur",
-      "location": "🌍 Jaipur, Rajasthan, India (Remote / Global)",
+      "organization": "Lucid",
+      "location": "🌍 Sydney, New South Wales, Australia (Remote / Global)",
       "salary": "Competitive Base + Uncapped OTE & Commission",
       "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Coplur. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://in.linkedin.com/jobs/view/sales-executive-at-coplur-4502430929",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Lucid. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://au.linkedin.com/jobs/view/business-development-executive-remote-at-lucid-4502485699",
       "match_score": 99,
       "tags": [
         "B2B Sales",
@@ -46,6 +46,25 @@
       "deadline": "Active / Apply Now",
       "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Shopify. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
       "apply_url": "https://ie.linkedin.com/jobs/view/senior-account-executive-smb-italian-speaking-united-kingdom-ireland-at-shopify-4502470230",
+      "match_score": 99,
+      "tags": [
+        "B2B Sales",
+        "Business Development",
+        "Outbound",
+        "Client Acquisition"
+      ],
+      "source": "LinkedIn B2B Feeds"
+    },
+    {
+      "id": "bde-li-2f78d492a5",
+      "title": "Talent Account Executive",
+      "category": "Global Remote B2B",
+      "organization": "LinkedIn",
+      "location": "🌍 Bengaluru, Karnataka, India (Remote / Global)",
+      "salary": "Competitive Base + Uncapped OTE & Commission",
+      "deadline": "Active / Apply Now",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for LinkedIn. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://in.linkedin.com/jobs/view/talent-account-executive-at-linkedin-4502062164",
       "match_score": 99,
       "tags": [
         "B2B Sales",
@@ -190,197 +209,6 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
-      "id": "bde-li-ef692fe7f1",
-      "title": "Commercial Sales Executive",
-      "category": "Global Remote B2B",
-      "organization": "Pioneer Square Brands",
-      "location": "🌍 Atlanta, GA (Remote / Global)",
-      "salary": "Competitive Base + Uncapped OTE & Commission",
-      "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Pioneer Square Brands. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://www.linkedin.com/jobs/view/commercial-sales-executive-at-pioneer-square-brands-4486899979",
-      "match_score": 99,
-      "tags": [
-        "B2B Sales",
-        "Business Development",
-        "Outbound",
-        "Client Acquisition"
-      ],
-      "source": "LinkedIn B2B Feeds"
-    },
-    {
-      "id": "bde-li-73fdf6629a",
-      "title": "Account Executive (UK)",
-      "category": "UK & EMEA Remote",
-      "organization": "Supy",
-      "location": "🇬🇧 London, England, United Kingdom (Remote/Hybrid)",
-      "salary": "Competitive Base + Uncapped OTE & Commission",
-      "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Supy. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/account-executive-uk-at-supy-4502366322",
-      "match_score": 99,
-      "tags": [
-        "B2B Sales",
-        "Business Development",
-        "Outbound",
-        "Client Acquisition"
-      ],
-      "source": "LinkedIn B2B Feeds"
-    },
-    {
-      "id": "bde-li-ecc6a9c8a7",
-      "title": "Business Development Executive, GBS, LE, Gartner for Supply Chain Leaders",
-      "category": "UK & EMEA Remote",
-      "organization": "Gartner",
-      "location": "🇬🇧 London, England, United Kingdom (Remote/Hybrid)",
-      "salary": "Competitive Base + Uncapped OTE & Commission",
-      "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Gartner. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/business-development-executive-gbs-le-gartner-for-supply-chain-leaders-at-gartner-4459900028",
-      "match_score": 99,
-      "tags": [
-        "B2B Sales",
-        "Business Development",
-        "Outbound",
-        "Client Acquisition"
-      ],
-      "source": "LinkedIn B2B Feeds"
-    },
-    {
-      "id": "bde-li-eb52bc424a",
-      "title": "Account Executive - Mid Market",
-      "category": "UK & EMEA Remote",
-      "organization": "HiBob",
-      "location": "🇬🇧 London, England, United Kingdom (Remote/Hybrid)",
-      "salary": "Competitive Base + Uncapped OTE & Commission",
-      "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for HiBob. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/account-executive-mid-market-at-hibob-4503454516",
-      "match_score": 99,
-      "tags": [
-        "B2B Sales",
-        "Business Development",
-        "Outbound",
-        "Client Acquisition"
-      ],
-      "source": "LinkedIn B2B Feeds"
-    },
-    {
-      "id": "bde-li-bb91cfa002",
-      "title": "Business Development Executive, Mid Size Enterprise, Global Business Sales",
-      "category": "UK & EMEA Remote",
-      "organization": "Gartner",
-      "location": "🇬🇧 London, England, United Kingdom (Remote/Hybrid)",
-      "salary": "Competitive Base + Uncapped OTE & Commission",
-      "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Gartner. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/business-development-executive-mid-size-enterprise-global-business-sales-at-gartner-4494999012",
-      "match_score": 99,
-      "tags": [
-        "B2B Sales",
-        "Business Development",
-        "Outbound",
-        "Client Acquisition",
-        "Enterprise Sales"
-      ],
-      "source": "LinkedIn B2B Feeds"
-    },
-    {
-      "id": "bde-li-1196085de9",
-      "title": "Business Development Executive (Freight Forwarding)",
-      "category": "UK & EMEA Remote",
-      "organization": "DSL Group | Dolphin Shipping & Logistics",
-      "location": "🇬🇧 Wembley, England, United Kingdom (Remote/Hybrid)",
-      "salary": "Competitive Base + Uncapped OTE & Commission",
-      "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for DSL Group | Dolphin Shipping & Logistics. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/business-development-executive-freight-forwarding-at-dsl-group-dolphin-shipping-logistics-4502357701",
-      "match_score": 99,
-      "tags": [
-        "B2B Sales",
-        "Business Development",
-        "Outbound",
-        "Client Acquisition"
-      ],
-      "source": "LinkedIn B2B Feeds"
-    },
-    {
-      "id": "bde-li-0d0601dfb3",
-      "title": "Business Development Executive",
-      "category": "UK & EMEA Remote",
-      "organization": "Gallagher",
-      "location": "🇬🇧 Birmingham, England, United Kingdom (Remote/Hybrid)",
-      "salary": "Competitive Base + Uncapped OTE & Commission",
-      "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Gallagher. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/business-development-executive-at-gallagher-4479219774",
-      "match_score": 99,
-      "tags": [
-        "B2B Sales",
-        "Business Development",
-        "Outbound",
-        "Client Acquisition"
-      ],
-      "source": "LinkedIn B2B Feeds"
-    },
-    {
-      "id": "bde-li-5a2ac2938b",
-      "title": "Account Executive",
-      "category": "UK & EMEA Remote",
-      "organization": "Flywire",
-      "location": "🇬🇧 London Area, United Kingdom (Remote/Hybrid)",
-      "salary": "Competitive Base + Uncapped OTE & Commission",
-      "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Flywire. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/account-executive-at-flywire-4502443985",
-      "match_score": 99,
-      "tags": [
-        "B2B Sales",
-        "Business Development",
-        "Outbound",
-        "Client Acquisition"
-      ],
-      "source": "LinkedIn B2B Feeds"
-    },
-    {
-      "id": "bde-li-b056fd1311",
-      "title": "Business Development Executive",
-      "category": "UK & EMEA Remote",
-      "organization": "Montgomery Scott Services",
-      "location": "🇬🇧 Andover, England, United Kingdom (Remote/Hybrid)",
-      "salary": "Competitive Base + Uncapped OTE & Commission",
-      "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Montgomery Scott Services. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/business-development-executive-at-montgomery-scott-services-4503463985",
-      "match_score": 99,
-      "tags": [
-        "B2B Sales",
-        "Business Development",
-        "Outbound",
-        "Client Acquisition"
-      ],
-      "source": "LinkedIn B2B Feeds"
-    },
-    {
-      "id": "bde-li-9d1718ebc5",
-      "title": "Account Executive",
-      "category": "UK & EMEA Remote",
-      "organization": "Unicorn",
-      "location": "🇬🇧 London Area, United Kingdom (Remote/Hybrid)",
-      "salary": "Competitive Base + Uncapped OTE & Commission",
-      "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Unicorn. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/account-executive-at-unicorn-4503701812",
-      "match_score": 99,
-      "tags": [
-        "B2B Sales",
-        "Business Development",
-        "Outbound",
-        "Client Acquisition"
-      ],
-      "source": "LinkedIn B2B Feeds"
-    },
-    {
       "id": "bde-li-11282e2e1c",
       "title": "Business Development Officer",
       "category": "Nigeria Enterprise",
@@ -419,25 +247,6 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
-      "id": "bde-li-d7725e3f83",
-      "title": "Partner Aquisition & Activation Officer",
-      "category": "Nigeria Enterprise",
-      "organization": "ApplyBoard",
-      "location": "🇳🇬 Nigeria",
-      "salary": "Competitive Base + Uncapped OTE & Commission",
-      "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for ApplyBoard. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://ng.linkedin.com/jobs/view/partner-aquisition-activation-officer-at-applyboard-4503405176",
-      "match_score": 99,
-      "tags": [
-        "B2B Sales",
-        "Business Development",
-        "Outbound",
-        "Client Acquisition"
-      ],
-      "source": "LinkedIn B2B Feeds"
-    },
-    {
       "id": "bde-li-b0d814d639",
       "title": "Growth & Operations Lead",
       "category": "Nigeria Enterprise",
@@ -447,25 +256,6 @@
       "deadline": "Active / Apply Now",
       "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Semantix. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
       "apply_url": "https://ng.linkedin.com/jobs/view/growth-operations-lead-at-semantix-4503451681",
-      "match_score": 99,
-      "tags": [
-        "B2B Sales",
-        "Business Development",
-        "Outbound",
-        "Client Acquisition"
-      ],
-      "source": "LinkedIn B2B Feeds"
-    },
-    {
-      "id": "bde-li-138a7e0c9d",
-      "title": "BUSINESS DEVELOPMENT OFFICER / MARKETER",
-      "category": "Nigeria Enterprise",
-      "organization": "CB CAPITAL LIMITED",
-      "location": "🇳🇬 Lagos State, Nigeria",
-      "salary": "Competitive Base + Uncapped OTE & Commission",
-      "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for CB CAPITAL LIMITED. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://ng.linkedin.com/jobs/view/business-development-officer-marketer-at-cb-capital-limited-4501665590",
       "match_score": 99,
       "tags": [
         "B2B Sales",
@@ -504,6 +294,25 @@
       "deadline": "Active / Apply Now",
       "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Bridge Credit Limited. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
       "apply_url": "https://ng.linkedin.com/jobs/view/business-development-officer-auto-backed-loans-at-bridge-credit-limited-4503478282",
+      "match_score": 99,
+      "tags": [
+        "B2B Sales",
+        "Business Development",
+        "Outbound",
+        "Client Acquisition"
+      ],
+      "source": "LinkedIn B2B Feeds"
+    },
+    {
+      "id": "bde-li-40df922fe5",
+      "title": "Insurance Sales Representative",
+      "category": "Nigeria Enterprise",
+      "organization": "Leadway",
+      "location": "🇳🇬 Lagos, Lagos State, Nigeria",
+      "salary": "Competitive Base + Uncapped OTE & Commission",
+      "deadline": "Active / Apply Now",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Leadway. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://ng.linkedin.com/jobs/view/insurance-sales-representative-at-leadway-4503764813",
       "match_score": 99,
       "tags": [
         "B2B Sales",
@@ -571,15 +380,34 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
-      "id": "bde-wf-5358626",
-      "title": "Life Sciences Business Development Senior Scientist",
+      "id": "bde-li-d0ec8adbbc",
+      "title": "Credit & Finance Executive",
+      "category": "Nigeria Enterprise",
+      "organization": "Choice Talents LTD",
+      "location": "🇳🇬 Abuja, Federal Capital Territory, Nigeria",
+      "salary": "Competitive Base + Uncapped OTE & Commission",
+      "deadline": "Active / Apply Now",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Choice Talents LTD. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://ng.linkedin.com/jobs/view/credit-finance-executive-at-choice-talents-ltd-4503760787",
+      "match_score": 99,
+      "tags": [
+        "B2B Sales",
+        "Business Development",
+        "Outbound",
+        "Client Acquisition"
+      ],
+      "source": "LinkedIn B2B Feeds"
+    },
+    {
+      "id": "bde-wf-5321770",
+      "title": "Remote Sales Representative Clone",
       "category": "Startup & Tech Partnerships",
       "organization": "Venture-Backed Tech Startup",
       "location": "🚀 Global Remote / Flexible",
       "salary": "$55,000 - $85,000 USD Base + Equity & Commission",
       "deadline": "Active",
       "summary": "High-growth venture-backed startup seeking an entrepreneurial Business Development Executive / Growth Lead to scale customer acquisition, manage outbound lead pipelines, and close high-value B2B accounts.",
-      "apply_url": "https://wellfound.com/jobs/5358626-life-sciences-business-development-senior-scientist",
+      "apply_url": "https://wellfound.com/jobs/5321770-remote-sales-representative-clone",
       "match_score": 99,
       "tags": [
         "Startup",
@@ -591,15 +419,15 @@
       "source": "Wellfound (AngelList)"
     },
     {
-      "id": "bde-wf-5373764",
-      "title": "Business Development Representative",
+      "id": "bde-wf-5374231",
+      "title": "Enterprise Account Executive Life Sciences Software",
       "category": "Startup & Tech Partnerships",
       "organization": "Venture-Backed Tech Startup",
       "location": "🚀 Global Remote / Flexible",
       "salary": "$55,000 - $85,000 USD Base + Equity & Commission",
       "deadline": "Active",
       "summary": "High-growth venture-backed startup seeking an entrepreneurial Business Development Executive / Growth Lead to scale customer acquisition, manage outbound lead pipelines, and close high-value B2B accounts.",
-      "apply_url": "https://wellfound.com/jobs/5373764-business-development-representative",
+      "apply_url": "https://wellfound.com/jobs/5374231-enterprise-account-executive-life-sciences-software",
       "match_score": 99,
       "tags": [
         "Startup",
@@ -680,26 +508,6 @@
       "deadline": "Active",
       "summary": "High-growth venture-backed startup seeking an entrepreneurial Business Development Executive / Growth Lead to scale customer acquisition, manage outbound lead pipelines, and close high-value B2B accounts.",
       "apply_url": "https://wellfound.com/jobs/5305204-director-of-business-development",
-      "match_score": 99,
-      "tags": [
-        "Startup",
-        "B2B Sales",
-        "SaaS",
-        "HubSpot",
-        "Equity"
-      ],
-      "source": "Wellfound (AngelList)"
-    },
-    {
-      "id": "bde-wf-5316934",
-      "title": "Technical Accounting Manager",
-      "category": "Startup & Tech Partnerships",
-      "organization": "Venture-Backed Tech Startup",
-      "location": "🚀 Global Remote / Flexible",
-      "salary": "$55,000 - $85,000 USD Base + Equity & Commission",
-      "deadline": "Active",
-      "summary": "High-growth venture-backed startup seeking an entrepreneurial Business Development Executive / Growth Lead to scale customer acquisition, manage outbound lead pipelines, and close high-value B2B accounts.",
-      "apply_url": "https://wellfound.com/jobs/5316934-technical-accounting-manager",
       "match_score": 99,
       "tags": [
         "Startup",
