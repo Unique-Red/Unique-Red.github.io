@@ -993,8 +993,52 @@ def load_dotenv():
         except Exception as e:
             print(f"Notice: Could not parse local .env file ({e})")
 
+def format_telegram_job_html(job):
+    """Build an HTML-safe Telegram alert body with direct apply and cover-letter deep links."""
+    cat = job.get("category", "")
+    if "YC" in cat or "Y Combinator" in cat or "Funded" in cat:
+        flag = "🚀 YC &amp; FUNDED STARTUP"
+    elif "KTP" in cat:
+        flag = "🎓 KTP (UK)"
+    elif "Support" in cat or "Admin" in cat or "Customer" in cat:
+        flag = "🎧 ADMIN &amp; SUPPORT"
+    elif "Nigeria" in cat or "NG" in cat:
+        flag = "🇳🇬 NIGERIA"
+    elif "Visa" in cat:
+        flag = "✈️ VISA SPONSORED"
+    elif "UK" in cat:
+        flag = "🇬🇧 UK TECH"
+    else:
+        flag = "🌍 GLOBAL REMOTE"
+
+    job_id = urllib.parse.quote(str(job.get("id", "")))
+    cover_letter_url = f"https://unique-red.github.io/radar.html?job={job_id}"
+    apply_url = html.escape(str(job.get("apply_url", "https://unique-red.github.io/radar.html")), quote=True)
+    title = html.escape(str(job.get("title", "Role")))
+    org = html.escape(str(job.get("organization", "Organization")))
+    loc = html.escape(str(job.get("location", "Remote")))
+    salary = html.escape(str(job.get("salary", "Competitive")))
+    deadline = html.escape(str(job.get("deadline", "Recent")))
+    category = html.escape(str(cat))
+    summary_raw = str(job.get("summary", ""))[:180]
+    summary = html.escape(summary_raw)
+    match_score = html.escape(str(job.get("match_score", 95)))
+
+    return (
+        f"🎯 <b>NEW OPPORTUNITY DETECTED</b> [{flag}]\n"
+        f"📊 <b>Match:</b> {match_score}% · ⏱ <b>{deadline}</b>\n\n"
+        f"📌 <b>Role:</b> {title}\n"
+        f"🏢 <b>Organization:</b> {org}\n"
+        f"📍 <b>Location:</b> {loc}\n"
+        f"💰 <b>Salary:</b> {salary}\n"
+        f"🏷️ <b>Category:</b> {category}\n\n"
+        f"📝 <b>Summary:</b> {summary}...\n\n"
+        f"🚀 <a href=\"{apply_url}\">Direct Apply Here</a>  |  "
+        f"🪄 <a href=\"{html.escape(cover_letter_url, quote=True)}\">Open Tailored Cover Letter</a>"
+    )
+
 def send_telegram_alert(new_jobs, bot_token, chat_id):
-    """Send formatted Telegram alert with geographic flag tags and inline action links."""
+    """Send HTML-formatted Telegram alerts with direct apply and cover-letter deep links."""
     if not bot_token or not chat_id:
         print("Telegram notification skipped (TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID not configured).")
         return
@@ -1006,40 +1050,14 @@ def send_telegram_alert(new_jobs, bot_token, chat_id):
     telegram_url = f"https://api.telegram.org/bot{bot_token}/sendMessage"
     
     for job in new_jobs[:6]:  # Send up to 6 highest-priority alerts
-        cat = job.get("category", "")
-        if "YC" in cat or "Y Combinator" in cat or "Funded" in cat:
-            flag = "🚀 YC & FUNDED STARTUP"
-        elif "KTP" in cat:
-            flag = "🎓 KTP (UK)"
-        elif "Support" in cat or "Admin" in cat or "Customer" in cat:
-            flag = "🎧 ADMIN & SUPPORT"
-        elif "Nigeria" in cat or "NG" in cat:
-            flag = "🇳🇬 NIGERIA"
-        elif "Visa" in cat:
-            flag = "✈️ VISA SPONSORED"
-        elif "UK" in cat:
-            flag = "🇬🇧 UK TECH"
-        else:
-            flag = "🌍 GLOBAL REMOTE"
-
-        msg_text = (
-            f"🎯 *NEW OPPORTUNITY DETECTED* [{flag}]\n"
-            f"📊 Match: {job['match_score']}%\n\n"
-            f"📌 *Role:* {job['title']}\n"
-            f"🏢 *Organization:* {job['organization']}\n"
-            f"📍 *Location:* {job['location']}\n"
-            f"💰 *Salary:* {job['salary']}\n"
-            f"🏷️ *Category:* {job['category']}\n\n"
-            f"📝 *Summary:* {job['summary'][:160]}...\n\n"
-            f"🚀 [Direct Apply Here]({job['apply_url']})"
-        )
+        msg_text = format_telegram_job_html(job)
         
         for cid in chat_ids:
             payload = {
                 "chat_id": cid,
                 "text": msg_text,
-                "parse_mode": "Markdown",
-                "disable_web_page_preview": False
+                "parse_mode": "HTML",
+                "disable_web_page_preview": True
             }
             
             try:
@@ -1049,9 +1067,59 @@ def send_telegram_alert(new_jobs, bot_token, chat_id):
                     headers={"Content-Type": "application/json"}
                 )
                 with urllib.request.urlopen(req, timeout=10) as resp:
-                    print(f"Telegram alert sent successfully to {cid} for: {job['title']} [{flag}]")
+                    print(f"Telegram alert sent successfully to {cid} for: {job['title']}")
+            except urllib.error.HTTPError as e:
+                error_body = e.read().decode('utf-8', errors='ignore')
+                print(f"Telegram HTTP error sending to {cid} ({e.code}): {error_body}")
             except Exception as e:
                 print(f"Error sending Telegram alert to {cid}: {e}")
+
+def print_telegram_chat_ids(bot_token):
+    """Discover recent private and group/supergroup chat IDs via Telegram getUpdates."""
+    print("=" * 60)
+    print("Discovering Telegram Chat & Group IDs...")
+    print("=" * 60)
+
+    if not bot_token:
+        print("[ERROR] Missing TELEGRAM_BOT_TOKEN in .env or environment.")
+        return False
+
+    updates_url = f"https://api.telegram.org/bot{bot_token}/getUpdates"
+    try:
+        req = urllib.request.Request(updates_url, headers={"Accept": "application/json"})
+        with urllib.request.urlopen(req, timeout=12) as resp:
+            data = json.loads(resp.read().decode("utf-8", errors="ignore"))
+    except Exception as e:
+        print(f"[ERROR] Could not query Telegram getUpdates: {e}")
+        return False
+
+    if not data.get("ok"):
+        print(f"[ERROR] Telegram API returned: {data}")
+        return False
+
+    chats = {}
+    for upd in data.get("result", []):
+        for key in ("message", "my_chat_member", "channel_post", "edited_message"):
+            obj = upd.get(key)
+            if isinstance(obj, dict) and isinstance(obj.get("chat"), dict):
+                chat = obj["chat"]
+                cid = chat.get("id")
+                if cid is not None:
+                    chats[cid] = {
+                        "type": chat.get("type", "unknown"),
+                        "title": chat.get("title") or f"{chat.get('first_name', '')} {chat.get('last_name', '')}".strip() or chat.get("username") or "Unnamed Chat"
+                    }
+
+    if not chats:
+        print("No recent chats found in getUpdates.")
+        print("Tip: Send a message inside your Telegram Group (e.g. 'hello' or '/start'), wait 5s, and run this again.")
+    else:
+        print(f"Found {len(chats)} chat(s):")
+        for cid, info in chats.items():
+            print(f"  • Chat ID: {cid}  |  Type: {info['type']}  |  Name: {info['title']}")
+        print("\nCopy the Group Chat ID (usually negative, e.g. -100...) into TELEGRAM_CHAT_ID.")
+    print("=" * 60)
+    return True
 
 def test_telegram_connection(bot_token, chat_id):
     """Send a live test message to verify Telegram credentials."""
@@ -1067,18 +1135,18 @@ def test_telegram_connection(bot_token, chat_id):
     chat_ids = [cid.strip() for cid in str(chat_id).split(",") if cid.strip()]
     telegram_url = f"https://api.telegram.org/bot{bot_token}/sendMessage"
     msg_text = (
-        "🚀 *Noah's Career Radar — Multi-Region Telegram Alert Test*\n\n"
-        "✅ *Connection:* Online & Verified\n"
-        "👤 *Profile:* Noah Useghan (Backend & Systems Engineer)\n"
-        "📡 *Active Monitors:*\n"
-        "  • 🚀 YC & Funded Startups (Past 24h)\n"
-        "  • 🎧 Admin & Customer Support Roles\n"
+        "🚀 <b>Noah's Career Radar — Shared Telegram Alert Test</b>\n\n"
+        "✅ <b>Connection:</b> Online &amp; Verified\n"
+        "👤 <b>Profile:</b> Noah Useghan (Backend &amp; Systems Engineer)\n"
+        "📡 <b>Active Monitors:</b>\n"
+        "  • 🚀 YC &amp; Funded Startups (Past 24h)\n"
+        "  • 🎧 Admin &amp; Customer Support Roles\n"
         "  • 🎓 KTP Associates (UK Universities)\n"
-        "  • 🇬🇧 UK Tech & Remote\n"
+        "  • 🇬🇧 UK Tech &amp; Remote\n"
         "  • 🇳🇬 Nigeria (NG) Tech Roles\n"
-        "  • ✈️ Visa Sponsored (UK & Global)\n"
-        "  • 🌍 Remote Worldwide (Wellfound & Remotive)\n\n"
-        "🔗 [Open Private Radar Hub](https://unique-red.github.io/radar.html)"
+        "  • ✈️ Visa Sponsored (UK &amp; Global)\n"
+        "  • 🌍 Remote Worldwide (Wellfound &amp; Remotive)\n\n"
+        "🔗 <a href=\"https://unique-red.github.io/radar.html\">Open Private Radar Hub</a>"
     )
     
     success = True
@@ -1086,7 +1154,7 @@ def test_telegram_connection(bot_token, chat_id):
         payload = {
             "chat_id": cid,
             "text": msg_text,
-            "parse_mode": "Markdown",
+            "parse_mode": "HTML",
             "disable_web_page_preview": True
         }
         
@@ -1111,6 +1179,12 @@ def test_telegram_connection(bot_token, chat_id):
 
 def main():
     load_dotenv()
+
+    # Handle --get-chat-id discovery flag
+    if "--get-chat-id" in sys.argv:
+        bot_token = os.environ.get("TELEGRAM_BOT_TOKEN")
+        print_telegram_chat_ids(bot_token)
+        return
     
     # Handle --test-alert flag
     if "--test-alert" in sys.argv:

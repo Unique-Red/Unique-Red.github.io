@@ -405,17 +405,26 @@
       </div>
 
       <div class="modal-body">
-        <div class="pitch-context-banner">
+        <div class="pitch-context-banner" id="pitch-context-banner">
           <i class="fas fa-brain"></i>
-          <div>
-            <strong>Tailored Alignment:</strong> Automatically contextualizes Noah's 4+ years backend systems experience, Jan 2026 AI research publication, and Flaskcon Africa community leadership.
+          <div id="pitch-context-text">
+            <strong>Precision Alignment:</strong> Dynamically matched against Noah's verified systems metrics, AI research, and domain skills.
           </div>
+        </div>
+
+        <div class="pitch-mode-toggle" role="group" aria-label="Cover Letter Format">
+          <button type="button" class="pitch-mode-btn active" data-pitch-mode="standard">
+            <i class="fas fa-file-alt"></i> Standard Cover Letter
+          </button>
+          <button type="button" class="pitch-mode-btn" data-pitch-mode="short">
+            <i class="fas fa-bolt"></i> Short Founder / YC Message
+          </button>
         </div>
 
         <label for="pitch-textarea" style="font-size: 12px; font-family: var(--font-mono); color: var(--text-muted); text-transform: uppercase;">
           Tailored Cover Statement (Editable):
         </label>
-        <textarea id="pitch-textarea" class="pitch-textarea" rows="12" spellcheck="false"></textarea>
+        <textarea id="pitch-textarea" class="pitch-textarea" rows="13" spellcheck="false"></textarea>
       </div>
 
       <div class="modal-footer">

@@ -14,13 +14,68 @@
     title: "Backend & Distributed Systems Engineer",
     email: "noahuseghan@gmail.com",
     portfolio: "https://unique-red.github.io",
+    cv: "https://unique-red.github.io/Updated%20Noah%20Useghan%20CV.pdf",
     linkedin: "https://www.linkedin.com/in/noah-useghan-147814234/",
     github: "https://github.com/Unique-Red",
     publication: "The Role Of Artificial Intelligence In Managing Handwriting And Spelling Difficulties Among University Students With Perceived Specific Learning Disabilities (Jan 2026)",
     experienceYears: "4+",
-    coreStack: "Python (FastAPI, Flask, Django), Rust, Golang, PostgreSQL, Redis, Docker, AWS, Distributed Architecture",
-    leadership: "Speaker & Panel Host at Flaskcon Africa, Member of Google Developer Group (GDG) Lagos"
+    coreStack: "Python (FastAPI, Flask, Django), Golang, Rust, PostgreSQL, Redis, Docker, AWS, Distributed Architecture",
+    leadership: "Panel Host at Flaskcon Africa, Member of Google Developer Group (GDG) Lagos"
   };
+
+  // Verified achievements grounded strictly in portfolio career history
+  const CANDIDATE_PROOF = [
+    {
+      id: "alerte",
+      domains: ["geo_realtime", "backend", "yc_startup", "ai_ml", "ktp"],
+      bullet: "Alerte Universal (Lead Backend, Oct 2024–Aug 2026): Architected the emergency-response backend from scratch through full App Distribution approval, including a real-time bounding-box geospatial trigger engine, 24h location logging, and a subscription-gated AI safety assistant."
+    },
+    {
+      id: "agold",
+      domains: ["backend", "healthtech", "ktp", "yc_startup", "fintech"],
+      bullet: "Agoldresourcing (Lead Backend, UK Remote): Engineered the ECS Time Spine canonical cloud time reconciliation engine with real-time telemetry ingestion pipelines and interactive API documentation."
+    },
+    {
+      id: "vitalink",
+      domains: ["healthtech", "backend", "ktp", "geo_realtime", "yc_startup"],
+      bullet: "VitalinkPlus (Fractional Backend, UK Remote): Directed a distributed team of 3 engineers building a 24/7 UK caregiver-senior health backend with high-frequency biometric time-series indexing, OAuth/MFA security, and dual-channel critical alerts."
+    },
+    {
+      id: "cashom",
+      domains: ["fintech", "backend", "yc_startup"],
+      bullet: "Cashom (Backend Engineer): Built digital wallets, P2P transfers, and a proprietary escrow social payment engine for unregistered users with live payment gateways, rate limiting, and async task processing."
+    },
+    {
+      id: "hex",
+      domains: ["backend", "fintech", "yc_startup"],
+      bullet: "Help Experience (HEx): Optimized relational DB extraction APIs cutting response times by 30%, automated bulk dataset pipelines lifting data reliability by 25%, and refactored MVP architecture increasing engagement by 20%."
+    },
+    {
+      id: "redroute",
+      domains: ["backend", "yc_startup", "geo_realtime"],
+      bullet: "RedRoute Shortener: Built a FastAPI + Redis read-through caching service achieving sub-10ms redirects alongside relational geo-analytics."
+    },
+    {
+      id: "ai_pub",
+      domains: ["ktp", "ai_ml", "healthtech", "yc_startup"],
+      bullet: "Published AI Research (Jan 2026): Co-authored peer-reviewed paper with university faculty on AI-assisted learning interventions (indexed on Zenodo/CERN, ResearchGate, and Academia.edu), demonstrating UKRI-ready research rigor."
+    },
+    {
+      id: "efsa_admin",
+      domains: ["support_admin"],
+      bullet: "Executive Administration (EFSA General Secretary, 2024–2025): Directed official correspondence, scheduling, minute-taking, and operational records for 1,000+ members with strict accuracy and turnaround discipline."
+    },
+    {
+      id: "tech_support",
+      domains: ["support_admin"],
+      bullet: "Technical Troubleshooting & Client Clarity: With 4+ years debugging production APIs and distributed systems, I diagnose user, portal, and billing/account edge cases rapidly and translate technical steps into clear, empathetic guidance."
+    },
+    {
+      id: "community",
+      domains: ["support_admin", "ktp", "ai_ml"],
+      bullet: "Communication & Leadership: Panel session host/moderator for 4 tech leaders at Flaskcon Africa and active GDG Lagos contributor, experienced in clear stakeholder communication across engineering and non-technical audiences."
+    }
+  ];
 
   // State
   let jobsData = [];
@@ -28,6 +83,8 @@
   let currentStatusFilter = 'all';
   let searchQuery = '';
   let only24h = false;
+  let activeModalJob = null;
+  let currentPitchMode = 'standard';
 
   // DOM Elements
   const jobsGrid = document.getElementById('radar-jobs-grid');
@@ -43,6 +100,8 @@
   const modalJobTitle = document.getElementById('modal-job-title');
   const modalJobOrg = document.getElementById('modal-job-org');
   const modalJobType = document.getElementById('modal-job-type');
+  const pitchContextText = document.getElementById('pitch-context-text');
+  const pitchModeBtns = document.querySelectorAll('.pitch-mode-btn');
   const pitchTextarea = document.getElementById('pitch-textarea');
   const copyPitchBtn = document.getElementById('btn-copy-pitch');
   const modalApplyBtn = document.getElementById('modal-apply-link');
@@ -114,6 +173,24 @@
     await loadJobsData();
     renderJobs();
     updateCategoryCounts();
+    handleDeepLinkJob();
+  }
+
+  // Auto-open Pitch Modal when navigated from Telegram alert (?job=<id>)
+  function handleDeepLinkJob() {
+    try {
+      const targetId = new URLSearchParams(window.location.search).get('job');
+      if (!targetId) return;
+      const job = jobsData.find(j => j.id === targetId);
+      if (!job) return;
+      const cardEl = document.querySelector(`.radar-job-card[data-job-id="${CSS.escape(targetId)}"]`);
+      if (cardEl && typeof cardEl.scrollIntoView === 'function') {
+        cardEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+      openPitchModal(job);
+    } catch (e) {
+      console.warn('Deep-link handling skipped:', e);
+    }
   }
 
   // Load jobs from data/jobs.json
@@ -198,6 +275,24 @@
     // Copy pitch button
     if (copyPitchBtn) {
       copyPitchBtn.addEventListener('click', copyPitchToClipboard);
+    }
+
+    // Cover letter mode toggle (Standard vs Short Founder/YC)
+    pitchModeBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        setPitchMode(btn.dataset.pitchMode || 'standard');
+      });
+    });
+  }
+
+  function setPitchMode(mode) {
+    currentPitchMode = mode === 'short' ? 'short' : 'standard';
+    pitchModeBtns.forEach(b => {
+      b.classList.toggle('active', (b.dataset.pitchMode || 'standard') === currentPitchMode);
+    });
+    if (activeModalJob && pitchTextarea) {
+      pitchTextarea.value = generateTailoredStatement(activeModalJob, currentPitchMode);
+      resetCopyButton();
     }
   }
 
@@ -489,20 +584,33 @@
   // Open Tailored Pitch Modal
   function openPitchModal(job) {
     if (!modal) return;
+    activeModalJob = job;
+
+    const signals = extractJobSignals(job);
+    const defaultMode = (signals.isYc && !signals.isSupport) ? 'short' : currentPitchMode;
 
     if (modalJobTitle) modalJobTitle.textContent = job.title;
     if (modalJobOrg) modalJobOrg.textContent = `${job.organization} · ${job.location}`;
     if (modalJobType) modalJobType.textContent = job.category;
     if (modalApplyBtn) modalApplyBtn.href = job.apply_url;
 
-    // Generate Tailored Personal Statement
-    const pitch = generateTailoredStatement(job);
-    if (pitchTextarea) pitchTextarea.value = pitch;
+    if (pitchContextText) {
+      const stackSummary = signals.matchedTech.length > 0
+        ? `Matched skills: ${signals.matchedTech.slice(0, 5).join(', ')}`
+        : 'Aligned with verified backend, research & operations portfolio';
+      pitchContextText.innerHTML = `<strong>${escapeHtml(signals.domainLabel)}:</strong> ${escapeHtml(stackSummary)}.`;
+    }
 
-    // Reset copy button state
+    // Sync toggle UI and populate precision cover letter
+    currentPitchMode = defaultMode;
+    pitchModeBtns.forEach(b => {
+      b.classList.toggle('active', (b.dataset.pitchMode || 'standard') === currentPitchMode);
+    });
+    if (pitchTextarea) {
+      pitchTextarea.value = generateTailoredStatement(job, currentPitchMode);
+    }
+
     resetCopyButton();
-
-    // Show modal
     modal.classList.remove('hidden');
     document.body.style.overflow = 'hidden';
   }
@@ -513,159 +621,196 @@
     document.body.style.overflow = '';
   }
 
-  // Context-Aware Storytelling Cover Letter Generator (Why Company, Why Me, Proof Points, Challenge Offer)
-  function generateTailoredStatement(job) {
-    const isYc = (job.category || '').includes('YC') || (job.category || '').includes('Y Combinator') || (job.tags || []).some(t => t.toLowerCase().includes('yc') || t.toLowerCase().includes('y combinator') || t.toLowerCase().includes('funded'));
-    const isSupport = !isYc && ((job.category || '').includes('Support') || (job.category || '').includes('Admin') || (job.title || '').toLowerCase().includes('support') || (job.title || '').toLowerCase().includes('admin') || (job.title || '').toLowerCase().includes('customer') || (job.title || '').toLowerCase().includes('assistant'));
-    const isKtp = !isYc && !isSupport && ((job.category || '').includes('KTP') || (job.title || '').includes('KTP'));
-    const isNg = !isYc && !isSupport && ((job.category || '').includes('Nigeria') || (job.location || '').includes('Nigeria') || (job.location || '').includes('🇳🇬'));
+  // Extract domain, stack keywords, and region signals from a job object
+  function extractJobSignals(job) {
+    const title = (job.title || '').toLowerCase();
+    const cat = (job.category || '').toLowerCase();
+    const loc = (job.location || '').toLowerCase();
+    const tags = (job.tags || []).map(t => t.toLowerCase());
+    const rawSummary = (job.summary || '');
+    const isCrawlerBoilerplate = /evaluated against noah|high alignment with noah|direct match with noah/i.test(rawSummary);
+    const searchable = `${title} ${cat} ${tags.join(' ')} ${isCrawlerBoilerplate ? '' : rawSummary.toLowerCase()}`;
 
-    if (isYc) {
-      return `Dear Founders and Hiring Team at ${job.organization},
+    const isYc = cat.includes('yc') || cat.includes('y combinator') || cat.includes('funded') || tags.some(t => t.includes('yc') || t.includes('funded'));
+    const isSupport = !isYc && (cat.includes('support') || cat.includes('admin') || cat.includes('customer') || /\b(support|admin|administrative|customer|assistant|coordinator|operations specialist)\b/.test(title));
+    const isKtp = !isYc && !isSupport && (cat.includes('ktp') || title.includes('ktp'));
+    const isFintech = /\b(fintech|payment|payments|wallet|ledger|banking|escrow|billing|stripe|paystack|reconciliation)\b/.test(searchable);
+    const isHealthtech = /\b(health|healthtech|biometric|clinical|medical|patient|care|telemetry)\b/.test(searchable);
+    const isAi = /\b(ai|artificial intelligence|machine learning|ml|llm|nlp|computer vision|inference|rag|agents)\b/.test(searchable);
+    const isGeo = /\b(geospatial|gis|location|real-time|realtime|streaming|notification|alert)\b/.test(searchable);
 
-I'd love to join ${job.organization} as a ${job.title}.
+    let domain = 'backend';
+    let domainLabel = 'Distributed Backend Engineering';
+    if (isSupport) {
+      domain = 'support_admin';
+      domainLabel = 'Executive Admin & Client Support';
+    } else if (isKtp) {
+      domain = 'ktp';
+      domainLabel = 'UK Innovate KTP Research Bridge';
+    } else if (isFintech) {
+      domain = 'fintech';
+      domainLabel = isYc ? 'YC Fintech & Payments Systems' : 'Fintech & Ledger Engineering';
+    } else if (isHealthtech) {
+      domain = 'healthtech';
+      domainLabel = 'HealthTech & Telemetry Systems';
+    } else if (isAi) {
+      domain = 'ai_ml';
+      domainLabel = isYc ? 'YC Applied AI Engineering' : 'Applied AI & Data Systems';
+    } else if (isGeo) {
+      domain = 'geo_realtime';
+      domainLabel = 'Real-Time & Geospatial Pipelines';
+    } else if (isYc) {
+      domain = 'yc_startup';
+      domainLabel = 'YC Early-Stage Startup Engineering';
+    }
 
-Why ${job.organization}? I am energized by early-stage, fast-moving venture-backed teams that move with high agency and relentless customer focus. Looking at what ${job.organization} is building, you are solving a meaningful problem with huge market leverage. Fresh off your fundraising milestone, scaling your core product and infrastructure requires engineers who take extreme ownership, communicate proactively, and ship resilient code without endless meetings. I want to build that alongside you.
+    const skillCatalog = [
+      ['python', 'Python'], ['fastapi', 'FastAPI'], ['flask', 'Flask'], ['django', 'Django'],
+      ['golang', 'Golang'], ['go ', 'Golang'], ['rust', 'Rust'], ['postgresql', 'PostgreSQL'],
+      ['postgres', 'PostgreSQL'], ['mysql', 'MySQL'], ['redis', 'Redis'], ['docker', 'Docker'],
+      ['kubernetes', 'Kubernetes'], ['k8s', 'Kubernetes'], ['aws', 'AWS'], ['gcp', 'GCP'],
+      ['rest', 'REST APIs'], ['api', 'APIs'], ['distributed', 'Distributed Systems'],
+      ['microservices', 'Microservices'], ['ai', 'Applied AI/ML'], ['zendesk', 'Zendesk'],
+      ['intercom', 'Intercom'], ['crm', 'CRM'], ['google workspace', 'Google Workspace'], ['excel', 'Excel']
+    ];
+    const matchedTech = [];
+    for (const [needle, label] of skillCatalog) {
+      if (searchable.includes(needle) && !matchedTech.includes(label)) {
+        matchedTech.push(label);
+      }
+    }
 
-Why me? I am a Backend Systems & Software Engineer with 4+ years of production experience and published AI research credentials. I thrive in high-velocity startup environments where wearing multiple hats and moving from 0 to 1 is standard:
-• Production Microservices & High-Availability: Architected distributed microservices and low-latency geospatial notification pipelines at Alerte Universal; engineered AWS ECS reconciliation systems cutting API latency by 30% at Agoldresourcing.
-• Core Stack Mastery: Deep hands-on proficiency in Python (FastAPI, Flask, Django), Golang, Rust, PostgreSQL, Redis, Docker, and distributed event-driven systems.
-• AI Research & Production Pragmatism (Jan 2026): Co-authored peer-reviewed research on applied AI assistive tech (indexed on CERN/Zenodo and ResearchGate), bridging frontier research with production delivery.
-• Extreme Ownership & Reliability: From scoping backend architecture to debugging user-facing edge cases and handling customer support operations, I take total responsibility for uptime and execution.
-• Remote Productivity: Equipped with high-speed redundant fiber connections, a dedicated setup, and strong overlap across US, UK, and European time zones.
+    return {
+      domain,
+      domainLabel,
+      matchedTech,
+      isYc,
+      isSupport,
+      isKtp,
+      isAi,
+      isFintech,
+      isHealthtech,
+      isGeo,
+      isUk: cat.includes('uk') || /\b(uk|united kingdom|london|manchester|edinburgh)\b/.test(loc),
+      isNg: cat.includes('nigeria') || loc.includes('nigeria') || loc.includes('lagos'),
+      requiresVisa: cat.includes('visa') || title.includes('visa') || tags.some(t => t.includes('visa'))
+    };
+  }
 
-Am I fit for this? Absolutely. I bring the speed of a startup builder with the discipline of a distributed systems engineer. I don't wait for tickets to be assigned—I identify friction, write tests, ship fixes, and support users.
+  function selectProofBullets(signals, count = 3) {
+    const scored = CANDIDATE_PROOF.map((item, idx) => {
+      let score = 0;
+      if (item.domains[0] === signals.domain) score += 6;
+      else if (item.domains.includes(signals.domain)) score += 3;
+      if (signals.isYc && item.domains.includes('yc_startup')) score += 2;
+      if (signals.isKtp && item.domains.includes('ktp')) score += 2;
+      if (signals.isAi && item.id === 'ai_pub') score += 3;
+      const lowerBullet = item.bullet.toLowerCase();
+      for (const tech of signals.matchedTech) {
+        if (lowerBullet.includes(tech.toLowerCase())) score += 1;
+      }
+      return { item, score, idx };
+    });
 
-Do you think I am fit? In true startup spirit, let's skip the small talk: test my velocity with a real engineering take-home task, API challenge, or rapid prototype build this week.
+    // Exclude support bullets from pure engineering roles and vice versa unless needed
+    const filtered = scored.filter(entry => {
+      if (signals.isSupport) return entry.item.domains.includes('support_admin');
+      return !entry.item.domains.includes('support_admin');
+    });
 
-Excited about what you're creating at ${job.organization}.
+    filtered.sort((a, b) => (b.score - a.score) || (a.idx - b.idx));
+    return filtered.slice(0, count).map(entry => entry.item.bullet);
+  }
+
+  function buildRoleAlignmentParagraph(job, signals) {
+    const org = job.organization || 'your team';
+    const techList = signals.matchedTech.length > 0
+      ? signals.matchedTech.slice(0, 4).join(', ')
+      : (signals.isSupport ? 'CRM/ticketing workflows, documentation, and technical triage' : 'Python (FastAPI/Django/Flask), PostgreSQL, Redis, and distributed APIs');
+
+    if (signals.isSupport) {
+      return `Your opening for ${job.title} at ${org} requires dependable administrative rigor, clear written communication, and rapid issue resolution across ${techList}. Having served as elected General Secretary for a 1,000+ member faculty association alongside 4+ years debugging production software systems, I resolve user and operational issues quickly while keeping records clean.`;
+    }
+    if (signals.isKtp) {
+      return `This ${job.title} partnership with ${org} sits directly at the intersection of academic research and commercial software delivery. As both a published AI research co-author (Jan 2026) and a Backend Systems Engineer with 4+ years in ${techList}, I bring the UKRI documentation discipline and production deployment speed needed to deliver measurable commercial outcomes.`;
+    }
+    if (signals.isYc) {
+      return `At ${org}'s stage, shipping reliable product quickly around ${techList} matters more than process overhead. Over the last 4+ years, I have owned backend platforms from initial architecture to production release, keeping APIs fast and telemetry observable under tight startup timelines.`;
+    }
+    return `Your ${job.title} opening at ${org} aligns directly with my 4+ years of production engineering in ${techList} and ${signals.domainLabel.toLowerCase()}. I specialize in designing fault-tolerant APIs, real-time data pipelines, and clean cloud reconciliation systems built for high uptime.`;
+  }
+
+  function buildAvailabilityLine(signals) {
+    if (signals.isKtp || signals.requiresVisa) {
+      return `Availability & Stack: Full UK overlap and immediate availability for interviews or technical assessments. Core stack: ${CANDIDATE.coreStack}.`;
+    }
+    if (signals.isUk) {
+      return `Availability & Setup: Full UK business-hour overlap with redundant high-speed fiber connectivity. Core stack: ${signals.isSupport ? 'Google Workspace, Microsoft 365/Excel, Zendesk, Intercom, Notion, Slack' : CANDIDATE.coreStack}.`;
+    }
+    if (signals.isNg) {
+      return `Availability & Setup: Based in Lagos (WAT / GMT+1) with immediate availability for remote or hybrid collaboration. Core stack: ${signals.isSupport ? 'CRM, Zendesk, Google Workspace, Excel, Notion, Slack' : CANDIDATE.coreStack}.`;
+    }
+    return `Availability & Setup: Redundant high-speed remote setup with strong overlap across UK, EU, and US time zones. Core stack: ${signals.isSupport ? 'Zendesk, Intercom, HubSpot, Google Workspace, Microsoft 365/Excel, Notion' : CANDIDATE.coreStack}.`;
+  }
+
+  // Precision Cover Letter Generator ('standard' | 'short')
+  function generateTailoredStatement(job, mode = 'standard') {
+    const signals = extractJobSignals(job);
+    const org = job.organization || 'Hiring Team';
+    const bullets = selectProofBullets(signals, mode === 'short' ? 2 : 3);
+
+    const signature = [
+      `${CANDIDATE.name}`,
+      signals.isSupport
+        ? 'Executive Administration & Technical Support Specialist'
+        : 'Backend & Distributed Systems Engineer | AI Research Co-Author',
+      `CV (PDF): ${CANDIDATE.cv}`,
+      `Portfolio: ${CANDIDATE.portfolio} | GitHub: ${CANDIDATE.github}`,
+      `LinkedIn: ${CANDIDATE.linkedin} | Email: ${CANDIDATE.email}`
+    ].join('\n');
+
+    if (mode === 'short') {
+      const greeting = signals.isYc ? `Hi ${org} Founders & Team,` : `Hi ${org} Hiring Team,`;
+      const techMention = signals.matchedTech.length > 0
+        ? signals.matchedTech.slice(0, 4).join(', ')
+        : (signals.isSupport ? 'Zendesk/CRM & executive ops' : 'Python, FastAPI, PostgreSQL & Redis');
+
+      return `${greeting}
+
+Applying for ${job.title}. I bring ${signals.isSupport ? 'executive administrative leadership (1,000+ member association) plus 4+ years of technical systems troubleshooting' : `4+ years of production backend ownership (${techMention}) and co-authored AI research (Jan 2026)`}:
+
+• ${bullets[0]}
+• ${bullets[1]}
+
+${signals.isYc ? 'Happy to jump straight into a brief technical screen or practical build task this week.' : 'Happy to share system walkthroughs or complete a short practical task at your convenience.'}
 
 Best,
-${CANDIDATE.name}
-Software & Systems Engineer | AI Research Co-Author
-Email: ${CANDIDATE.email}
-Portfolio: ${CANDIDATE.portfolio}
-LinkedIn: ${CANDIDATE.linkedin}
-GitHub: ${CANDIDATE.github}`;
+${signature}`;
     }
 
-    if (isSupport) {
-      return `Dear Hiring Manager at ${job.organization},
+    const salutation = signals.isKtp
+      ? `Dear Selection Committee and Supervisors at ${org},`
+      : (signals.isYc ? `Dear Founders and Hiring Team at ${org},` : `Dear Hiring Manager at ${org},`);
 
-I'd love to join ${job.organization} as a ${job.title}.
+    const closing = signals.isSupport
+      ? 'I would welcome the opportunity to discuss how I can remove administrative and customer support friction for your team, and I am happy to complete a sample ticket or operations trial task.'
+      : 'I would welcome the opportunity to discuss how these architectural patterns translate to your roadmap, and I am glad to complete a focused technical assessment or architecture walkthrough.';
 
-Why ${job.organization}? I admire organizations that prioritize seamless user experiences, operational clarity, and proactive customer care. Looking at ${job.organization}'s mission and the requirements for the ${job.title} role, your team values clear communication, prompt issue resolution, and dependable administrative follow-through. I would love to bring my organizational rigor, empathetic communication, and tech-savvy problem-solving to support your customers and team every day.
+    return `Subject: Application for ${job.title} — ${CANDIDATE.name}
 
-Why me? While I hold a strong technical foundation in systems and software, I bring extensive hands-on experience in executive administrative coordination, customer-facing communication, and systematic problem resolution:
-• Executive Administrative Leadership: Served as General Secretary of the Educational Faculty Students' Association (EFSA) — managed official correspondence, executive documentation, scheduling, minute-taking, records management, and event operations for over 1,000 members with zero organizational slip-ups.
-• Empathetic & Clear Communication: Panel session host at FlaskCon Africa and technical mentor with Google Developer Group (GDG) Lagos, skilled at active listening, de-escalating customer frustrations, and translating technical processes into simple, friendly, step-by-step guidance.
-• High Tool Fluency & Rapid Onboarding: Advanced command of modern workspace, ticketing, and CRM tools (Google Workspace, Microsoft 365 / Excel, Notion, Slack, Zendesk, Intercom, HubSpot) with fast typing speed and prompt response times.
-• Rapid Troubleshooting Edge: With a background in systems and software debugging, I identify root causes of customer user issues, portal glitches, and billing/account discrepancies 3x faster than average support reps, providing clear documentation back to both users and internal teams.
-• Reliable Remote Workstation: Equipped with high-speed redundant internet, dedicated quiet professional home office workspace, and flexible shift availability across UK, US, and West African time zones.
+${salutation}
 
-Am I fit for this? I believe I am. I take genuine pride in helping people, staying organized under high ticket volumes, and maintaining high customer satisfaction (CSAT) ratings. I am reliable, proactive, and eager to take administrative and support friction off your team's plate.
+${buildRoleAlignmentParagraph(job, signals)}
 
-Do you think I am fit? If you'd like to evaluate my communication style, attention to detail, or speed, I would love to complete a trial task. I could draft sample ticket responses to difficult customer scenarios or perform an administrative organization challenge for ${job.organization}.
+Relevant Execution & Verified Results:
+• ${bullets.join('\n• ')}
 
-Looking forward to hearing from you.
+${buildAvailabilityLine(signals)}
 
-Sincerely,
-${CANDIDATE.name}
-Administrative & Customer Operations Specialist | Systems Background
-Email: ${CANDIDATE.email}
-Portfolio: ${CANDIDATE.portfolio}
-LinkedIn: ${CANDIDATE.linkedin}
-GitHub: ${CANDIDATE.github}`;
-    }
-
-    if (isKtp) {
-      return `Dear Selection Committee and Supervisors at ${job.organization},
-
-I'd love to serve as the KTP Associate for ${job.organization}.
-
-Why ${job.organization}? The mandate of Knowledge Transfer Partnerships—translating frontier academic research into tangible commercial impact—deeply aligns with my background. Looking at the objectives for the ${job.title} role, your team is tackling high-impact technical challenges bridging university research with commercial delivery. I love the mission driving this partnership and I believe I can contribute my skills to the continued success and execution of this project.
-
-Why me? I am a Software & Backend Systems Engineer with 4+ years of experience and a published researcher who loves learning, architecting, and building resilient platforms from the ground up. Having co-authored peer-reviewed applied AI research while engineering high-availability production platforms, I offer a unique combination of academic rigor and production velocity:
-• Alerte Universal (Safety & Emergency Response Platform): Architected high-availability backend microservices and engineered a real-time geospatial bounding-box notification engine ensuring rapid, mission-critical delivery.
-• Agoldresourcing: Engineered the ECS Time Spine on AWS for canonical cloud reconciliation, cutting API response times by 30% and eliminating ledger sync discrepancies.
-• VitalinkPlus (Smart Health Assistant): Built fractional backend services for biometric telemetry ingestion, data pipelines, and streaming infrastructure maintaining 99.9% uptime.
-• AI Academic Research Publication (Jan 2026): Co-authored peer-reviewed research on "The Role Of Artificial Intelligence In Managing Handwriting And Spelling Difficulties Among University Students With Perceived Specific Learning Disabilities", indexed on ResearchGate and Zenodo/CERN.
-• Leadership & Community: Hosted panel sessions at Flaskcon Africa featuring 4 tech leaders; active contributor and speaker at Google Developer Group (GDG) Lagos.
-• Production Core Stack: Python (FastAPI, Flask, Django), Rust, Golang, PostgreSQL, Redis, Docker, and distributed event-driven systems.
-
-Am I fit for this? I believe I am. I'm passionate about high-impact engineering and cross-disciplinary knowledge exchange. I bring both the academic discipline required for UKRI reporting and the production velocity needed by enterprise partners. I'd love you to take a chance on me. I'm confident about this role.
-
-Do you think I am fit? If you aren't yet convinced, you can assess my skills with a task. I could provide a technical research breakdown, complete a system architecture design challenge, or build a proof-of-concept prototype leveraging your partnership goals.
-
-Looking forward to hearing more about this opportunity.
+${closing}
 
 Sincerely,
-${CANDIDATE.name}
-Backend & Distributed Systems Engineer | AI Research Co-Author
-Email: ${CANDIDATE.email}
-Portfolio: ${CANDIDATE.portfolio}
-LinkedIn: ${CANDIDATE.linkedin}
-GitHub: ${CANDIDATE.github}`;
-    }
-
-    if (isNg) {
-      return `Dear Hiring Manager at ${job.organization},
-
-I'd love to work for ${job.organization}.
-
-Why ${job.organization}? I love working on products that contribute to the growth and digital empowerment of businesses across Nigeria and emerging markets. Looking at the work your engineering team is doing on ${job.title}, your team is solving interesting, high-scale problems in the tech space. I love the purpose that drives ${job.organization} and I believe I can contribute my skills to the continued success and scale of the product.
-
-Why me? I'm currently a Software & Backend Systems Engineer with 4+ years of experience who loves learning, architecting, and building high-throughput web platforms and APIs. I believe you'd want to consider my application with my achievements below:
-• Alerte Universal (Safety & Emergency Response Platform): Architected high-availability backend microservices and engineered a real-time geospatial bounding-box notification engine ensuring rapid, mission-critical delivery.
-• Agoldresourcing: Engineered the ECS Time Spine on AWS for canonical cloud reconciliation, cutting API response times by 30% and eliminating ledger sync discrepancies.
-• VitalinkPlus (Smart Health Assistant): Built fractional backend services for biometric telemetry ingestion, data pipelines, and streaming infrastructure maintaining 99.9% uptime.
-• AI Academic Research Publication (Jan 2026): Co-authored peer-reviewed research on "The Role Of Artificial Intelligence In Managing Handwriting And Spelling Difficulties Among University Students With Perceived Specific Learning Disabilities", indexed on ResearchGate and Zenodo/CERN.
-• Leadership & Community: Hosted panel sessions at Flaskcon Africa featuring 4 tech leaders; active contributor and speaker at Google Developer Group (GDG) Lagos.
-• Production Core Stack: Python (FastAPI, Flask, Django), Rust, Golang, PostgreSQL, Redis, Docker, and distributed event-driven systems.
-
-Am I fit for this? I believe I am. I'm passionate about engineering excellence and community. The major reason I love building is that I want to create systems that simplify operations, handle high concurrency without downtime, and empower thousands of users reliably. I'd love you to take a chance on me. I'm confident about this role.
-
-Do you think I am fit? If you aren't yet convinced, you can assess my skills with a task. I could complete a technical take-home task, build an architectural proof of concept, or solve a system design challenge leveraging your product.
-
-Looking forward to hearing more about this opportunity.
-
-Sincerely,
-${CANDIDATE.name}
-Backend & Distributed Systems Engineer | AI Research Co-Author
-Email: ${CANDIDATE.email}
-Portfolio: ${CANDIDATE.portfolio}
-LinkedIn: ${CANDIDATE.linkedin}
-GitHub: ${CANDIDATE.github}`;
-    }
-
-    // Default: UK Tech & Remote / Visa Sponsored / Remote Worldwide
-    return `Dear Hiring Manager at ${job.organization},
-
-I'd love to work for ${job.organization}.
-
-Why ${job.organization}? I love working on products that contribute to the growth of other businesses and solve complex, high-impact problems. Looking at the work your team is doing on ${job.title}, your team is solving compelling challenges in the modern tech space. I love the purpose and technical standard that drives ${job.organization} and I believe I can contribute my skills to the continued success of the product.
-
-Why me? I'm currently a Software & Backend Systems Engineer with 4+ years of experience who loves learning, architecting, and building resilient web platforms and microservices. I believe you'd want to consider my application with my achievements below:
-• Alerte Universal (Emergency Response & Safety Platform): Architected high-availability backend microservices and engineered a real-time geospatial bounding-box notification engine ensuring rapid, mission-critical delivery.
-• Agoldresourcing: Engineered the ECS Time Spine on AWS for canonical cloud reconciliation, cutting API response times by 30% and eliminating ledger sync discrepancies.
-• VitalinkPlus (Smart Health Assistant): Built fractional backend services for biometric telemetry ingestion, data pipelines, and streaming infrastructure maintaining 99.9% uptime.
-• AI Academic Research Publication (Jan 2026): Co-authored peer-reviewed research on "The Role Of Artificial Intelligence In Managing Handwriting And Spelling Difficulties Among University Students With Perceived Specific Learning Disabilities", indexed on ResearchGate and Zenodo/CERN.
-• Leadership & Community: Hosted panel sessions at Flaskcon Africa featuring 4 tech leaders; active contributor and speaker at Google Developer Group (GDG) Lagos.
-• Production Core Stack: Python (FastAPI, Flask, Django), Rust, Golang, PostgreSQL, Redis, Docker, and distributed event-driven systems.
-
-Am I fit for this? I believe I am. I'm passionate about building robust systems and community. The major reason I love engineering is solving deep architectural challenges, writing clean, tested code, and designing systems that scale seamlessly under high concurrency. I'd love you to take a chance on me. I'm confident about this role.
-
-Do you think I am fit? If you aren't yet convinced, you can assess my skills with a task. I could build an open-source proof of concept, complete a system design architecture challenge, or complete a technical take-home task leveraging your product and stack.
-
-Looking forward to hearing more about this opportunity.
-
-Sincerely,
-${CANDIDATE.name}
-Backend & Distributed Systems Engineer | AI Research Co-Author
-Email: ${CANDIDATE.email}
-Portfolio: ${CANDIDATE.portfolio}
-LinkedIn: ${CANDIDATE.linkedin}
-GitHub: ${CANDIDATE.github}`;
+${signature}`;
   }
 
   // Clipboard Copy

@@ -2810,6 +2810,45 @@ footer {
   gap: 10px;
 }
 
+.pitch-mode-toggle {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  background: var(--bg-panel);
+  border: 1px solid var(--border-cyber);
+  border-radius: var(--border-radius-md);
+  padding: 6px;
+  width: fit-content;
+}
+
+.pitch-mode-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px;
+  border-radius: var(--border-radius-sm);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.pitch-mode-btn:hover {
+  color: var(--text-main);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.pitch-mode-btn.active {
+  color: #05080f;
+  background: var(--neon-cyan);
+  border-color: var(--neon-cyan);
+  box-shadow: 0 0 12px rgba(0, 240, 255, 0.28);
+}
+
 .pitch-textarea {
   width: 100%;
   background: var(--bg-cyber);
