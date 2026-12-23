@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-23T18:45:29Z",
+    "last_updated": "2026-12-23T23:58:56Z",
     "total_count": 47,
     "target_candidate": "Oduniyi A. Tinuijioluwa",
     "candidate_highlights": [
@@ -135,6 +135,25 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
+      "id": "bde-li-2484bcdd9a",
+      "title": "Account Executive, Expansion (Sao Paulo, Brazil)",
+      "category": "Global Remote B2B",
+      "organization": "Autodesk",
+      "location": "🌍 Greater São Paulo Area (Remote / Global)",
+      "salary": "Competitive Base + Uncapped OTE & Commission",
+      "deadline": "Active / Apply Now",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Autodesk. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://br.linkedin.com/jobs/view/account-executive-expansion-sao-paulo-brazil-at-autodesk-4496612281",
+      "match_score": 99,
+      "tags": [
+        "B2B Sales",
+        "Business Development",
+        "Outbound",
+        "Client Acquisition"
+      ],
+      "source": "LinkedIn B2B Feeds"
+    },
+    {
       "id": "bde-li-ce34a4144f",
       "title": "Senior Account Executive, Enterprise",
       "category": "Global Remote B2B",
@@ -155,15 +174,15 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
-      "id": "bde-li-1507d409c0",
-      "title": "Sales Executive / Business Development Executive",
-      "category": "Global Remote B2B",
-      "organization": "TALETRAK",
-      "location": "🌍 Lucknow, Uttar Pradesh, India (Remote / Global)",
+      "id": "bde-li-430d8130e5",
+      "title": "Account Executive - UK/Europe",
+      "category": "UK & EMEA Remote",
+      "organization": "Alpaca",
+      "location": "🇬🇧 London, England, United Kingdom (Remote/Hybrid)",
       "salary": "Competitive Base + Uncapped OTE & Commission",
       "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for TALETRAK. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://in.linkedin.com/jobs/view/sales-executive-business-development-executive-at-taletrak-4504609015",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Alpaca. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/account-executive-uk-europe-at-alpaca-4503843978",
       "match_score": 99,
       "tags": [
         "B2B Sales",
@@ -183,25 +202,6 @@
       "deadline": "Active / Apply Now",
       "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Gartner. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
       "apply_url": "https://www.linkedin.com/jobs/view/business-development-executive-supply-chain-le-at-gartner-4119523820",
-      "match_score": 99,
-      "tags": [
-        "B2B Sales",
-        "Business Development",
-        "Outbound",
-        "Client Acquisition"
-      ],
-      "source": "LinkedIn B2B Feeds"
-    },
-    {
-      "id": "bde-li-85bad0cd4d",
-      "title": "Corporate Account Executive",
-      "category": "Global Remote B2B",
-      "organization": "Perceptyx",
-      "location": "🌍 Toronto, Ontario, Canada (Remote / Global)",
-      "salary": "Competitive Base + Uncapped OTE & Commission",
-      "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Perceptyx. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://ca.linkedin.com/jobs/view/corporate-account-executive-at-perceptyx-4505492608",
       "match_score": 99,
       "tags": [
         "B2B Sales",
@@ -259,25 +259,6 @@
       "deadline": "Active / Apply Now",
       "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for The Opportunity Hub UK. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
       "apply_url": "https://uk.linkedin.com/jobs/view/new-business-account-executive-at-the-opportunity-hub-uk-4503840070",
-      "match_score": 99,
-      "tags": [
-        "B2B Sales",
-        "Business Development",
-        "Outbound",
-        "Client Acquisition"
-      ],
-      "source": "LinkedIn B2B Feeds"
-    },
-    {
-      "id": "bde-li-f1e0d0eae3",
-      "title": "Commercial Account Executive",
-      "category": "UK & EMEA Remote",
-      "organization": "Procore Technologies",
-      "location": "🇬🇧 London, England, United Kingdom (Remote/Hybrid)",
-      "salary": "Competitive Base + Uncapped OTE & Commission",
-      "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Procore Technologies. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/commercial-account-executive-at-procore-technologies-4505969724",
       "match_score": 99,
       "tags": [
         "B2B Sales",
@@ -402,6 +383,25 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
+      "id": "bde-li-8d75a5b717",
+      "title": "Account Executive",
+      "category": "UK & EMEA Remote",
+      "organization": "Voltility",
+      "location": "🇬🇧 London, England, United Kingdom (Remote/Hybrid)",
+      "salary": "Competitive Base + Uncapped OTE & Commission",
+      "deadline": "Active / Apply Now",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Voltility. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/account-executive-at-voltility-4494214039",
+      "match_score": 99,
+      "tags": [
+        "B2B Sales",
+        "Business Development",
+        "Outbound",
+        "Client Acquisition"
+      ],
+      "source": "LinkedIn B2B Feeds"
+    },
+    {
       "id": "bde-li-af66ba7eed",
       "title": "Technical Sales Executive",
       "category": "Nigeria Enterprise",
@@ -411,6 +411,25 @@
       "deadline": "Active / Apply Now",
       "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for H2Y Infotech Ltd. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
       "apply_url": "https://ng.linkedin.com/jobs/view/technical-sales-executive-4505944617",
+      "match_score": 99,
+      "tags": [
+        "B2B Sales",
+        "Business Development",
+        "Outbound",
+        "Client Acquisition"
+      ],
+      "source": "LinkedIn B2B Feeds"
+    },
+    {
+      "id": "bde-li-b9378fc1fb",
+      "title": "Business Development Officer",
+      "category": "Nigeria Enterprise",
+      "organization": "SafiCare Integrated Solutions",
+      "location": "🇳🇬 Uyo, Akwa Ibom State, Nigeria",
+      "salary": "Competitive Base + Uncapped OTE & Commission",
+      "deadline": "Active / Apply Now",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for SafiCare Integrated Solutions. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://ng.linkedin.com/jobs/view/business-development-officer-at-saficare-integrated-solutions-4505993694",
       "match_score": 99,
       "tags": [
         "B2B Sales",
@@ -535,15 +554,15 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
-      "id": "bde-li-6bf9d8f13c",
-      "title": "Business Relationship Manager",
+      "id": "bde-li-26622a8678",
+      "title": "Sales Closer at Elizabeth Maddeux Limited",
       "category": "Nigeria Enterprise",
-      "organization": "Moniepoint North East",
-      "location": "🇳🇬 Kaduna, Kaduna State, Nigeria",
+      "organization": "Elizabeth Maddeux Limited",
+      "location": "🇳🇬 Lagos, Lagos State, Nigeria",
       "salary": "Competitive Base + Uncapped OTE & Commission",
       "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Moniepoint North East. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://ng.linkedin.com/jobs/view/business-relationship-manager-4503500955",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Elizabeth Maddeux Limited. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://ng.linkedin.com/jobs/view/sales-closer-at-elizabeth-maddeux-limited-at-elizabeth-maddeux-limited-4503814341",
       "match_score": 99,
       "tags": [
         "B2B Sales",
@@ -554,15 +573,15 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
-      "id": "bde-li-051009e189",
-      "title": "Business Relationship Manager",
+      "id": "bde-li-a81ca02119",
+      "title": "Sales Engineer, International Business",
       "category": "Nigeria Enterprise",
-      "organization": "Moniepoint North Central",
-      "location": "🇳🇬 Ilorin, Kwara State, Nigeria",
+      "organization": "Antal International",
+      "location": "🇳🇬 Lagos, Lagos State, Nigeria",
       "salary": "Competitive Base + Uncapped OTE & Commission",
       "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Moniepoint North Central. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://ng.linkedin.com/jobs/view/business-relationship-manager-4503531331",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Antal International. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://ng.linkedin.com/jobs/view/sales-engineer-international-business-at-antal-international-4505914543",
       "match_score": 99,
       "tags": [
         "B2B Sales",
@@ -573,54 +592,15 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
-      "id": "bde-li-f7fea97c04",
-      "title": "Business relationship manager",
-      "category": "Nigeria Enterprise",
-      "organization": "Moniepoint south west",
-      "location": "🇳🇬 Abeokuta, Ogun State, Nigeria",
-      "salary": "Competitive Base + Uncapped OTE & Commission",
-      "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Moniepoint south west. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://ng.linkedin.com/jobs/view/business-relationship-manager-4503509811",
-      "match_score": 99,
-      "tags": [
-        "B2B Sales",
-        "Business Development",
-        "Outbound",
-        "Client Acquisition"
-      ],
-      "source": "LinkedIn B2B Feeds"
-    },
-    {
-      "id": "bde-wf-5389231",
-      "title": "Enterprise Account Executive Us",
+      "id": "bde-wf-5321770",
+      "title": "Remote Sales Representative Clone",
       "category": "Startup & Tech Partnerships",
       "organization": "Venture-Backed Tech Startup",
       "location": "🚀 Global Remote / Flexible",
       "salary": "$55,000 - $85,000 USD Base + Equity & Commission",
       "deadline": "Active",
       "summary": "High-growth venture-backed startup seeking an entrepreneurial Business Development Executive / Growth Lead to scale customer acquisition, manage outbound lead pipelines, and close high-value B2B accounts.",
-      "apply_url": "https://wellfound.com/jobs/5389231-enterprise-account-executive-us",
-      "match_score": 99,
-      "tags": [
-        "Startup",
-        "B2B Sales",
-        "SaaS",
-        "HubSpot",
-        "Equity"
-      ],
-      "source": "Wellfound (AngelList)"
-    },
-    {
-      "id": "bde-wf-5389055",
-      "title": "Sales Manager",
-      "category": "Startup & Tech Partnerships",
-      "organization": "Venture-Backed Tech Startup",
-      "location": "🚀 Global Remote / Flexible",
-      "salary": "$55,000 - $85,000 USD Base + Equity & Commission",
-      "deadline": "Active",
-      "summary": "High-growth venture-backed startup seeking an entrepreneurial Business Development Executive / Growth Lead to scale customer acquisition, manage outbound lead pipelines, and close high-value B2B accounts.",
-      "apply_url": "https://wellfound.com/jobs/5389055-sales-manager",
+      "apply_url": "https://wellfound.com/jobs/5321770-remote-sales-representative-clone",
       "match_score": 99,
       "tags": [
         "Startup",
@@ -641,6 +621,26 @@
       "deadline": "Active",
       "summary": "High-growth venture-backed startup seeking an entrepreneurial Business Development Executive / Growth Lead to scale customer acquisition, manage outbound lead pipelines, and close high-value B2B accounts.",
       "apply_url": "https://wellfound.com/jobs/5389112-growth-engineer-full-stack",
+      "match_score": 99,
+      "tags": [
+        "Startup",
+        "B2B Sales",
+        "SaaS",
+        "HubSpot",
+        "Equity"
+      ],
+      "source": "Wellfound (AngelList)"
+    },
+    {
+      "id": "bde-wf-5386267",
+      "title": "Fractional Wellness Partnerships Growth Advisor",
+      "category": "Startup & Tech Partnerships",
+      "organization": "Venture-Backed Tech Startup",
+      "location": "🚀 Global Remote / Flexible",
+      "salary": "$55,000 - $85,000 USD Base + Equity & Commission",
+      "deadline": "Active",
+      "summary": "High-growth venture-backed startup seeking an entrepreneurial Business Development Executive / Growth Lead to scale customer acquisition, manage outbound lead pipelines, and close high-value B2B accounts.",
+      "apply_url": "https://wellfound.com/jobs/5386267-fractional-wellness-partnerships-growth-advisor",
       "match_score": 99,
       "tags": [
         "Startup",
@@ -712,26 +712,6 @@
       "source": "Wellfound (AngelList)"
     },
     {
-      "id": "bde-wf-5318928",
-      "title": "Field Sales Representative Los Angeles 5 000 Up Front 25 Commission 1 Equity",
-      "category": "Startup & Tech Partnerships",
-      "organization": "Venture-Backed Tech Startup",
-      "location": "🚀 Global Remote / Flexible",
-      "salary": "$55,000 - $85,000 USD Base + Equity & Commission",
-      "deadline": "Active",
-      "summary": "High-growth venture-backed startup seeking an entrepreneurial Business Development Executive / Growth Lead to scale customer acquisition, manage outbound lead pipelines, and close high-value B2B accounts.",
-      "apply_url": "https://wellfound.com/jobs/5318928-field-sales-representative-los-angeles-5-000-up-front-25-commission-1-equity",
-      "match_score": 99,
-      "tags": [
-        "Startup",
-        "B2B Sales",
-        "SaaS",
-        "HubSpot",
-        "Equity"
-      ],
-      "source": "Wellfound (AngelList)"
-    },
-    {
       "id": "bde-wf-5377140",
       "title": "Marketing Sales Executive",
       "category": "Startup & Tech Partnerships",
@@ -781,6 +761,26 @@
       "deadline": "Active",
       "summary": "High-growth venture-backed startup seeking an entrepreneurial Business Development Executive / Growth Lead to scale customer acquisition, manage outbound lead pipelines, and close high-value B2B accounts.",
       "apply_url": "https://wellfound.com/jobs/5379101-revenue-operations-manager-sales",
+      "match_score": 99,
+      "tags": [
+        "Startup",
+        "B2B Sales",
+        "SaaS",
+        "HubSpot",
+        "Equity"
+      ],
+      "source": "Wellfound (AngelList)"
+    },
+    {
+      "id": "bde-wf-5384162",
+      "title": "Trust Tax Accountant",
+      "category": "Startup & Tech Partnerships",
+      "organization": "Venture-Backed Tech Startup",
+      "location": "🚀 Global Remote / Flexible",
+      "salary": "$55,000 - $85,000 USD Base + Equity & Commission",
+      "deadline": "Active",
+      "summary": "High-growth venture-backed startup seeking an entrepreneurial Business Development Executive / Growth Lead to scale customer acquisition, manage outbound lead pipelines, and close high-value B2B accounts.",
+      "apply_url": "https://wellfound.com/jobs/5384162-trust-tax-accountant",
       "match_score": 99,
       "tags": [
         "Startup",
