@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-25T21:09:11Z",
-    "total_count": 37,
+    "last_updated": "2026-12-26T04:54:04Z",
+    "total_count": 47,
     "target_candidate": "Oduniyi A. Tinuijioluwa",
     "candidate_highlights": [
       "Secured NGN 10M Service Contract in 18 Days (Lightbridge Global)",
@@ -151,6 +151,25 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
+      "id": "bde-li-9d216334c6",
+      "title": "Account Executive - LATAM",
+      "category": "Global Remote B2B",
+      "organization": "ThetaRay",
+      "location": "🌍 Greater São Paulo Area (Remote / Global)",
+      "salary": "Competitive Base + Uncapped OTE & Commission",
+      "deadline": "Active / Apply Now",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for ThetaRay. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://br.linkedin.com/jobs/view/account-executive-latam-at-thetaray-4505272168",
+      "match_score": 99,
+      "tags": [
+        "B2B Sales",
+        "Business Development",
+        "Outbound",
+        "Client Acquisition"
+      ],
+      "source": "LinkedIn B2B Feeds"
+    },
+    {
       "id": "bde-li-7522a35d5f",
       "title": "Sales Representative - WorkMarket",
       "category": "Global Remote B2B",
@@ -170,15 +189,15 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
-      "id": "bde-li-deddec86cd",
-      "title": "Strategic Account Executive",
+      "id": "bde-li-c61f82df6c",
+      "title": "Account Executive - LATAM",
       "category": "Global Remote B2B",
-      "organization": "Dataiku",
-      "location": "🌍 Detroit, MI (Remote / Global)",
+      "organization": "ThetaRay",
+      "location": "🌍 Greater Buenos Aires (Remote / Global)",
       "salary": "Competitive Base + Uncapped OTE & Commission",
       "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Dataiku. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://www.linkedin.com/jobs/view/strategic-account-executive-at-dataiku-4498775923",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for ThetaRay. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://ar.linkedin.com/jobs/view/account-executive-latam-at-thetaray-4505262541",
       "match_score": 99,
       "tags": [
         "B2B Sales",
@@ -189,15 +208,15 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
-      "id": "bde-li-86e022f760",
-      "title": "Account Executive, Deel IT, SMB",
-      "category": "Global Remote B2B",
-      "organization": "Deel",
-      "location": "🌍 Portugal (Remote / Global)",
+      "id": "bde-li-288a3f45a5",
+      "title": "B2B Sales Executive (HF1386352)",
+      "category": "UK & EMEA Remote",
+      "organization": "Flourish",
+      "location": "🇬🇧 Greater London, England, United Kingdom (Remote/Hybrid)",
       "salary": "Competitive Base + Uncapped OTE & Commission",
       "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Deel. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://pt.linkedin.com/jobs/view/account-executive-deel-it-smb-at-deel-4488237782",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Flourish. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/b2b-sales-executive-hf1386352-at-flourish-4506374040",
       "match_score": 99,
       "tags": [
         "B2B Sales",
@@ -208,35 +227,205 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
-      "id": "bde-li-a505068700",
-      "title": "Enterprise Account Executive",
+      "id": "bde-li-77137d7487",
+      "title": "Sales Executive (HF1386352)",
+      "category": "UK & EMEA Remote",
+      "organization": "Flourish",
+      "location": "🇬🇧 Greater London, England, United Kingdom (Remote/Hybrid)",
+      "salary": "Competitive Base + Uncapped OTE & Commission",
+      "deadline": "Active / Apply Now",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Flourish. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/sales-executive-hf1386352-at-flourish-4506372116",
+      "match_score": 99,
+      "tags": [
+        "B2B Sales",
+        "Business Development",
+        "Outbound",
+        "Client Acquisition"
+      ],
+      "source": "LinkedIn B2B Feeds"
+    },
+    {
+      "id": "bde-li-a66e59e97d",
+      "title": "Account Executive (UK Market)",
+      "category": "UK & EMEA Remote",
+      "organization": "devicenow",
+      "location": "🇬🇧 London, England, United Kingdom (Remote/Hybrid)",
+      "salary": "Competitive Base + Uncapped OTE & Commission",
+      "deadline": "Active / Apply Now",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for devicenow. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/account-executive-uk-market-at-devicenow-4498210574",
+      "match_score": 99,
+      "tags": [
+        "B2B Sales",
+        "Business Development",
+        "Outbound",
+        "Client Acquisition"
+      ],
+      "source": "LinkedIn B2B Feeds"
+    },
+    {
+      "id": "bde-li-89210975cd",
+      "title": "New Business Sales Executive",
+      "category": "UK & EMEA Remote",
+      "organization": "Gartner",
+      "location": "🇬🇧 London, England, United Kingdom (Remote/Hybrid)",
+      "salary": "Competitive Base + Uncapped OTE & Commission",
+      "deadline": "Active / Apply Now",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Gartner. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/new-business-sales-executive-at-gartner-4497382607",
+      "match_score": 99,
+      "tags": [
+        "B2B Sales",
+        "Business Development",
+        "Outbound",
+        "Client Acquisition"
+      ],
+      "source": "LinkedIn B2B Feeds"
+    },
+    {
+      "id": "bde-li-f5c0729385",
+      "title": "Associate Account Executive (AAE)",
+      "category": "UK & EMEA Remote",
+      "organization": "Thomson Reuters",
+      "location": "🇬🇧 London, England, United Kingdom (Remote/Hybrid)",
+      "salary": "Competitive Base + Uncapped OTE & Commission",
+      "deadline": "Active / Apply Now",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Thomson Reuters. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/associate-account-executive-aae-at-thomson-reuters-4497139472",
+      "match_score": 99,
+      "tags": [
+        "B2B Sales",
+        "Business Development",
+        "Outbound",
+        "Client Acquisition"
+      ],
+      "source": "LinkedIn B2B Feeds"
+    },
+    {
+      "id": "bde-li-5be3a2bf61",
+      "title": "Commercial Development Executive",
+      "category": "UK & EMEA Remote",
+      "organization": "Capio Recruitment",
+      "location": "🇬🇧 Gloucester, England, United Kingdom (Remote/Hybrid)",
+      "salary": "Competitive Base + Uncapped OTE & Commission",
+      "deadline": "Active / Apply Now",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Capio Recruitment. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/commercial-development-executive-at-capio-recruitment-4490364569",
+      "match_score": 99,
+      "tags": [
+        "B2B Sales",
+        "Business Development",
+        "Outbound",
+        "Client Acquisition"
+      ],
+      "source": "LinkedIn B2B Feeds"
+    },
+    {
+      "id": "bde-li-427733d1fc",
+      "title": "Account Executive, Mid-Market",
+      "category": "UK & EMEA Remote",
+      "organization": "Lattice",
+      "location": "🇬🇧 London, England, United Kingdom (Remote/Hybrid)",
+      "salary": "Competitive Base + Uncapped OTE & Commission",
+      "deadline": "Active / Apply Now",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Lattice. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/account-executive-mid-market-at-lattice-4497337831",
+      "match_score": 99,
+      "tags": [
+        "B2B Sales",
+        "Business Development",
+        "Outbound",
+        "Client Acquisition"
+      ],
+      "source": "LinkedIn B2B Feeds"
+    },
+    {
+      "id": "bde-li-50f4eba6a9",
+      "title": "IT Services Sales Executive",
+      "category": "UK & EMEA Remote",
+      "organization": "Hitachi Digital Services",
+      "location": "🇬🇧 London, England, United Kingdom (Remote/Hybrid)",
+      "salary": "Competitive Base + Uncapped OTE & Commission",
+      "deadline": "Active / Apply Now",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Hitachi Digital Services. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/it-services-sales-executive-at-hitachi-digital-services-4480731372",
+      "match_score": 99,
+      "tags": [
+        "B2B Sales",
+        "Business Development",
+        "Outbound",
+        "Client Acquisition"
+      ],
+      "source": "LinkedIn B2B Feeds"
+    },
+    {
+      "id": "bde-li-19ac2c0d78",
+      "title": "Commercial New Business Executive",
+      "category": "UK & EMEA Remote",
+      "organization": "Acrisure",
+      "location": "🇬🇧 Lutterworth, England, United Kingdom (Remote/Hybrid)",
+      "salary": "Competitive Base + Uncapped OTE & Commission",
+      "deadline": "Active / Apply Now",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Acrisure. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/commercial-new-business-executive-at-acrisure-4489984169",
+      "match_score": 99,
+      "tags": [
+        "B2B Sales",
+        "Business Development",
+        "Outbound",
+        "Client Acquisition"
+      ],
+      "source": "LinkedIn B2B Feeds"
+    },
+    {
+      "id": "bde-li-5edd761cd0",
+      "title": "Account Executive - Cloud & AI",
+      "category": "UK & EMEA Remote",
+      "organization": "Katapult",
+      "location": "🇬🇧 London Area, United Kingdom (Remote/Hybrid)",
+      "salary": "Competitive Base + Uncapped OTE & Commission",
+      "deadline": "Active / Apply Now",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Katapult. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/account-executive-cloud-ai-at-katapult-4505251251",
+      "match_score": 99,
+      "tags": [
+        "B2B Sales",
+        "Business Development",
+        "Outbound",
+        "Client Acquisition"
+      ],
+      "source": "LinkedIn B2B Feeds"
+    },
+    {
+      "id": "bde-li-b328561fbe",
+      "title": "Commission Sales Associate",
       "category": "Nigeria Enterprise",
-      "organization": "Canonical",
+      "organization": "PikEng Consult",
       "location": "🇳🇬 Lagos, Lagos State, Nigeria",
       "salary": "Competitive Base + Uncapped OTE & Commission",
       "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Canonical. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://ng.linkedin.com/jobs/view/enterprise-account-executive-at-canonical-4489181837",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for PikEng Consult. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://ng.linkedin.com/jobs/view/commission-sales-associate-at-pikeng-consult-4504261923",
       "match_score": 99,
       "tags": [
         "B2B Sales",
         "Business Development",
         "Outbound",
-        "Client Acquisition",
-        "Enterprise Sales"
+        "Client Acquisition"
       ],
       "source": "LinkedIn B2B Feeds"
     },
     {
-      "id": "bde-li-b4fc804c0a",
-      "title": "Senior Sales Executive.",
+      "id": "bde-li-4cd97a3aa4",
+      "title": "Equity Sales Officer",
       "category": "Nigeria Enterprise",
-      "organization": "Renmoney",
+      "organization": "Esther Sedlaczek",
       "location": "🇳🇬 Lagos, Lagos State, Nigeria",
       "salary": "Competitive Base + Uncapped OTE & Commission",
       "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Renmoney. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://ng.linkedin.com/jobs/view/senior-sales-executive-at-renmoney-4467088062",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Esther Sedlaczek. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://ng.linkedin.com/jobs/view/equity-sales-officer-at-esther-sedlaczek-4506374284",
       "match_score": 99,
       "tags": [
         "B2B Sales",
@@ -247,34 +436,15 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
-      "id": "bde-li-8ecadd3457",
-      "title": "Business Development Executive",
+      "id": "bde-li-3f203ea43e",
+      "title": "Direct Sales Agent",
       "category": "Nigeria Enterprise",
-      "organization": "Lorgarithm",
-      "location": "🇳🇬 Nigeria",
-      "salary": "Competitive Base + Uncapped OTE & Commission",
-      "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Lorgarithm. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://ng.linkedin.com/jobs/view/business-development-executive-at-lorgarithm-4448971538",
-      "match_score": 99,
-      "tags": [
-        "B2B Sales",
-        "Business Development",
-        "Outbound",
-        "Client Acquisition"
-      ],
-      "source": "LinkedIn B2B Feeds"
-    },
-    {
-      "id": "bde-li-cf1172d9c2",
-      "title": "Sales Executive Nigeria",
-      "category": "Nigeria Enterprise",
-      "organization": "Glovo",
+      "organization": "Choice Talents LTD",
       "location": "🇳🇬 Lagos, Lagos State, Nigeria",
       "salary": "Competitive Base + Uncapped OTE & Commission",
       "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Glovo. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://ng.linkedin.com/jobs/view/sales-executive-nigeria-at-glovo-4499325662",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Choice Talents LTD. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://ng.linkedin.com/jobs/view/direct-sales-agent-at-choice-talents-ltd-4506359831",
       "match_score": 99,
       "tags": [
         "B2B Sales",
@@ -285,15 +455,15 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
-      "id": "bde-li-7b99d5674a",
-      "title": "Business Development Lead",
+      "id": "bde-li-287c80a210",
+      "title": "Banking Sales Agent",
       "category": "Nigeria Enterprise",
-      "organization": "LibraStrat Consulting Services",
+      "organization": "Choice Talents LTD",
       "location": "🇳🇬 Lagos, Lagos State, Nigeria",
       "salary": "Competitive Base + Uncapped OTE & Commission",
       "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for LibraStrat Consulting Services. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://ng.linkedin.com/jobs/view/business-development-lead-at-librastrat-consulting-services-4486757977",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Choice Talents LTD. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://ng.linkedin.com/jobs/view/banking-sales-agent-at-choice-talents-ltd-4506370505",
       "match_score": 99,
       "tags": [
         "B2B Sales",
@@ -304,15 +474,15 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
-      "id": "bde-li-ef806a7bee",
-      "title": "Telecom Account Executive",
+      "id": "bde-li-3aff2774ca",
+      "title": "Commission based Financial  Sale Advisor",
       "category": "Nigeria Enterprise",
-      "organization": "Canonical",
+      "organization": "Heirs Insurance Group",
       "location": "🇳🇬 Lagos, Lagos State, Nigeria",
       "salary": "Competitive Base + Uncapped OTE & Commission",
       "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Canonical. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://ng.linkedin.com/jobs/view/telecom-account-executive-at-canonical-4489185843",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Heirs Insurance Group. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://ng.linkedin.com/jobs/view/commission-based-financial-sale-advisor-at-heirs-insurance-group-4506369612",
       "match_score": 99,
       "tags": [
         "B2B Sales",
@@ -323,15 +493,15 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
-      "id": "bde-li-b1a9233524",
-      "title": "Business Development Officer (Wellness & Healthcare)",
+      "id": "bde-li-fdb2103125",
+      "title": "Business Development Partner",
       "category": "Nigeria Enterprise",
-      "organization": "Dunn and Braxton",
-      "location": "🇳🇬 Lagos, Lagos State, Nigeria",
+      "organization": "Anehla Technologies Ltd",
+      "location": "🇳🇬 Lagos State, Nigeria",
       "salary": "Competitive Base + Uncapped OTE & Commission",
       "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Dunn and Braxton. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://ng.linkedin.com/jobs/view/business-development-officer-wellness-healthcare-at-dunn-and-braxton-4500147761",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Anehla Technologies Ltd. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://ng.linkedin.com/jobs/view/business-development-partner-at-anehla-technologies-ltd-4506374548",
       "match_score": 99,
       "tags": [
         "B2B Sales",
@@ -342,34 +512,15 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
-      "id": "bde-li-24672b66e5",
-      "title": "Sales Account Executive",
+      "id": "bde-li-2865fb9422",
+      "title": "Direct Marketing Specialist",
       "category": "Nigeria Enterprise",
-      "organization": "LibraStrat Consulting Services",
-      "location": "🇳🇬 Lagos, Lagos State, Nigeria",
-      "salary": "Competitive Base + Uncapped OTE & Commission",
-      "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for LibraStrat Consulting Services. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://ng.linkedin.com/jobs/view/sales-account-executive-at-librastrat-consulting-services-4488395295",
-      "match_score": 99,
-      "tags": [
-        "B2B Sales",
-        "Business Development",
-        "Outbound",
-        "Client Acquisition"
-      ],
-      "source": "LinkedIn B2B Feeds"
-    },
-    {
-      "id": "bde-li-5c9633343c",
-      "title": "Business Development Officer",
-      "category": "Nigeria Enterprise",
-      "organization": "BrighterMonday Uganda",
+      "organization": "EaglesFM Abuja",
       "location": "🇳🇬 Abuja, Federal Capital Territory, Nigeria",
       "salary": "Competitive Base + Uncapped OTE & Commission",
       "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for BrighterMonday Uganda. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://ng.linkedin.com/jobs/view/business-development-officer-at-brightermonday-uganda-4498001553",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for EaglesFM Abuja. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://ng.linkedin.com/jobs/view/direct-marketing-specialist-at-eaglesfm-abuja-4504263121",
       "match_score": 99,
       "tags": [
         "B2B Sales",
@@ -380,15 +531,53 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
-      "id": "bde-li-5c01126019",
-      "title": "Sales Executive",
+      "id": "bde-li-1ae7c02492",
+      "title": "Senior Business Development Representative (Technology/SaaS)",
       "category": "Nigeria Enterprise",
-      "organization": "Mainland Group",
-      "location": "🇳🇬 Lagos, Lagos State, Nigeria",
+      "organization": "BruntWork",
+      "location": "🇳🇬 Nigeria",
       "salary": "Competitive Base + Uncapped OTE & Commission",
       "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Mainland Group. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://ng.linkedin.com/jobs/view/sales-executive-at-mainland-group-4488334971",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for BruntWork. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://ng.linkedin.com/jobs/view/senior-business-development-representative-technology-saas-at-bruntwork-4504265688",
+      "match_score": 99,
+      "tags": [
+        "B2B Sales",
+        "Business Development",
+        "Outbound",
+        "Client Acquisition"
+      ],
+      "source": "LinkedIn B2B Feeds"
+    },
+    {
+      "id": "bde-li-73af692cf5",
+      "title": "Distributor Partner Specialist - Abuja",
+      "category": "Nigeria Enterprise",
+      "organization": "Red Bull",
+      "location": "🇳🇬 Nigeria",
+      "salary": "Competitive Base + Uncapped OTE & Commission",
+      "deadline": "Active / Apply Now",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Red Bull. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://ng.linkedin.com/jobs/view/distributor-partner-specialist-abuja-at-red-bull-4369070802",
+      "match_score": 99,
+      "tags": [
+        "B2B Sales",
+        "Business Development",
+        "Outbound",
+        "Client Acquisition"
+      ],
+      "source": "LinkedIn B2B Feeds"
+    },
+    {
+      "id": "bde-li-5eaa10f02d",
+      "title": "Technical Account Manager NAF – Nigeria",
+      "category": "Nigeria Enterprise",
+      "organization": "DöhlerGroup",
+      "location": "🇳🇬 Nigeria",
+      "salary": "Competitive Base + Uncapped OTE & Commission",
+      "deadline": "Active / Apply Now",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for DöhlerGroup. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://ng.linkedin.com/jobs/view/technical-account-manager-naf-%E2%80%93-nigeria-at-d%C3%B6hlergroup-4495497936",
       "match_score": 99,
       "tags": [
         "B2B Sales",
