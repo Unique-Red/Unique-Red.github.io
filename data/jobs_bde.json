@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-31T05:21:50Z",
+    "last_updated": "2026-12-31T16:02:06Z",
     "total_count": 27,
     "target_candidate": "Oduniyi A. Tinuijioluwa",
     "candidate_highlights": [
@@ -18,15 +18,35 @@
   },
   "jobs": [
     {
-      "id": "bde-li-b1861b3919",
-      "title": "Account Executive - Commercial Sales",
+      "id": "bde-li-138b7bf300",
+      "title": "Enterprise Account Executive",
       "category": "Global Remote B2B",
-      "organization": "BrowserStack",
-      "location": "🌍 Gurugram, Haryana, India (Remote / Global)",
+      "organization": "FireMon",
+      "location": "🌍 Bengaluru, Karnataka, India (Remote / Global)",
       "salary": "Competitive Base + Uncapped OTE & Commission",
       "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for BrowserStack. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://in.linkedin.com/jobs/view/account-executive-commercial-sales-at-browserstack-4505388259",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for FireMon. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://in.linkedin.com/jobs/view/enterprise-account-executive-at-firemon-4491854715",
+      "match_score": 99,
+      "tags": [
+        "B2B Sales",
+        "Business Development",
+        "Outbound",
+        "Client Acquisition",
+        "Enterprise Sales"
+      ],
+      "source": "LinkedIn B2B Feeds"
+    },
+    {
+      "id": "bde-li-00fe802a40",
+      "title": "Senior Account Executive, Mid Market, Polish speaking (United Kingdom, Ireland)",
+      "category": "Global Remote B2B",
+      "organization": "Shopify",
+      "location": "🌍 Ireland (Remote / Global)",
+      "salary": "Competitive Base + Uncapped OTE & Commission",
+      "deadline": "Active / Apply Now",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Shopify. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://ie.linkedin.com/jobs/view/senior-account-executive-mid-market-polish-speaking-united-kingdom-ireland-at-shopify-4500657514",
       "match_score": 99,
       "tags": [
         "B2B Sales",
@@ -37,15 +57,15 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
-      "id": "bde-li-99a80f1160",
-      "title": "Enterprise Account Executive - UKI",
-      "category": "UK & EMEA Remote",
-      "organization": "Boomi",
-      "location": "🇬🇧 London, England, United Kingdom (Remote/Hybrid)",
+      "id": "bde-li-f1706a715e",
+      "title": "Enterprise Account Executive (Core AE), Sydney - New Logo/Hunting",
+      "category": "Global Remote B2B",
+      "organization": "Rubrik",
+      "location": "🌍 Sydney, New South Wales, Australia (Remote / Global)",
       "salary": "Competitive Base + Uncapped OTE & Commission",
       "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Boomi. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://uk.linkedin.com/jobs/view/enterprise-account-executive-uki-at-boomi-4497475869",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Rubrik. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://au.linkedin.com/jobs/view/enterprise-account-executive-core-ae-sydney-new-logo-hunting-at-rubrik-4484425313",
       "match_score": 99,
       "tags": [
         "B2B Sales",
@@ -76,6 +96,25 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
+      "id": "bde-li-86894e6d6c",
+      "title": "Senior Account Executive, Mid Market, Czech speaking (United Kingdom, Ireland)",
+      "category": "Global Remote B2B",
+      "organization": "Shopify",
+      "location": "🌍 Ireland (Remote / Global)",
+      "salary": "Competitive Base + Uncapped OTE & Commission",
+      "deadline": "Active / Apply Now",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Shopify. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://ie.linkedin.com/jobs/view/senior-account-executive-mid-market-czech-speaking-united-kingdom-ireland-at-shopify-4500655596",
+      "match_score": 99,
+      "tags": [
+        "B2B Sales",
+        "Business Development",
+        "Outbound",
+        "Client Acquisition"
+      ],
+      "source": "LinkedIn B2B Feeds"
+    },
+    {
       "id": "bde-li-c5e0f066e2",
       "title": "Enterprise Account Executive (remote, London)",
       "category": "UK & EMEA Remote",
@@ -96,35 +135,15 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
-      "id": "bde-li-178a8f038f",
-      "title": "Enterprise Account Executive - Singapore",
+      "id": "bde-li-f92c57c63b",
+      "title": "Mid-Market Account Executive",
       "category": "Global Remote B2B",
-      "organization": "Kore.ai",
-      "location": "🌍 Singapore (Remote / Global)",
+      "organization": "Square",
+      "location": "🌍 Los Angeles, CA (Remote / Global)",
       "salary": "Competitive Base + Uncapped OTE & Commission",
       "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Kore.ai. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://sg.linkedin.com/jobs/view/enterprise-account-executive-singapore-at-kore-ai-4497901201",
-      "match_score": 99,
-      "tags": [
-        "B2B Sales",
-        "Business Development",
-        "Outbound",
-        "Client Acquisition",
-        "Enterprise Sales"
-      ],
-      "source": "LinkedIn B2B Feeds"
-    },
-    {
-      "id": "bde-li-d89cae5a47",
-      "title": "Account Executive B2B | Soluciones SaaS y Business Intelligence (100% REMOTE)",
-      "category": "Global Remote B2B",
-      "organization": "Main Clue",
-      "location": "🌍 Madrid, Community of Madrid, Spain (Remote / Global)",
-      "salary": "Competitive Base + Uncapped OTE & Commission",
-      "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Main Clue. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://es.linkedin.com/jobs/view/account-executive-b2b-soluciones-saas-y-business-intelligence-100%25-remote-at-main-clue-4507371845",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Square. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://www.linkedin.com/jobs/view/mid-market-account-executive-at-square-4505395858",
       "match_score": 99,
       "tags": [
         "B2B Sales",
@@ -154,21 +173,22 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
-      "id": "bde-li-28ebaa77b0",
-      "title": "GBS Marketing Business Development Executive, LE",
-      "category": "Global Remote B2B",
-      "organization": "Gartner",
-      "location": "🌍 Arlington, VA (Remote / Global)",
+      "id": "bde-li-523fcb857c",
+      "title": "Enterprise Account Executive, EMEA",
+      "category": "UK & EMEA Remote",
+      "organization": "Cresta",
+      "location": "🇬🇧 London Area, United Kingdom (Remote/Hybrid)",
       "salary": "Competitive Base + Uncapped OTE & Commission",
       "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Gartner. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://www.linkedin.com/jobs/view/gbs-marketing-business-development-executive-le-at-gartner-3973090411",
+      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Cresta. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
+      "apply_url": "https://uk.linkedin.com/jobs/view/enterprise-account-executive-emea-at-cresta-4402581793",
       "match_score": 99,
       "tags": [
         "B2B Sales",
         "Business Development",
         "Outbound",
-        "Client Acquisition"
+        "Client Acquisition",
+        "Enterprise Sales"
       ],
       "source": "LinkedIn B2B Feeds"
     },
@@ -193,35 +213,15 @@
       "source": "LinkedIn B2B Feeds"
     },
     {
-      "id": "bde-li-97036c0cdd",
-      "title": "Enterprise Account Executive",
-      "category": "Global Remote B2B",
-      "organization": "Zip",
-      "location": "🌍 Amsterdam, North Holland, Netherlands (Remote / Global)",
-      "salary": "Competitive Base + Uncapped OTE & Commission",
-      "deadline": "Active / Apply Now",
-      "summary": "Drive client acquisition, strategic B2B partnerships, and outbound pipeline expansion for Zip. Requires proven commercial negotiation, lead generation, and revenue quota achievement.",
-      "apply_url": "https://nl.linkedin.com/jobs/view/enterprise-account-executive-at-zip-4500026532",
-      "match_score": 99,
-      "tags": [
-        "B2B Sales",
-        "Business Development",
-        "Outbound",
-        "Client Acquisition",
-        "Enterprise Sales"
-      ],
-      "source": "LinkedIn B2B Feeds"
-    },
-    {
-      "id": "bde-wf-5095011",
-      "title": "Account Executive",
+      "id": "bde-wf-4897620",
+      "title": "Enterprise Sales Executive Real Estate Technology Ai",
       "category": "Startup & Tech Partnerships",
       "organization": "Venture-Backed Tech Startup",
       "location": "🚀 Global Remote / Flexible",
       "salary": "$55,000 - $85,000 USD Base + Equity & Commission",
       "deadline": "Active",
       "summary": "High-growth venture-backed startup seeking an entrepreneurial Business Development Executive / Growth Lead to scale customer acquisition, manage outbound lead pipelines, and close high-value B2B accounts.",
-      "apply_url": "https://wellfound.com/jobs/5095011-account-executive",
+      "apply_url": "https://wellfound.com/jobs/4897620-enterprise-sales-executive-real-estate-technology-ai",
       "match_score": 99,
       "tags": [
         "Startup",
