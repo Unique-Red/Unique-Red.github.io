@@ -7,6 +7,7 @@ __pycache__/
 *.py[cod]
 *$py.class
 *.pyc
+.pytest_cache/
 
 # Logs and OS
 *.log
@@ -15,3 +16,8 @@ Thumbs.db
 
 # IDE
 .vscode/
+
+# Interview Copilot (kept in its own private repo, excluded from public Portfolio)
+interview_copilot/
+interview_copilot/sessions/
+interview_copilot/*.log
